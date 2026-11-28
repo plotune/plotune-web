@@ -1585,7 +1585,7 @@ You give us most of this data yourself. Creating an account needs the account da
 | Send account email: verification, password reset, service notices | Email address | Performance of a contract (GDPR 6(1)(b); KVKK 5/2-c) |
 | Answer contact, order, partner and assessment requests | What you enter in the form | Steps taken at your request before a contract; our legitimate interest in answering (GDPR 6(1)(b), (f); KVKK 5/2-c, 5/2-f) |
 | Keep the service secure and prevent abuse | IP address, technical logs | Legitimate interest (GDPR 6(1)(f); KVKK 5/2-f) |
-| Count page views without cookies | Page address, referrer, browser type, approximate location from the IP address | Legitimate interest (GDPR 6(1)(f); KVKK 5/2-f) |
+| Count page views and visits without cookies | Page address, referrer, browser type, time on page, whether a form was started or sent, approximate location from the IP address | Legitimate interest (GDPR 6(1)(f); KVKK 5/2-f) |
 | Analytics with identifiers and session replay | Analytics data, see below | Your consent (GDPR 6(1)(a); KVKK 5/1) |
 | Measure our advertising | Advertising identifiers, see below | Your consent (GDPR 6(1)(a); KVKK 5/1) |
 | Newsletter and product updates | Email address | Your consent (GDPR 6(1)(a); KVKK 5/1) |
@@ -1603,7 +1603,7 @@ The banner asks about two kinds of optional storage, separately. Nothing optiona
 
 - Advertising, only with your consent.  The Google tag stores advertising cookies to measure whether a visit that started from an advertisement led to a message or a sign-up. The LinkedIn Insight Tag is loaded and does the same for LinkedIn campaigns; if you are a LinkedIn member, LinkedIn may link this to your account under its own privacy policy.
 
-Without your consent,  one thing still happens: each page view is counted. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location. No identifier is stored on your device, so page views are not linked into a visit or to you, and clicks and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag is not loaded.
+Without your consent,  we still count visits, and PostHog stores nothing on your device. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location; when you leave a page, how long you were on it; and whether you started or sent one of our forms, with the choices you made in it, such as the topic, products, country and sector, but never your email address or what you typed. To group the pages of one visit, PostHog's servers compute a value from your IP address and browser that changes every day, so a visit cannot be followed from one day to the next and is not linked to you. Identifiers that an advertisement adds to the page address for its click, such as Google's `gclid`, are removed before anything is sent. Clicks, scrolling and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag is not loaded.
 
 You can also block or delete cookies in your browser settings.
 
@@ -1657,7 +1657,7 @@ We do not sell personal data. We use the following providers to run the website 
 | Cloudflare | Hosting, databases and network security for the website and services | Account data, workspace content, connection records, technical logs |
 | Hostingdünyam | Our servers in Türkiye: password checks at sign-in, Stream event processing, Nexus cloud test sessions and file downloads | Passwords while they are checked (never stored in readable form), workspace content, technical logs |
 | Google | Sending account email; storing form submissions; Google sign-in if you choose it; advertising measurement if you allow it | Email address, form content, sign-in profile, advertising identifiers |
-| PostHog | Website analytics, on its United States cloud | Page views; with consent, identifiers, clicks and session replays |
+| PostHog | Website analytics, on its United States cloud | Page views and visits without identifiers; with consent, identifiers, clicks and session replays |
 | LinkedIn | Advertising measurement, only if you allow it | Advertising identifiers |
 | GitHub | Sign-in, if you choose it | Sign-in profile |
 | PayTR and Stripe | Payment processing when you pay us | The payment details you enter on their payment page |
@@ -1668,7 +1668,7 @@ We also disclose data when the law requires it, for example to a court or author
 
 ## Transfers abroad
 
-Our own servers are in Türkiye, with Hostingdünyam. The other providers above operate internationally, mainly from the United States and the European Union, so your data is also processed outside Türkiye and may be processed outside the European Economic Area. Analytics and advertising data is sent abroad only if you allow those categories in the cookie banner, apart from the cookieless page view described above. For the rest, the transfer is needed to provide the service you asked for. You can ask us which safeguards apply to a particular transfer.
+Our own servers are in Türkiye, with Hostingdünyam. The other providers above operate internationally, mainly from the United States and the European Union, so your data is also processed outside Türkiye and may be processed outside the European Economic Area. Analytics and advertising data is sent abroad only if you allow those categories in the cookie banner, apart from the cookieless visit counting described above. For the rest, the transfer is needed to provide the service you asked for. You can ask us which safeguards apply to a particular transfer.
 
 ## How long we keep it
 
@@ -1718,7 +1718,7 @@ Plotune, Aydınlı Mah., 34485 Tuzla/İstanbul, Türkiye. Email: contact@plotune
 
 When we change this notice we publish the new version here with its date. If a change affects how we use data you already gave us, we tell you by email or in the service.
 
-Last updated:  November 24, 2026
+Last updated:  November 28, 2026
 
 Source: https://www.plotune.net/privacy
 
