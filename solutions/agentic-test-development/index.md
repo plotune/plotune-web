@@ -2,6 +2,22 @@
 
 Agentic test & development is a different approach: an AI agent reads the current state of a real system and takes the next bounded, pre-approved action, rather than following a script that breaks the moment reality doesn't match it exactly.
 
+## One requirement, tested on the real bench.
+
+Your assistant runs the test on the device through a Nexus Edge, and a person decides what counts as proof.
+
+- 
+
+- 
+
+- 
+
+-
+
+With a 100 ms limit, the 84 ms run passes.
+
+An illustration with sample data, not a recording.
+
 ## Traditional automation vs. an agentic workflow
 
 ## Traditional automation

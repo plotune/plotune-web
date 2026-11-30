@@ -1,69 +1,115 @@
-# Connect your hardware.Access it anywhere.Automate with AI.
+# Every signal on your device, in one clear view.
 
-[Choose Your Bridge ↓](https://www.plotune.net/bridge/#bridge-products)
+## Whatever your device speaks.
 
-### Bridge CAN
+One device per Bridge: see it, read it, provoke it and measure it, all in the browser.
 
-CAN · 2 channels
+Door controller · Rail
 
-[View Bridge CAN →](https://www.plotune.net/bridge/can?entry_source=direct)
+- 
 
-### Bridge Serial
+- 
 
-Serial · 2 channels
+- 
 
-[View Bridge Serial →](https://www.plotune.net/bridge/serial?entry_source=direct)
+-
 
-### Bridge DAQ
-
-Analog · 7 inputs
-
-[View Bridge DAQ →](https://www.plotune.net/bridge/daq?entry_source=direct)
-
-### Bridge I/O
-
-Digital + analog · 12 I/O
-
-[View Bridge I/O →](https://www.plotune.net/bridge/io?entry_source=direct)
+An illustration with sample data, not a recording.
 
 ## Choose your Bridge
 
-Four interfaces
+Four interfaces, one way of working.
 
-[Bridge CANCAN · 2 channels$199View Bridge CAN →](https://www.plotune.net/bridge/can?entry_source=direct)[Bridge SerialSerial · 2 channels$129View Bridge Serial →](https://www.plotune.net/bridge/serial?entry_source=direct)[Bridge DAQAnalog · 7 inputs$249View Bridge DAQ →](https://www.plotune.net/bridge/daq?entry_source=direct)[Bridge I/ODigital + analog · 12 I/O$259View Bridge I/O →](https://www.plotune.net/bridge/io?entry_source=direct)
+- ### Bridge CAN
+
+CAN · 2 channels
+
+$199
+
+[View Bridge CAN](https://www.plotune.net/bridge/can?entry_source=direct)
+
+- ### Bridge Serial
+
+Serial · 2 channels
+
+$129
+
+[View Bridge Serial](https://www.plotune.net/bridge/serial?entry_source=direct)
+
+- ### Bridge DAQ
+
+Analog · 7 inputs
+
+$249
+
+[View Bridge DAQ](https://www.plotune.net/bridge/daq?entry_source=direct)
+
+- ### Bridge I/O
+
+Digital + analog · 12 I/O
+
+$259
+
+[View Bridge I/O](https://www.plotune.net/bridge/io?entry_source=direct)
+
+## The family, up close.
+
+Four Bridges, one for each way your device talks: the bus, the serial line, the analog signals and the switched lines.
+
+Each one connects over USB-C or Wi-Fi and opens in your browser.
 
 ## What you can do with Bridge.
 
-Four ways teams use a Bridge on the bench.
+- Battery ·  Bridge CAN
 
-[BridgeECU and BMS validationMonitor and transmit frames, decode signals from your DBC and record to ASC, from the browser.See Bridge CAN →](https://www.plotune.net/bridge/can?entry_source=direct)[BridgeEmbedded firmware debuggingWatch the console of a device on the bench from anywhere, send commands and keep a log.See Bridge Serial →](https://www.plotune.net/bridge/serial?entry_source=direct)[BridgeSensor monitoringWatch sensor voltages live in the browser, record the measurement and export the data.See Bridge DAQ →](https://www.plotune.net/bridge/daq?entry_source=direct)[BridgeECU test fixturesSwitch digital outputs and read inputs of a test fixture from anywhere.See Bridge I/O →](https://www.plotune.net/bridge/io?entry_source=direct)
+### Battery pack validation
 
-## Every Bridge.One connected workflow.
+Watch the cell voltages and contactor state on the pack's bus while it charges, and record the run.
 
-- Remote Hardware Access
+[See Bridge CAN](https://www.plotune.net/bridge/can?entry_source=direct)
 
-- Browser-Based Workflows
+- Rail ·  Bridge Serial
 
-- AI-Ready Test Automation
+### Onboard display service console
 
-- USB-C, DC IN and Wi-Fi
+Read the boot log of a passenger display unit and send it service commands from your desk.
 
-- Compact, Bench-Ready
+[See Bridge Serial](https://www.plotune.net/bridge/serial?entry_source=direct)
 
-- Entry-Level Pricing
+- Industrial drives ·  Bridge DAQ
+
+### Drive feedback check
+
+Record a drive's analog speed reference and feedback side by side while it ramps.
+
+[See Bridge DAQ](https://www.plotune.net/bridge/daq?entry_source=direct)
+
+- Medical power ·  Bridge I/O
+
+### Supply enable and power-good
+
+Switch the enable line of a medical power supply and read back its power-good signal.
+
+[See Bridge I/O](https://www.plotune.net/bridge/io?entry_source=direct)
+
+## From a signal to a decision
+
+See it in the browser, let your assistant run it with  Plotune Nexus , keep the result with the requirement in  Plotune RMS .
+
+[See Plotune Nexus](https://www.plotune.net/nexus/)[See Plotune RMS](https://www.plotune.net/rms/)
 
 ## How ordering works
 
 No payment on this site
 
-- Choose your Bridge
+- 1 Choose your Bridge Pick the one that speaks what your device speaks.
 
-- Send a request
+- 2 Send a request Tell us how many and where they go.
 
-- We confirm and agree payment
+- 3 We confirm and agree payment We answer by email before anything is charged.
 
 ## Plotune Bridge connects your devices.Plotune Nexus makes them intelligent.
 
-[Choose Your Bridge ↑](https://www.plotune.net/bridge/#bridge-products)[Not sure which one? Talk to us →](https://www.plotune.net/contact?entry_source=direct&product=bridge)[See Plotune Nexus →](https://www.plotune.net/nexus)
+[Choose Your Bridge ↑](https://www.plotune.net/bridge/#bridge-products)[Not sure which one? Talk to us](https://www.plotune.net/contact?entry_source=direct&product=bridge)[See Plotune Nexus](https://www.plotune.net/nexus)
 
 Source: https://www.plotune.net/bridge

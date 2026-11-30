@@ -212,6 +212,12 @@ Wireless interfaces that bring the bench to the browser and to Nexus.
 
 [See Bridge](https://www.plotune.net/bridge)
 
+## The evidence comes from a real bench.
+
+A requirement is only as good as the test behind it. Nexus Edge runs that test on your own hardware.
+
+[See Nexus Edge](https://www.plotune.net/nexus/edge/)
+
 ## How to start
 
 - Create a workspace Free, with no credit card.

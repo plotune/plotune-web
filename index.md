@@ -1,5 +1,7 @@
 # Prove your hardware does what it should.
 
+## Requirements say what must be true. The bench shows what is. Plotune keeps the two in one loop.
+
 ## Requirements, tests and bench data, linked
 
 Two tools in the cloud. Switch them on for the projects that need them.

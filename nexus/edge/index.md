@@ -1,54 +1,76 @@
-# Put your test bench within reach of your AI assistant.
+# Test on the real hardware without standing at the bench.
 
-- ## Start with one bench
+## Prove the requirement on the real bench.
 
-A small device, then pay per session.
+One requirement goes out, a test runs on the real device, and the result comes back as evidence on the requirement.
 
-- ## Set up in minutes
+- 
 
-Plug in, pair with a code, choose what to share.
+- 
 
-- ## You stay in control
+- 
 
-Nothing is shared until you share it.
+-
 
-## The Edge stays on your bench. The work happens in the cloud.
+With a 100 ms limit, the 84 ms run passes.
 
-Plug in once. Your assistant does the rest.
+An illustration with sample data, not a recording.
 
-- Your bench USB devices and the bench network
+## What is on your bench?
 
-- Nexus Edge Shares what you choose
+Plug it into the Edge. Choose one to see what it gives the session.
 
-- Session in the cloud The test tools run here
+USB CAN adapter. Plug in the CAN adapter you already use. The session uses it as if it were plugged in there.
 
-- Your AI assistant Runs the test and reports back
+USB or bench network? It fits.
 
-Works with the AI assistant your company already uses
+## Set up in minutes.
 
-- Microsoft Copilot
+- ### 1Plug it in
 
-- ChatGPT
+Power, the bench devices over USB, and the bench network if you want to share it.
 
-- Claude
+- ### 2Read the pairing code
 
-[Connect your assistant](https://www.plotune.net/connect)Your IT team may need to approve the connection. Microsoft Copilot connects through Copilot Studio; other assistants that support MCP (Model Context Protocol) connect the same way.
+Open nexus-edge.local on the same network and enter the code in your workspace.
+
+- ### 3Choose what to share
+
+Pick the devices and the network the sessions may use. A session sees only what you share.
+
+Plotune Nexus Edge: a small black enclosure with USB and Ethernet ports on the front and the Plotune logo on top
+
+### You stay in control
+
+- Nothing is shared until you share it.
+
+- You choose who may run tests on it.
+
+- A person approves the results.
+
+## The result lands on the requirement.
+
+A bench result is only useful where people decide. Plotune RMS keeps it with the requirement it proves.
+
+[See Plotune RMS](https://www.plotune.net/rms/)
 
 ## Ask for the test. Get the result.
 
 - Run the regression sequence on the bench and tell me what failed.
 
+12 of 14 passed. TC-071 and TC-088 failed; their recordings are attached.
+
 - Record the bus while I reproduce the fault, then show me the moment it goes wrong.
+
+Recorded 41 s. The fault frame arrives at 12.84 s, 30 ms after the supply dip.
 
 - Check that the controller still answers after the firmware update.
 
+It answers on the bus and on the console, and reports version 2.4.1.
+
 - Log the result against the requirement it proves.
 
-## Does it fit my bench?
-
-USB or bench network? It fits. Your own scripts run too.
-
-[Ask about your bench](https://www.plotune.net/contact?entry_source=direct&product=nexus&item=edge)
+Run 7 is recorded on TC-064 for BM-021, waiting for your approval.
 
 ## Edge or appliance
 
@@ -60,6 +82,8 @@ USB or bench network? It fits. Your own scripts run too.
 | What you pay for | $249 for the device, then cloud use | The appliance |
 
 [See the Nexus appliance](https://www.plotune.net/nexus?entry_source=direct)
+
+Works with the assistant you already use: Microsoft Copilot, ChatGPT or Claude.
 
 ## Ask for a Nexus Edge.
 
