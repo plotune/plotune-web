@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="en"><head><style>:root {
+  --toastify-color-light: #fff;
+  --toastify-color-dark: #121212;
+  --toastify-color-info: #3498db;
+  --toastify-color-success: #07bc0c;
+  --toastify-color-warning: #f1c40f;
+  --toastify-color-error: hsl(6, 78%, 57%);
+  --toastify-color-transparent: rgba(255, 255, 255, 0.7);
+
+  --toastify-icon-color-info: var(--toastify-color-info);
+  --toastify-icon-color-success: var(--toastify-color-success);
+  --toastify-icon-color-warning: var(--toastify-color-warning);
+  --toastify-icon-color-error: var(--toastify-color-error);
+
+  --toastify-container-width: fit-content;
+  --toastify-toast-width: 320px;
+  --toastify-toast-offset: 16px;
+  --toastify-toast-top: max(var(--toastify-toast-offset), env(safe-area-inset-top));
+  --toastify-toast-right: max(var(--toastify-toast-offset), env(safe-area-inset-right));
+  --toastify-toast-left: max(var(--toastify-toast-offset), env(safe-area-inset-left));
+  --toastify-toast-bottom: max(var(--toastify-toast-offset), env(safe-area-inset-bottom));
+  --toastify-toast-background: #fff;
+  --toastify-toast-padding: 14px;
+  --toastify-toast-min-height: 64px;
+  --toastify-toast-max-height: 800px;
+  --toastify-toast-bd-radius: 6px;
+  --toastify-toast-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  --toastify-font-family: sans-serif;
+  --toastify-z-index: 9999;
+  --toastify-text-color-light: #757575;
+  --toastify-text-color-dark: #fff;
+
+  /* Used only for colored theme */
+  --toastify-text-color-info: #fff;
+  --toastify-text-color-success: #fff;
+  --toastify-text-color-warning: #fff;
+  --toastify-text-color-error: #fff;
+
+  --toastify-spinner-color: #616161;
+  --toastify-spinner-color-empty-area: #e0e0e0;
+  --toastify-color-progress-light: linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55);
+  --toastify-color-progress-dark: #bb86fc;
+  --toastify-color-progress-info: var(--toastify-color-info);
+  --toastify-color-progress-success: var(--toastify-color-success);
+  --toastify-color-progress-warning: var(--toastify-color-warning);
+  --toastify-color-progress-error: var(--toastify-color-error);
+  /* used to control the opacity of the progress trail */
+  --toastify-color-progress-bgo: 0.2;
+}
+
+.Toastify__toast-container {
+  z-index: var(--toastify-z-index);
+  -webkit-transform: translate3d(0, 0, var(--toastify-z-index));
+  position: fixed;
+  width: var(--toastify-container-width);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.Toastify__toast-container--top-left {
+  top: var(--toastify-toast-top);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--top-center {
+  top: var(--toastify-toast-top);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--top-right {
+  top: var(--toastify-toast-top);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+.Toastify__toast-container--bottom-left {
+  bottom: var(--toastify-toast-bottom);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--bottom-center {
+  bottom: var(--toastify-toast-bottom);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--bottom-right {
+  bottom: var(--toastify-toast-bottom);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+
+.Toastify__toast {
+  --y: 0px;
+  position: relative;
+  touch-action: none;
+  width: var(--toastify-toast-width);
+  min-height: var(--toastify-toast-min-height);
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: var(--toastify-toast-padding);
+  border-radius: var(--toastify-toast-bd-radius);
+  box-shadow: var(--toastify-toast-shadow);
+  max-height: var(--toastify-toast-max-height);
+  font-family: var(--toastify-font-family);
+  /* webkit only issue #791 */
+  z-index: 0;
+  /* inner swag */
+  display: flex;
+  flex: 1 auto;
+  align-items: center;
+  word-break: break-word;
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container {
+    width: 100vw;
+    left: env(safe-area-inset-left);
+    margin: 0;
+  }
+  .Toastify__toast-container--top-left,
+  .Toastify__toast-container--top-center,
+  .Toastify__toast-container--top-right {
+    top: env(safe-area-inset-top);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--bottom-left,
+  .Toastify__toast-container--bottom-center,
+  .Toastify__toast-container--bottom-right {
+    bottom: env(safe-area-inset-bottom);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--rtl {
+    right: env(safe-area-inset-right);
+    left: initial;
+  }
+  .Toastify__toast {
+    --toastify-toast-width: 100%;
+    margin-bottom: 0;
+    border-radius: 0;
+  }
+}
+
+.Toastify__toast-container[data-stacked='true'] {
+  width: var(--toastify-toast-width);
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container[data-stacked='true'] {
+    width: 100vw;
+  }
+}
+
+.Toastify__toast--stacked {
+  position: absolute;
+  width: 100%;
+  transform: translate3d(0, var(--y), 0) scale(var(--s));
+  transition: transform 0.3s;
+}
+
+.Toastify__toast--stacked[data-collapsed] .Toastify__toast-body,
+.Toastify__toast--stacked[data-collapsed] .Toastify__close-button {
+  transition: opacity 0.1s;
+}
+
+.Toastify__toast--stacked[data-collapsed='false'] {
+  overflow: visible;
+}
+
+.Toastify__toast--stacked[data-collapsed='true']:not(:last-child) > * {
+  opacity: 0;
+}
+
+.Toastify__toast--stacked:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: calc(var(--g) * 1px);
+  bottom: 100%;
+}
+
+.Toastify__toast--stacked[data-pos='top'] {
+  top: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'] {
+  bottom: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'].Toastify__toast--stacked:before {
+  transform-origin: top;
+}
+
+.Toastify__toast--stacked[data-pos='top'].Toastify__toast--stacked:before {
+  transform-origin: bottom;
+}
+
+.Toastify__toast--stacked:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  transform: scaleY(3);
+  z-index: -1;
+}
+
+.Toastify__toast--rtl {
+  direction: rtl;
+}
+
+.Toastify__toast--close-on-click {
+  cursor: pointer;
+}
+
+.Toastify__toast-icon {
+  margin-inline-end: 10px;
+  width: 22px;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.Toastify--animate {
+  animation-fill-mode: both;
+  animation-duration: 0.5s;
+}
+
+.Toastify--animate-icon {
+  animation-fill-mode: both;
+  animation-duration: 0.3s;
+}
+
+.Toastify__toast-theme--dark {
+  background: var(--toastify-color-dark);
+  color: var(--toastify-text-color-dark);
+}
+
+.Toastify__toast-theme--light {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--auto {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--default {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--info {
+  color: var(--toastify-text-color-info);
+  background: var(--toastify-color-info);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--success {
+  color: var(--toastify-text-color-success);
+  background: var(--toastify-color-success);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--warning {
+  color: var(--toastify-text-color-warning);
+  background: var(--toastify-color-warning);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--error {
+  color: var(--toastify-text-color-error);
+  background: var(--toastify-color-error);
+}
+
+.Toastify__progress-bar-theme--light {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar-theme--dark {
+  background: var(--toastify-color-progress-dark);
+}
+
+.Toastify__progress-bar-theme--auto {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar--info {
+  background: var(--toastify-color-progress-info);
+}
+
+.Toastify__progress-bar--success {
+  background: var(--toastify-color-progress-success);
+}
+
+.Toastify__progress-bar--warning {
+  background: var(--toastify-color-progress-warning);
+}
+
+.Toastify__progress-bar--error {
+  background: var(--toastify-color-progress-error);
+}
+
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--info,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--success,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--warning,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--error {
+  background: var(--toastify-color-transparent);
+}
+
+.Toastify__close-button {
+  color: #fff;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: transparent;
+  outline: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.Toastify__toast--rtl .Toastify__close-button {
+  left: 6px;
+  right: unset;
+}
+
+.Toastify__close-button--light {
+  color: #000;
+  opacity: 0.3;
+}
+
+.Toastify__close-button--auto {
+  color: #000;
+  opacity: 0.3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .Toastify__toast-theme--auto {
+    background: var(--toastify-color-dark);
+    color: var(--toastify-text-color-dark);
+  }
+
+  .Toastify__progress-bar-theme--auto {
+    background: var(--toastify-color-progress-dark);
+  }
+
+  .Toastify__close-button--auto {
+    color: #fff;
+    opacity: 0.7;
+  }
+}
+
+.Toastify__close-button > svg {
+  fill: currentColor;
+  height: 16px;
+  width: 14px;
+}
+
+.Toastify__close-button:hover,
+.Toastify__close-button:focus {
+  opacity: 1;
+}
+
+@keyframes Toastify__trackProgress {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.Toastify__progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: left;
+}
+
+.Toastify__progress-bar--animated {
+  animation: Toastify__trackProgress linear 1 forwards;
+}
+
+.Toastify__progress-bar--controlled {
+  transition: transform 0.2s;
+}
+
+.Toastify__progress-bar--rtl {
+  right: 0;
+  left: initial;
+  transform-origin: right;
+  border-bottom-left-radius: initial;
+}
+
+.Toastify__progress-bar--wrp {
+  position: absolute;
+  overflow: hidden;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  border-bottom-left-radius: var(--toastify-toast-bd-radius);
+  border-bottom-right-radius: var(--toastify-toast-bd-radius);
+}
+
+.Toastify__progress-bar--wrp[data-hidden='true'] {
+  opacity: 0;
+}
+
+.Toastify__progress-bar--bg {
+  opacity: var(--toastify-color-progress-bgo);
+  width: 100%;
+  height: 100%;
+}
+
+.Toastify__spinner {
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 100%;
+  border-color: var(--toastify-spinner-color-empty-area);
+  border-right-color: var(--toastify-spinner-color);
+  animation: Toastify__spin 0.65s linear infinite;
+}
+
+@keyframes Toastify__bounceInRight {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(-25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(-5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutRight {
+  20% {
+    opacity: 1;
+    transform: translate3d(-20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInLeft {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(-3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(-10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutLeft {
+  20% {
+    opacity: 1;
+    transform: translate3d(20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(-2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInUp {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(0, 3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0);
+  }
+  75% {
+    transform: translate3d(0, 10px, 0);
+  }
+  90% {
+    transform: translate3d(0, -5px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes Toastify__bounceOutUp {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -2000px, 0);
+  }
+}
+
+@keyframes Toastify__bounceInDown {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, 25px, 0);
+  }
+  75% {
+    transform: translate3d(0, -10px, 0);
+  }
+  90% {
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutDown {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 2000px, 0);
+  }
+}
+
+.Toastify__bounce-enter--top-left,
+.Toastify__bounce-enter--bottom-left {
+  animation-name: Toastify__bounceInLeft;
+}
+
+.Toastify__bounce-enter--top-right,
+.Toastify__bounce-enter--bottom-right {
+  animation-name: Toastify__bounceInRight;
+}
+
+.Toastify__bounce-enter--top-center {
+  animation-name: Toastify__bounceInDown;
+}
+
+.Toastify__bounce-enter--bottom-center {
+  animation-name: Toastify__bounceInUp;
+}
+
+.Toastify__bounce-exit--top-left,
+.Toastify__bounce-exit--bottom-left {
+  animation-name: Toastify__bounceOutLeft;
+}
+
+.Toastify__bounce-exit--top-right,
+.Toastify__bounce-exit--bottom-right {
+  animation-name: Toastify__bounceOutRight;
+}
+
+.Toastify__bounce-exit--top-center {
+  animation-name: Toastify__bounceOutUp;
+}
+
+.Toastify__bounce-exit--bottom-center {
+  animation-name: Toastify__bounceOutDown;
+}
+
+@keyframes Toastify__zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes Toastify__zoomOut {
+  from {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+    transform: translate3d(0, var(--y), 0) scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.Toastify__zoom-enter {
+  animation-name: Toastify__zoomIn;
+}
+
+.Toastify__zoom-exit {
+  animation-name: Toastify__zoomOut;
+}
+
+@keyframes Toastify__flipIn {
+  from {
+    transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(1, 0, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+@keyframes Toastify__flipOut {
+  from {
+    transform: translate3d(0, var(--y), 0) perspective(400px);
+  }
+  30% {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, -20deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, 90deg);
+    opacity: 0;
+  }
+}
+
+.Toastify__flip-enter {
+  animation-name: Toastify__flipIn;
+}
+
+.Toastify__flip-exit {
+  animation-name: Toastify__flipOut;
+}
+
+@keyframes Toastify__slideInRight {
+  from {
+    transform: translate3d(110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInLeft {
+  from {
+    transform: translate3d(-110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInUp {
+  from {
+    transform: translate3d(0, 110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInDown {
+  from {
+    transform: translate3d(0, -110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutRight {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutLeft {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(-110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutDown {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, 500px, 0);
+  }
+}
+
+@keyframes Toastify__slideOutUp {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, -500px, 0);
+  }
+}
+
+.Toastify__slide-enter--top-left,
+.Toastify__slide-enter--bottom-left {
+  animation-name: Toastify__slideInLeft;
+}
+
+.Toastify__slide-enter--top-right,
+.Toastify__slide-enter--bottom-right {
+  animation-name: Toastify__slideInRight;
+}
+
+.Toastify__slide-enter--top-center {
+  animation-name: Toastify__slideInDown;
+}
+
+.Toastify__slide-enter--bottom-center {
+  animation-name: Toastify__slideInUp;
+}
+
+.Toastify__slide-exit--top-left,
+.Toastify__slide-exit--bottom-left {
+  animation-name: Toastify__slideOutLeft;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-right,
+.Toastify__slide-exit--bottom-right {
+  animation-name: Toastify__slideOutRight;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-center {
+  animation-name: Toastify__slideOutUp;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--bottom-center {
+  animation-name: Toastify__slideOutDown;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+@keyframes Toastify__spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Single Page Apps for GitHub Pages: restore the real path after the 404.html redirect. -->
+  <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&');
+        }).join('?');
+        window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+      }
+    }(window.location));
+  </script>
+
+  <!--
+    Per-route <title>, description, canonical, and og:title/description/url are
+    supplied at runtime by react-helmet-async (see src/components/Seo.jsx), so
+    they are intentionally NOT duplicated here. This file keeps only the global,
+    non-varying tags plus a homepage-default title fallback for non-JS crawlers.
+  -->
+  
+  <meta name="keywords" content="Plotune, engineering workspace, requirements management, RMS, event history, Plotune Stream, Plotune Nexus, Plotune Bridge, test automation, MCP">
+  <meta name="author" content="Plotune">
+  <meta name="theme-color" content="#F7F6F2">
+
+  <!-- Open Graph (global, non-varying) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plotune">
+  <meta property="og:image" content="https://www.plotune.net/logo512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <!-- Twitter (global, non-varying) -->
+  <!-- "summary": the only shared image is the square 512x512 logo (a large card needs a wide image). -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://www.plotune.net/logo512.png">
+
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/logo192.png">
+  <link rel="describedby" href="https://www.plotune.net/llms.txt" type="text/markdown">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="Plotune Research" href="https://www.plotune.net/research/rss.xml">
+
+  <!-- Cookie consent (src/consent.js, banner in src/components/CookieConsent.jsx). The choice is
+       kept in localStorage "plotune_consent" as {"v":2,"analytics":bool,"ads":bool}; keep the key and
+       version here in step with src/consent.js (any other version counts as no choice). Google Consent
+       Mode v2 starts denied; analytics_storage follows "analytics", the three ad signals follow "ads",
+       and the LinkedIn Insight Tag is loaded only when "ads" is true. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.__plotuneConsent = null;
+    try {
+      var storedConsent = JSON.parse(window.localStorage.getItem('plotune_consent'));
+      if (storedConsent && storedConsent.v === 2 && typeof storedConsent.analytics === 'boolean' && typeof storedConsent.ads === 'boolean') {
+        window.__plotuneConsent = { analytics: storedConsent.analytics, ads: storedConsent.ads };
+      }
+    } catch (e) { /* storage blocked: treated as no choice yet */ }
+    // Consent Mode v2 defaults, before the Google tag's config runs.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('set', 'ads_data_redaction', true);
+    if (window.__plotuneConsent && (window.__plotuneConsent.analytics || window.__plotuneConsent.ads)) {
+      var adsState = window.__plotuneConsent.ads ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: adsState, ad_user_data: adsState, ad_personalization: adsState, analytics_storage: window.__plotuneConsent.analytics ? 'granted' : 'denied' });
+    }
+  </script>
+
+  <!-- Google tag (gtag.js) for Google Ads conversion tracking (AW-18495931723). The conversions
+       themselves are fired from React, see src/utils/googleAds.js. -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-18495931723"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'AW-18495931723');
+  </script>
+
+  <!-- LinkedIn Insight Tag: loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.lintrk does not exist, so LinkedIn
+       conversion calls are no-ops. -->
+  <script type="text/javascript">
+    _linkedin_partner_id = "10933481";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    window.plotuneLoadLinkedIn = function () {
+      if (window.__plotuneLinkedInLoaded) return;
+      window.__plotuneLinkedInLoaded = true;
+      (function (l) {
+        if (!l) {
+          window.lintrk = function (a, b) { window.lintrk.q.push([a, b]); };
+          window.lintrk.q = [];
+        }
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+      }(window.lintrk));
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadLinkedIn();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.plotune.net/#organization",
+        "name": "Plotune",
+        "url": "https://www.plotune.net/",
+        "logo": "https://www.plotune.net/logo512.png",
+        "description": "Plotune builds an engineering workspace in the cloud, with RMS for requirements and Stream for event history, and the Nexus and Bridge hardware that connects it to real test systems."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.plotune.net/#website",
+        "url": "https://www.plotune.net/",
+        "name": "Plotune",
+        "description": "Plotune is one engineering workspace in the cloud. Add RMS for requirements and Stream for event history to each project, and connect Nexus and Bridge hardware.",
+        "publisher": { "@id": "https://www.plotune.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Plotune",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.plotune.net/",
+        "publisher": { "@id": "https://www.plotune.net/#organization" },
+        "description": "The Plotune workspace holds projects and the tools each one uses. RMS keeps requirements with review, traceability links, test evidence and baselines. Stream keeps one explorable event history from tools, test benches and scripts."
+      },
+      {
+        "@type": "Service",
+        "name": "Plotune Nexus",
+        "provider": { "@id": "https://www.plotune.net/#organization" },
+        "url": "https://www.plotune.net/nexus",
+        "description": "Plotune Nexus is a managed, local-first appliance on Plotune-defined hardware that connects to real test systems and exposes bounded, AI-ready actions over a standard MCP surface. Captured data and artifacts stay local until the team chooses where to send them."
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin="" src="/static/index-BFHJjz3o.js"></script>
+  <link rel="modulepreload" crossorigin="" href="/static/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin="" href="/static/react-DlmbjZJV.js">
+  <link rel="modulepreload" crossorigin="" href="/static/components-B24T9HU1.js">
+  <link rel="modulepreload" crossorigin="" href="/static/lib-Cro7Uxpo.js">
+  <link rel="modulepreload" crossorigin="" href="/static/clsx-DB0hHKMi.js">
+  <link rel="modulepreload" crossorigin="" href="/static/jsx-runtime-LKYXHABd.js">
+  <link rel="modulepreload" crossorigin="" href="/static/attribution-B_cYAbCN.js">
+  <link rel="modulepreload" crossorigin="" href="/static/prerender-OoyOmq9k.js">
+  <link rel="modulepreload" crossorigin="" href="/static/iconBase-DhBwq4mo.js">
+  <link rel="modulepreload" crossorigin="" href="/static/fi-56IWUr21.js">
+  <link rel="modulepreload" crossorigin="" href="/static/consent-DoMpx9_2.js">
+  <link rel="modulepreload" crossorigin="" href="/static/preload-helper-7y9sWmk5.js">
+  <link rel="stylesheet" crossorigin="" href="/static/index-DM2BGcCS.css">
+<link rel="modulepreload" as="script" crossorigin="" href="/static/ResearchArticle-p61mfmoC.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/lib-CTTP4Es4.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/articles-CNjMkx0D.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/benchmark-CTaqIF2u.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/solutions-CimOGUfS.js"><title data-head="">Requirements traceability matrix: a worked example for hardware | Plotune Research</title><meta name="description" content="What a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download." data-head=""><link rel="canonical" href="https://www.plotune.net/research/articles/requirements-traceability-matrix/" data-head=""><link rel="alternate" type="text/markdown" href="https://www.plotune.net/research/articles/requirements-traceability-matrix/index.md" data-head=""><meta property="og:title" content="Requirements traceability matrix: a worked example for hardware | Plotune Research" data-head=""><meta property="og:description" content="What a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download." data-head=""><meta property="og:url" content="https://www.plotune.net/research/articles/requirements-traceability-matrix/" data-head=""><meta name="twitter:title" content="Requirements traceability matrix: a worked example for hardware | Plotune Research" data-head=""><meta name="twitter:description" content="What a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download." data-head=""><meta name="plotune:tag" content="rms-guide" data-head=""><link rel="modulepreload" as="script" crossorigin="" href="/static/requirements-traceability-matrix-DbEW9Ozi.js"><link rel="stylesheet" crossorigin="" href="/static/guides-CbCRJrmt.css"></head>
+<body>
+  <div id="root"><div class="app site-public"><div class="research-site"><header class="research-header"><div class="research-brand"><a class="research-brand-plotune" href="/" aria-label="Plotune home"><img alt="" src="/static/logo-C_1zPeN1.png"><span translate="no">Plotune</span></a><a aria-label="Plotune Research home" href="/research" data-discover="true"><strong translate="no">Research</strong></a></div><button class="research-menu" aria-expanded="false">Menu</button><nav class=""><a class="" href="/research" data-discover="true">Overview</a><a class="" href="/research/reports" data-discover="true">Reports</a><a class="" href="/research/reports#guides" data-discover="true">Guides</a><a class="" href="/research/methodology" data-discover="true">Methodology</a><div class="rss-control"><button class="rss-button" aria-label="RSS options" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"></circle><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"></path></svg></button></div><a class="research-login" href="/login" data-discover="true">Log in</a><a class="research-register" href="/register" data-discover="true">Register</a></nav></header><main><article class="research-article" data-plotune-tag="rms-guide"><header><p>Requirements guides</p><h1>Requirements traceability matrix: a worked example for hardware</h1><div class="research-meta" aria-label="Study metadata"><span>Requirements guides</span><span>8 min read</span><span>Published 2026-12-01</span></div></header><p>A requirements traceability matrix (RTM) is a table that links every requirement to the tests that verify it, and every test back to the requirement it exists for. Read one way, it answers "is each requirement verified?". Read the other way, it answers "why does this test exist?". For a hardware team, a useful matrix also records the result of each test and the level it was run at, because a pass on a bench prototype is not the same evidence as a pass on a pre-production unit. This guide builds one on a small product, shows the three gaps it must reveal, and ends with a template you can download.</p>
+<h2>Why the matrix is worth the effort</h2>
+<p>A requirement that nobody tests is a requirement nobody knows is met. Finding that out late is expensive. A NASA study of hardware and software systems estimated how the cost of fixing a requirements error grows with the phase in which it is found. Its composite of three estimation methods puts the factor at 3 to 8 times in design, 7 to 16 times during build, 21 to 78 times in integration and test, and 29 to more than 1,500 times in operations, compared with fixing it while the requirements are being written.</p>
+<figure class="gd-figure ce" aria-labelledby="ce-cap"><div class="ce-chart" role="img" aria-label="Relative cost to fix a requirements error. Found in requirements: 1. Design: 3 to 8. Build: 7 to 16. Integration and test: 21 to 78. Operations: 29 to 1615."><div class="ce-row" aria-hidden="true"><span class="ce-phase">Requirements</span><span class="ce-track"><i class="ce-grid" style="left: 0%;"></i><i class="ce-grid" style="left: 30.2936%;"></i><i class="ce-grid" style="left: 60.5872%;"></i><i class="ce-grid" style="left: 90.8807%;"></i><span class="ce-bar" style="left: 0%; width: max(10px, 0%);"></span></span><span class="ce-val">1×</span></div><div class="ce-row" aria-hidden="true"><span class="ce-phase">Design</span><span class="ce-track"><i class="ce-grid" style="left: 0%;"></i><i class="ce-grid" style="left: 30.2936%;"></i><i class="ce-grid" style="left: 60.5872%;"></i><i class="ce-grid" style="left: 90.8807%;"></i><span class="ce-bar" style="left: 14.4537%; width: max(10px, 12.9041%);"></span></span><span class="ce-val">3× to 8×</span></div><div class="ce-row" aria-hidden="true"><span class="ce-phase">Build</span><span class="ce-track"><i class="ce-grid" style="left: 0%;"></i><i class="ce-grid" style="left: 30.2936%;"></i><i class="ce-grid" style="left: 60.5872%;"></i><i class="ce-grid" style="left: 90.8807%;"></i><span class="ce-bar" style="left: 25.601%; width: max(10px, 10.8761%);"></span></span><span class="ce-val">7× to 16×</span></div><div class="ce-row" aria-hidden="true"><span class="ce-phase">Integration and test</span><span class="ce-track"><i class="ce-grid" style="left: 0%;"></i><i class="ce-grid" style="left: 30.2936%;"></i><i class="ce-grid" style="left: 60.5872%;"></i><i class="ce-grid" style="left: 90.8807%;"></i><span class="ce-bar" style="left: 40.0547%; width: max(10px, 17.2636%);"></span></span><span class="ce-val">21× to 78×</span></div><div class="ce-row" aria-hidden="true"><span class="ce-phase">Operations</span><span class="ce-track"><i class="ce-grid" style="left: 0%;"></i><i class="ce-grid" style="left: 30.2936%;"></i><i class="ce-grid" style="left: 60.5872%;"></i><i class="ce-grid" style="left: 90.8807%;"></i><span class="ce-bar" style="left: 44.3013%; width: max(10px, 52.8858%);"></span></span><span class="ce-val">29× to 1615×</span></div><div class="ce-row ce-axis" aria-hidden="true"><span class="ce-phase"></span><span class="ce-track"><span class="ce-tick" style="left: 0%;">1×</span><span class="ce-tick" style="left: 30.2936%;">10×</span><span class="ce-tick" style="left: 60.5872%;">100×</span><span class="ce-tick" style="left: 90.8807%;">1000×</span></span><span class="ce-val"></span></div></div><figcaption id="ce-cap">Relative cost to fix a requirements error, by the phase where it is found (log scale). Composite of three estimation methods for hardware and software systems, Table 13 in Stecklein et al., NASA Johnson Space Center, 2004.</figcaption></figure>
+<p>A matrix does not prevent requirement errors. It makes the missing links visible while they are still cheap: a requirement with no test is easy to see in a matrix and easy to miss in a folder of test reports.</p>
+<h2>The columns that matter</h2>
+<p>ISO/IEC/IEEE 29148, the international standard for requirements engineering, defines what a good requirement looks like and the attributes requirements carry. For the matrix itself, the NASA Systems Engineering Handbook gives an example requirements verification matrix and suggests the minimum information it should hold. Its columns, condensed, are the ones most hardware teams need:</p>
+<table tabindex="0"><thead><tr><th>Column</th><th>What it holds</th><th>Why it matters</th></tr></thead><tbody><tr><td>Requirement ID</td><td>A unique identifier</td><td>Links survive renaming and reordering</td></tr><tr><td>Requirement text</td><td>The "shall" statement</td><td>The test is written against this wording</td></tr><tr><td>Source</td><td>The document and paragraph it comes from</td><td>Backward trace to the parent or customer</td></tr><tr><td>Verification method</td><td>Test, analysis, inspection or demonstration</td><td>Not every requirement is verified by a test</td></tr><tr><td>Success criteria</td><td>What counts as a pass</td><td>Removes argument at review time</td></tr><tr><td>Phase or level</td><td>Where the verification is done</td><td>A bench pass is not a production pass</td></tr><tr><td>Results</td><td>The document that holds the evidence</td><td>The proof, not a claim of proof</td></tr></tbody></table>
+<p>Two columns are worth adding for a team that changes requirements while it builds: the <strong>revision</strong> of the requirement each test was run against, and the <strong>level reached</strong> by each run. Without them the matrix cannot tell a current pass from an old one.</p>
+<h2>Forward and backward traceability</h2>
+<p>Forward traceability starts from a requirement and follows it down to design and tests: every requirement must reach at least one verification. Backward traceability starts from a test, or a lower-level requirement, and follows it up: everything must trace to a reason. The NASA handbook asks for both directions, which it calls bidirectional traceability, between stakeholder expectations, requirements at each level, design documents, and test plans and procedures. It is direct about the backward case: a requirement with no parent is either an acceptable self-derived requirement, or a sign that the trace is flawed or that the requirement is gold plating.</p>
+<p>A matrix that is only filled in one direction hides half the problems. Teams usually fill it forward, from the requirements list, so the tests nobody can explain never show up.</p>
+<h2>A worked example: a handheld gas detector</h2>
+<p>The example below is <strong>sample data</strong>: GD-1, a handheld carbon monoxide detector invented for this guide. It has 14 requirements and 16 test cases, and three levels of evidence: L1 on the bench, L2 on prototypes, L3 on pre-production units. Each requirement states the level its verification must reach.</p>
+<p>Use the filters to show the gaps, select a requirement to light its tests, or select a test to light its requirement. Then change the alarm threshold in GD-01 from 50 ppm to 35 ppm and watch what happens to its results.</p>
+<figure class="gd-figure rtm" aria-labelledby="rtm-cap"><div class="rtm-tools"><div class="rtm-filters" role="group" aria-label="Show"><button type="button" class="gd-chip" aria-pressed="true">All <span class="gd-count">14</span></button><button type="button" class="gd-chip" aria-pressed="false">No test <span class="gd-count">2</span></button><button type="button" class="gd-chip" aria-pressed="false">Test without requirement <span class="gd-count">2</span></button><button type="button" class="gd-chip" aria-pressed="false">Passed below level <span class="gd-count">2</span></button><button type="button" class="gd-chip" aria-pressed="false">Failed or not run <span class="gd-count">2</span></button><button type="button" class="gd-chip" aria-pressed="false">Stale <span class="gd-count">0</span></button></div><button type="button" class="gd-chip rtm-flip" aria-pressed="false">Change GD-01: 50 ppm to 35 ppm</button></div><div class="rtm-grid" style="--cols: 16;"><div class="rtm-head"><span class="rtm-corner">Requirement <span aria-hidden="true">/ test case</span></span><span class="rtm-tcols" role="group" aria-label="Test cases"><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-01 CO step to 50 ppm, alarm time" title="CO step to 50 ppm, alarm time">01</button><button type="button" class="rtm-th" data-state="below" aria-pressed="false" aria-label="TC-02 CO ramp, alarm threshold" title="CO ramp, alarm threshold">02</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-03 Sound level at 30 cm" title="Sound level at 30 cm">03</button><button type="button" class="rtm-th" data-state="below" aria-pressed="false" aria-label="TC-04 Runtime at 20 °C" title="Runtime at 20 °C">04</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-05 Readability at 1000 lux" title="Readability at 1000 lux">05</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-06 Drop test, 26 drops" title="Drop test, 26 drops">06</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-07 Alarm log entry" title="Alarm log entry">07</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-08 Log time stamp accuracy" title="Log time stamp accuracy">08</button><button type="button" class="rtm-th" data-state="fail" aria-pressed="false" aria-label="TC-09 Charge time 10 to 90 %" title="Charge time 10 to 90 %">09</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-10 Sensor age warning" title="Sensor age warning">10</button><button type="button" class="rtm-th" data-state="notrun" aria-pressed="false" aria-label="TC-11 Keypad with gloves" title="Keypad with gloves">11</button><button type="button" class="rtm-th" data-state="below" aria-pressed="false" aria-label="TC-12 Water jet test" title="Water jet test">12</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-13 Low battery warning" title="Low battery warning">13</button><button type="button" class="rtm-th" data-state="pass" aria-pressed="false" aria-label="TC-14 Dock pairing time" title="Dock pairing time">14</button><button type="button" class="rtm-th" data-state="orphan" aria-pressed="false" aria-label="TC-15 Vibration endurance, 2 h" title="Vibration endurance, 2 h">15</button><button type="button" class="rtm-th" data-state="orphan" aria-pressed="false" aria-label="TC-16 Backlight flicker check" title="Backlight flicker check">16</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-01</b><span class="rtm-text">The detector shall alarm within 10 s when carbon monoxide reaches 50 ppm.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"><i class="rtm-dot" data-state="below"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-01</button><button type="button" class="rtm-tchip" data-state="below" aria-pressed="false">TC-02</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-02</b><span class="rtm-text">The alarm shall be at least 85 dB at 30 cm.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-03</button></span></div><div class="rtm-row" data-state="below"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-03</b><span class="rtm-text">The detector shall run 12 h on a full charge at 20 °C.</span><span class="rtm-state" data-state="below">Passed below required level</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="below"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="below" aria-pressed="false">TC-04</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-04</b><span class="rtm-text">The display shall stay readable in 1000 lux ambient light.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-05</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-05</b><span class="rtm-text">The housing shall survive a 1.5 m drop onto concrete.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-06</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-06</b><span class="rtm-text">The detector shall log each alarm with a time stamp.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-07</button><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-08</button></span></div><div class="rtm-row" data-state="fail"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-07</b><span class="rtm-text">Charging from 10 % to 90 % shall take no more than 3 h.</span><span class="rtm-state" data-state="fail">Failed</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="fail"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="fail" aria-pressed="false">TC-09</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-08</b><span class="rtm-text">The detector shall warn when the sensor is older than 24 months.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-10</button></span></div><div class="rtm-row" data-state="notest"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-09</b><span class="rtm-text">The detector shall run a self-test at every power on.</span><span class="rtm-state" data-state="notest">No test</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"></span></div><div class="rtm-row" data-state="notrun"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-10</b><span class="rtm-text">The keypad shall work with work gloves on.</span><span class="rtm-state" data-state="notrun">Not run</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="notrun"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="notrun" aria-pressed="false">TC-11</button></span></div><div class="rtm-row" data-state="below"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-11</b><span class="rtm-text">The housing shall keep out water jets from any direction.</span><span class="rtm-state" data-state="below">Passed below required level</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="below"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="below" aria-pressed="false">TC-12</button></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-12</b><span class="rtm-text">A low battery warning shall appear at 15 % charge.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-13</button></span></div><div class="rtm-row" data-state="notest"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-13</b><span class="rtm-text">The alarm log shall survive a full battery drain.</span><span class="rtm-state" data-state="notest">No test</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"></span></div><div class="rtm-row" data-state="pass"><button type="button" class="rtm-req" aria-pressed="false"><b>GD-14</b><span class="rtm-text">The detector shall pair with its docking station within 5 s.</span><span class="rtm-state" data-state="pass">Verified</span></button><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="pass"></i></span><span class="rtm-cell"></span><span class="rtm-cell"></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="pass" aria-pressed="false">TC-14</button></span></div><div class="rtm-row rtm-orphans" data-state="orphan"><span class="rtm-req rtm-req--static"><b>None</b><span class="rtm-text">Test cases linked to no requirement.</span></span><span class="rtm-cells" aria-hidden="true"><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"></span><span class="rtm-cell"><i class="rtm-dot" data-state="orphan"></i></span><span class="rtm-cell"><i class="rtm-dot" data-state="orphan"></i></span></span><span class="rtm-chips"><button type="button" class="rtm-tchip" data-state="orphan" aria-pressed="false">TC-15</button><button type="button" class="rtm-tchip" data-state="orphan" aria-pressed="false">TC-16</button></span></div></div><p class="rtm-detail" aria-live="polite">Pick a requirement or a test case to see what it is linked to.</p><ul class="gd-legend" aria-label="Legend"><li><i class="rtm-dot" data-state="pass"></i>Verified</li><li><i class="rtm-dot" data-state="below"></i>Passed below required level</li><li><i class="rtm-dot" data-state="fail"></i>Failed</li><li><i class="rtm-dot" data-state="notrun"></i>Not run</li><li><i class="rtm-dot" data-state="stale"></i>Result is stale (requirement changed)</li><li><i class="rtm-dot" data-state="orphan"></i>Test without requirement</li></ul><figcaption id="rtm-cap">Sample data: GD-1, a handheld gas detector invented for this guide. 14 requirements, 16 test cases, three levels (L1 bench, L2 prototype, L3 pre-production).</figcaption></figure>
+<p class="gd-bridge">This is a picture with sample data. <a href="/register/?from=rtm-guide">Build the live one with your own requirements</a>.</p>
+<h2>The three gaps a matrix must reveal</h2>
+<p><strong>A requirement with no test.</strong> GD-09 (self-test at power on) and GD-13 (alarm log survives a battery drain) have no test case. They may be met; nobody can show it. In a review these are the first rows to discuss: write a test, choose another verification method, or agree that the requirement is not needed.</p>
+<p><strong>A test with no requirement.</strong> TC-15 (vibration endurance) and TC-16 (backlight flicker) pass, but verify nothing in the specification. Either a requirement is missing, which is common for vibration, or the test is spending bench time on something nobody asked for. Backward traceability is the only way to find these.</p>
+<p><strong>A test that passed below the level it must reach.</strong> GD-03 (12 h runtime) and GD-11 (water jets) passed on prototypes, but both requirements must be shown on pre-production units. A matrix that only records pass and fail shows these rows as green. The required level and the level reached have to sit side by side in the matrix to catch it.</p>
+<p>The example also has one failure (TC-09, charge time) and one test that has not run (TC-11, keypad with gloves). Those are visible in any test report. The three gaps above are not, which is why they are the reason to keep a matrix.</p>
+<h2>When a requirement changes</h2>
+<p>Change GD-01 in the matrix above and its two results turn stale. They were run against the 50 ppm wording; the requirement now says 35 ppm. The tests may still be valid, or the threshold in TC-01 may need to change, but until someone looks, a pass recorded against revision 1 says nothing about revision 2.</p>
+<p>This is the most common way a matrix goes wrong over a project: it stays green while the requirements under it move. Recording the revision a test was run against is what makes the stale results visible.</p>
+<h2>What breaks when the matrix lives in a spreadsheet</h2>
+<p>A spreadsheet is a fine way to start, and the template below is one. The problems show up as the project grows:</p>
+<ul>
+<li><strong>Copies drift.</strong> The matrix is a copy of the requirements and of the test results. Each update to either has to be made twice, by hand, and the copy is the one that falls behind. (<a href="/rms/#rms-proof">How results land on the requirement instead</a>)</li>
+<li><strong>Revisions are not tracked.</strong> A cell can be edited without anyone seeing what it said before, so a test can silently end up verifying a different sentence from the one it was written for. (<a href="/rms/#rl-change">What a reworded requirement touches</a>)</li>
+<li><strong>Many-to-many links get flattened.</strong> One requirement with three tests becomes three rows, or one row with three IDs in a cell. Both make the backward view hard to build. (<a href="/rms/#rl-thread">Following the links both ways</a>)</li>
+<li><strong>Nothing stops a gap.</strong> A filter shows the empty test column today; nothing warns you when a new requirement is added without one tomorrow. (<a href="/rms/#rms-proof">Requirements with no test, shown as they appear</a>)</li>
+<li><strong>Review and approval happen elsewhere.</strong> The matrix records links, not who approved the requirement text that the tests were written against. (<a href="/rms/#rl-change">Review and approval on the change itself</a>)</li>
+</ul>
+<h2>When to move it into a system</h2>
+<p>Keep the spreadsheet while one person owns the requirements and the tests, and the list fits on a screen. Move the matrix into requirements management software when any of these becomes true: several people change requirements, requirements change after tests have been written, someone outside the team (a customer or an auditor) will ask to see the trace, or the same product ships in variants that share most requirements. The point of the move is that the matrix stops being a document someone maintains and becomes a view of links that exist anyway.</p>
+<h2>Download the template</h2>
+<p>The sample set comes in two forms. The CSV template holds the rows above, one line per requirement and test pair, with the requirement revision, the required level and the level reached; it is for working in a spreadsheet. Replace the rows with your own and keep the columns.</p>
+<p>The ReqIF file holds the same 14 sample requirements, to open in a free workspace: requirements management software imports it, and Plotune RMS brings it in as drafts for review. It carries the requirements only; you add the test cases in the workspace.</p>
+<p class="gd-downloads"><a class="gd-download" href="/research/requirements-traceability-matrix-sample.csv" download="">CSV template for a spreadsheet</a> <a class="gd-download gd-download--quiet" href="/research/gd-1-sample-requirements.reqif" download="">ReqIF file to open in a free workspace</a></p>
+<h2>In Plotune RMS</h2>
+<p>In <a href="/rms/">Plotune RMS</a> the matrix is not a separate file. Each test case is linked to the requirement revision it was written for, each run records its result and the level it reached, and a reworded requirement shows which tests were written for the old text before a person approves the change. Requirements without a test, and passes below the required level, show on their own. You can <a href="/register/?from=rtm-guide">create a free workspace</a>, import the sample ReqIF file and add the tests yourself.</p>
+<h2>Sources</h2>
+<ul>
+<li>Stecklein, J. M., Dabney, J., Dick, B., Haskins, B., Lovell, R. and Moroney, G., <a href="https://ntrs.nasa.gov/citations/20100036670">Error Cost Escalation Through the Project Life Cycle</a>, NASA Johnson Space Center, 2004 (NTRS 20100036670). Abstract and Table 13, systems cost factors.</li>
+<li>NASA, <a href="https://ntrs.nasa.gov/citations/20170001761">NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev2</a>. Section 6.2 (requirements management and bidirectional traceability), Table 4.2-2 (requirements metadata), Appendix D (requirements verification matrix).</li>
+<li>IEEE, <a href="https://standards.ieee.org/ieee/29148/6937/">ISO/IEC/IEEE 29148:2018, Systems and software engineering: Life cycle processes, Requirements engineering</a>, abstract.</li>
+</ul></article></main><footer class="research-footer"><span>(c) 2026 <span translate="no">Plotune</span> <span translate="no">Research</span></span><a href="/research/rss.xml">RSS feed</a><button type="button" class="research-cookie-settings">Cookie settings</button></footer></div></div><section class="Toastify" aria-live="polite" aria-atomic="false" aria-relevant="additions text" aria-label="Notifications Alt+T"></section></div>
+
+
+</body></html>

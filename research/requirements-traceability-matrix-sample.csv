@@ -1,0 +1,19 @@
+Requirement ID,Requirement,Revision,Required level,Verification method,Test case ID,Test case,Run date,Result,Level reached,Status
+GD-01,The detector shall alarm within 10 s when carbon monoxide reaches 50 ppm.,1,L3,Test,TC-01,"CO step to 50 ppm, alarm time",2026-10-14,Pass,L3,Verified
+GD-01,The detector shall alarm within 10 s when carbon monoxide reaches 50 ppm.,1,L3,Test,TC-02,"CO ramp, alarm threshold",2026-09-02,Pass,L2,Passed below required level
+GD-02,The alarm shall be at least 85 dB at 30 cm.,1,L2,Test,TC-03,Sound level at 30 cm,2026-09-05,Pass,L2,Verified
+GD-03,The detector shall run 12 h on a full charge at 20 °C.,1,L3,Test,TC-04,Runtime at 20 °C,2026-09-18,Pass,L2,Passed below required level
+GD-04,The display shall stay readable in 1000 lux ambient light.,1,L2,Demonstration,TC-05,Readability at 1000 lux,2026-09-09,Pass,L2,Verified
+GD-05,The housing shall survive a 1.5 m drop onto concrete.,1,L3,Test,TC-06,"Drop test, 26 drops",2026-10-21,Pass,L3,Verified
+GD-06,The detector shall log each alarm with a time stamp.,1,L1,Test,TC-07,Alarm log entry,2026-08-12,Pass,L1,Verified
+GD-06,The detector shall log each alarm with a time stamp.,1,L1,Test,TC-08,Log time stamp accuracy,2026-08-12,Pass,L1,Verified
+GD-07,Charging from 10 % to 90 % shall take no more than 3 h.,1,L2,Test,TC-09,Charge time 10 to 90 %,2026-09-20,Fail,L2,Failed
+GD-08,The detector shall warn when the sensor is older than 24 months.,1,L1,Analysis,TC-10,Sensor age warning,2026-08-20,Pass,L1,Verified
+GD-09,The detector shall run a self-test at every power on.,1,L2,Test,,,,,,No test
+GD-10,The keypad shall work with work gloves on.,1,L2,Demonstration,TC-11,Keypad with gloves,,Not run,,Not run
+GD-11,The housing shall keep out water jets from any direction.,1,L3,Test,TC-12,Water jet test,2026-09-24,Pass,L2,Passed below required level
+GD-12,A low battery warning shall appear at 15 % charge.,1,L1,Test,TC-13,Low battery warning,2026-08-15,Pass,L1,Verified
+GD-13,The alarm log shall survive a full battery drain.,1,L2,Test,,,,,,No test
+GD-14,The detector shall pair with its docking station within 5 s.,1,L2,Test,TC-14,Dock pairing time,2026-09-11,Pass,L2,Verified
+,,,,,TC-15,"Vibration endurance, 2 h",2026-09-27,Pass,L2,Test without requirement
+,,,,,TC-16,Backlight flicker check,2026-08-28,Pass,L1,Test without requirement

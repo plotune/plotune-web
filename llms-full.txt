@@ -152,11 +152,17 @@ Source: https://www.plotune.net/research
 
 TopicSort
 
+## Guides
+
+How to do the requirements work: a traceability matrix, requirements in Jira, leaving DOORS.
+
+[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)
+
 ## Published reports
 
- 12 reports
+ 15 reports
 
-[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
+[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
 
 Source: https://www.plotune.net/research/reports
 
@@ -3757,6 +3763,606 @@ Agentic Test & Development: how a bounded operation set and a policy-first harne
 [See the full picture →](https://www.plotune.net/solutions/agentic-test-development?article=decision-model-agent-guardrails&entry_source=direct)
 
 Source: https://www.plotune.net/research/articles/decision-model-agent-guardrails
+
+---
+
+# Moving requirements out of DOORS: what to keep, what to leave behind
+
+Requirements guides
+
+
+
+Requirements guides  7 min read  Published 2026-12-01
+
+Moving requirements out of DOORS is mostly a question of what you keep. The objects, their attributes and the links between them can travel to another system through ReqIF, the exchange format DOORS supports. The baselines and the change history of each module do not travel as such; you decide how long they must stay readable and keep them on purpose. The safe way through is a pilot: export one module, import it, and reconcile counts, links and a sample of objects before you move the rest. This guide walks through each step, and shows what survives the export, item by item.
+
+ 
+
+## What a DOORS module holds
+
+ 
+
+IBM's documentation describes the parts that matter for a migration:
+
+ 
+
+- Objects.  Each row in a module is an object, and objects can be arranged in a hierarchy in formal modules. The hierarchy is usually the chapter structure of the specification.
+ 
+- Attributes.  An attribute has a type, a definition and a value. The definition says whether it belongs to the module, to objects, or to both. Most of a team's own process lives here: status, owner, verification method, safety class.
+ 
+- Links.  Links are stored in link modules, subdivided into linksets, each holding the links from one module to another. External links are not stored in link modules.
+ 
+- Baselines.  A baseline is a read-only version of a module that captures it at one moment. It includes the module's history up to that point.
+ 
+- History.  DOORS records changes to the data; IBM's getting-started guide gives the example that editing an attribute records both the old and the new value, and that you can look at the history of a module, an object or the sessions of a module.
+ 
+- Suspect links.  Linked objects are marked as having suspect links when the object they link to has changed.
+
+ 
+
+Before you plan, count these per module: objects, attributes in use, linksets and the modules they reach, baselines that someone may need to open again.
+
+ 
+
+## How ReqIF carries it
+
+ 
+
+DOORS supports two interchange formats, RIF and ReqIF, and IBM documents ReqIF support from DOORS 9.4 onward, for ReqIF versions 1.0, 1.1 and 1.2. In DOORS you export a ReqIF definition, made of one or more formal modules, as an XML file that IBM calls a ReqIF package. The export needs permission to partition data and modify access to the project, the modules must not be open, and the public views you can access are included.
+
+ 
+
+ReqIF itself, the Requirements Interchange Format published by the Object Management Group (version 1.2 in 2016), lists the features it handles: a hierarchical structure of requirements, formatted text as a subset of XHTML, references to binary files, unique identifiers, attributes with separate definitions and values, relations between requirements with a freely definable meaning, groups of relations, and marking information as not editable. Each element also carries the date and time of its last change.
+
+ 
+
+Baselines and change history are not on that list. The specification is also candid that information can be lost when tools with different capabilities exchange a file, and that partners should agree on tools and capabilities before they exchange.
+
+ 
+
+## What survives the export
+
+ 
+
+Step through the items a module holds. Each one shows whether ReqIF carries it, what to watch, and what to check after import.
+
+ 
+
+DOORS module
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+-
+
+ReqIF package
+
+Objects and their hierarchy: Carried
+
+Each row of a DOORS module is an object, and objects nest in a hierarchy. ReqIF has a specification that "contains a hierarchical structure of requirements", so the tree travels.
+
+Check after import. Count objects per module, and compare the outline (heading numbers) of the first and last chapters.
+
+1 of 7
+
+What survives a DOORS export to ReqIF. Verdicts from the OMG ReqIF 1.2 specification and IBM's DOORS documentation; how your own tools handle each item is what the pilot finds out.
+
+ 
+
+This is a picture with sample verdicts. [Run the import yourself in a free workspace](https://www.plotune.net/register/?from=doors-guide) with [a small ReqIF file to try the import with](https://www.plotune.net/research/gd-1-sample-requirements.reqif).
+
+ 
+
+## A step by step plan
+
+ 
+
+- Inventory.  List every module, its object count, the attributes in use with their types and enumeration values, the linksets and where they point, and the baselines in use. This list is the yardstick for the whole migration.
+ 
+- Decide what you keep.  Not every attribute is still used, and not every module is still live. Agree which modules move, which attributes map to which fields in the target, and which modules are archived instead.
+ 
+- Pick a pilot module.  Choose one that is small enough to check by hand but has the hard parts: tables, symbols, embedded pictures, enumerations and links to at least one other module. Include the linked module in the same export so the links can arrive.
+ 
+- Export and import.  Create a ReqIF definition with the pilot modules, export the package, and import it into the target with a preview, so that type mapping happens before anything is written.
+ 
+- Reconcile.  Compare counts, check link integrity, and spot-check objects, as described below. Fix the mapping and repeat until the numbers match or every difference is explained.
+ 
+- Plan the rest in waves.  Group the remaining modules so that each wave carries both ends of its links. Freeze editing in DOORS for a module once its wave starts.
+ 
+- Cut over, and keep DOORS readable.  After the last wave, set the old database to read-only for the period you decided, so that history and baselines can still be opened.
+
+ 
+
+## How to check nothing was lost
+
+ 
+
+Counts.  Objects per module, non-empty values per attribute, and links per linkset must match. A count that does not match is either a mapping error or a known, explained gap, never a rounding issue.
+
+ 
+
+Link integrity.  In ReqIF a relation joins a source and a target requirement, so a link whose other end was not exported cannot arrive. List those links before the export; after import, every remaining link should resolve on both ends.
+
+ 
+
+Spot checks.  Open a sample of objects side by side, weighted toward the difficult ones: tables, lists, symbols, embedded files. IBM notes that symbol characters that cannot be exported in ReqIF format are reported with the object, module and attribute that hold them.
+
+ 
+
+Identifiers.  Keep the DOORS identifier of each object as an attribute in the target. It is how people will search for requirements by the number they know, and how a second import can update records instead of duplicating them.
+
+ 
+
+The table below shows the shape of a reconciliation for one pilot module. It is sample data, invented for this guide.
+
+ 
+
+| Count | In DOORS | After import | Result |
+| --- | --- | --- | --- |
+| Objects | 412 | 412 | Match |
+| Attribute values (non-empty) | 3,104 | 3,104 | Match |
+| Links inside the module set | 371 | 371 | Match |
+| Links to modules not exported | 17 | 0 | Expected: the other end was not in the package |
+| Embedded files | 23 | 21 | Two files to open and fix by hand |
+
+Sample data: the reconciliation of one invented pilot module. Bar lengths use a square-root scale so small counts stay visible.
+
+ 
+
+## What to do with history and baselines
+
+ 
+
+History and baselines are the part teams worry about most, and the part ReqIF does not carry. Decide per module, with whoever will ask for them later:
+
+ 
+
+- Which baselines must stay readable.  Usually the ones tied to a release, a design review or a delivery to a customer. Export each of these as it was, or keep the database where they can be opened. In the new system, baselines start again from the first one you freeze ([how that looks](https://www.plotune.net/rms/#rl-baseline)).
+ 
+- How long the history must be kept.  Your quality process or contract may set a period. The cheapest way to keep it is to keep the old database read-only for that period, rather than convert it.
+ 
+- What starts fresh.  The current text of each requirement becomes revision one in the new system, with the DOORS identifier and a note that its earlier history is in the archive. From then on every change is reviewed and recorded again ([how that looks](https://www.plotune.net/rms/#rl-change)).
+
+ 
+
+This is a decision to write down, not a technical limit to work around. Teams that skip it end up keeping a full DOORS installation alive because nobody can say which baseline someone might still need.
+
+ 
+
+## In Plotune RMS
+
+ 
+
+[Plotune RMS](https://www.plotune.net/rms/) imports ReqIF 1.2 files. You choose the file and the product, preview every object and relation, give a reason and apply; requirements arrive as drafts for your team to review. A requirement without acceptance criteria is rejected unless you tick the option that allows it, so it is marked for definition before approval. It keeps each partner identifier, so importing the same file again changes nothing and an updated file updates the records it already has. From there every revision is reviewed and approved, and baselines start with the first one you freeze. You can [create a free workspace](https://www.plotune.net/register/?from=doors-guide) and import a pilot module, or start with [the small sample file](https://www.plotune.net/research/gd-1-sample-requirements.reqif).
+
+ 
+
+## Sources
+
+ 
+
+- IBM, [Exchanging requirements with other databases](https://www.ibm.com/docs/SSYQBZ_9.7.2/com.ibm.doors.administering.doc/topics/c_aboutRIF.html), DOORS 9.7.2 documentation: RIF and ReqIF support, ReqIF versions from DOORS 9.4, ReqIF definitions and packages.
+ 
+- IBM, [Exporting ReqIF packages](https://www.ibm.com/docs/SSYQBZ_9.7.0/com.ibm.doors.administering.doc/topics/t_exportingaRIFpackage.html), DOORS 9.7.0 documentation: permissions, closed modules, public views, symbol characters.
+ 
+- IBM, [Objects in DOORS](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.2?topic=modules-objects-in-engineering-requirements-management-doors) and [Attributes](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.2?topic=modules-attributes), DOORS 9.7.2 documentation.
+ 
+- IBM, [Creating link modules](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.2?topic=pairings-creating-link-modules), DOORS 9.7.2 documentation: link modules, linksets, external links.
+ 
+- IBM, [Baselines](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.1?topic=requirements-baselines), DOORS 9.7.1 documentation.
+ 
+- IBM, [Tracking changes to DOORS data](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.2?topic=requirements-tracking-changes-engineering-management-doors-data), DOORS 9.7.2 documentation: history, suspect links.
+ 
+- IBM, [Getting Started with Rational DOORS](https://public.dhe.ibm.com/software/rationalsdp/documentation/product_doc/DOORS/version_9-2/doors_getting_started.pdf), version 9.2: history records old and new values.
+ 
+- Object Management Group, [Requirements Interchange Format (ReqIF) 1.2](https://www.omg.org/spec/ReqIF/1.2/PDF), formal/2016-07-01, 2016: clause 7 (features and tool capabilities), 10.4 (relations), 10.6.3 (XHTML content), lastChange.
+
+Source: https://www.plotune.net/research/articles/moving-requirements-out-of-doors
+
+---
+
+# Requirements management in Jira: what works, and where hardware teams hit the limit
+
+Requirements guides
+
+
+
+Requirements guides  7 min read  Published 2026-12-01
+
+Requirements management in Jira works well for a team that needs requirements as tracked work: a requirement becomes a work item of its own type, with its own fields, a workflow from draft to approved, and links to the tests and tasks that implement it. Where hardware teams in regulated work hit the limit is not tracking but evidence: an approval tied to one revision of the text, a frozen baseline, a test pinned to the wording it was written for, and results that say at what level they were reached. Atlassian's own documentation describes the first set; it does not describe the second. This guide maps both, need by need.
+
+ 
+
+Everything below about Jira is taken from Atlassian's Jira Cloud documentation, read on 1 December 2026 and linked at the end. Where we say the documentation does not describe something, that is what we found, not a claim that no configuration or app can do it.
+
+ 
+
+## What Jira does well for requirements
+
+ 
+
+A requirement can be its own kind of item.  Atlassian's administration guide says a Jira administrator can create new work types "to represent different pieces of work for your teams". A team can add a Requirement work type next to stories and bugs, and give it custom fields such as rationale, verification method or source document. Admins create fields that can be used in any space; the field type is chosen once and cannot be changed after the field is created.
+
+ 
+
+Links are first-class.  Jira links work items to each other, and administrators can add link types with their own name and their own outward and inward description, for example "verifies" and "is verified by". Users need the Link Work Items permission to create links. This is enough to build forward and backward traceability between a requirement, its tests and the tasks that implement it.
+
+ 
+
+A workflow can carry the review.  Atlassian defines a Jira workflow as "a set of statuses and transitions that a work item moves through". Draft, In review and Approved can be statuses, and moving between them needs a transition, so the review becomes a visible step instead of an email.
+
+ 
+
+Edits are on record.  The History activity on a work item shows updates "like when someone edits a field, moves the work item through its workflow, and more". If the requirement text changes, the change and its author are on record.
+
+ 
+
+Releases group the work.  A version, in Atlassian's words, is "a set of features and fixes released together as a single update to your app". Requirements and tests can carry the version they belong to.
+
+ 
+
+The Marketplace fills gaps.  A search for "requirements" on the Atlassian Marketplace, filtered to Jira Cloud, lists many apps that describe themselves as requirements management for Jira.
+
+ 
+
+For a software team that wants requirements next to its backlog, that is a lot. The limit appears when the requirement itself becomes evidence that someone else will audit.
+
+ 
+
+## What a regulated hardware team needs on top
+
+ 
+
+A hardware team that must show which test proves which requirement, at which build level, usually needs these in addition:
+
+ 
+
+- Approval of each revision.  Not "the item is in the Approved status", but "revision 3 of this text was reviewed and approved by this person, and revision 4 is a draft". ([How that looks](https://www.plotune.net/rms/#rl-change))
+ 
+- Baselines.  The approved set of requirements, frozen for a release or a design review, that can be compared with today. ([How that looks](https://www.plotune.net/rms/#rl-baseline))
+ 
+- A test pinned to a revision.  The test case records the wording it was written for, so a change to the requirement shows which tests need a second look. ([How that looks](https://www.plotune.net/rms/#rl-change))
+ 
+- Evidence with a level.  A pass on the bench, on a prototype and on a production unit are different statements. The result records which one it is. ([How that looks](https://www.plotune.net/rms/#rl-thread))
+ 
+- Suspect links.  When the requirement text changes, the links from it to tests are flagged until someone confirms them. ([How that looks](https://www.plotune.net/rms/#rl-change))
+ 
+- Exchange with partners.  Requirements that a customer or supplier sends as ReqIF, the OMG format made for exchanging requirements between organizations that cannot share one repository, come in and go back out without retyping. ([How that looks](https://www.plotune.net/rms/#rl-faq))
+
+ 
+
+## Need by need: where each one lives
+
+ 
+
+The map below sorts ten needs by where Atlassian's documentation places them. Start with the list of needs, then switch to the map.
+
+ 
+
+- Requirements as their own items, with their own fields
+
+- Links from a requirement to its tests and to other requirements
+
+- States such as Draft, In review, Approved
+
+- A record of who changed the text and when
+
+- Approval of each revision of the requirement text
+
+- A baseline: the approved set frozen for a release
+
+- A test case pinned to the requirement revision it was written for
+
+- Test evidence with the level it reached (bench, prototype, production)
+
+- Suspect links: tests flagged when the requirement text changes
+
+- Exchange with customers and suppliers in ReqIF
+
+Ten needs of a team that has to show which test proves which requirement. Placement from Atlassian's Jira Cloud documentation, read on 1 December 2026; links in the Sources below.
+
+ 
+
+This map is built from documentation, not from your project. [Try the needs on the right with your own requirements](https://www.plotune.net/register/?from=jira-guide).
+
+ 
+
+## Reading the map
+
+ 
+
+The four needs in Jira itself are the tracking needs, and Jira covers them with documented features. The two needs partly in Jira are where a documented feature looks close: a workflow status can say Approved, and a version can group what ships. What the documentation does not describe is the link to a specific revision of the text, or a frozen copy of the requirement set as it was at release. The four needs outside Jira are the evidence needs. We found no description of them in the Jira Cloud documentation; teams either add a Marketplace app or keep them in another system.
+
+ 
+
+| Need | What Atlassian documents | What it covers |
+| --- | --- | --- |
+| Requirement as its own item | Work types and custom fields | Fully |
+| Traceability links | Link types with inward and outward descriptions | Fully |
+| Review states | Workflows: statuses and transitions | Fully |
+| Record of edits | History activity on each work item | Fully |
+| Approval of a revision | Workflow status on the whole item | The state, not the revision |
+| Baseline | Versions group work released together | The grouping, not a frozen copy |
+| Exchange format | Imports from CSV and JSON files | Not ReqIF, in the pages we read |
+
+ 
+
+## Three ways teams make it work
+
+ 
+
+Configure Jira and accept the gaps.  A Requirement work type, a "verifies" link type and a review workflow cover traceability for many teams. The gaps above are then handled by convention: a release is frozen by exporting the requirements at the release date, and a changed requirement is caught by reviewers reading the History. This works while the team is small and nobody outside asks for the trace.
+
+ 
+
+Add a Marketplace app.  Requirements and test management apps add their own concepts on top of Jira. Before choosing one, check each of the needs in the map against the app's own documentation, and check how its data leaves Jira if you ever move.
+
+ 
+
+Keep requirements in a dedicated system and link to Jira.  Requirements, revisions, baselines and evidence live in requirements management software; implementation work stays in Jira. The cost is a second system; the benefit is that each system does what it was built for.
+
+ 
+
+## Questions to ask before you decide
+
+ 
+
+- Will anyone outside the team (a customer, an auditor) ask which test proves a requirement, and at what level?
+ 
+- Do requirements change after tests have been written for them?
+ 
+- Do you need to show what the requirement set looked like at a past release?
+ 
+- Do customers or suppliers send requirements as ReqIF files?
+
+ 
+
+If every answer is no, Jira configured with a requirement work type and a link type is a reasonable home. Each yes is one of the needs in the right-hand part of the map.
+
+ 
+
+## In Plotune RMS
+
+ 
+
+[Plotune RMS](https://www.plotune.net/rms/) is requirements management software built around the needs on the right of the map. Every requirement revision goes through review and approval, baselines freeze the approved set and compare it with today, each test case is linked to the requirement revision it was written for, results record the level they reached, and a reworded requirement shows the tests written for the old text. Requirements arrive and leave as ReqIF. You can [create a free workspace](https://www.plotune.net/register/?from=jira-guide) and try it on one product.
+
+ 
+
+## Sources
+
+ 
+
+All Atlassian pages are Jira Cloud documentation, read on 1 December 2026.
+
+ 
+
+- Atlassian, [Add, edit, and delete a work type](https://support.atlassian.com/jira-cloud-administration/docs/add-edit-and-delete-an-issue-type/): administrators "can create new work types to represent different pieces of work for your teams".
+ 
+- Atlassian, [Create a new field](https://support.atlassian.com/jira-cloud-administration/docs/create-a-custom-field/): fields usable in any space; the field type cannot be changed after the field is created.
+ 
+- Atlassian, [Configure work item linking](https://support.atlassian.com/jira-cloud-administration/docs/configure-issue-linking/): link types with a name, an outward and an inward description; the Link Work Items permission. The same documentation lists imports from CSV and JSON files.
+ 
+- Atlassian, [Understand workflows](https://support.atlassian.com/jira-cloud-administration/docs/work-with-issue-workflows/): "A Jira workflow is a set of statuses and transitions that a work item moves through."
+ 
+- Atlassian, [What are the different types of activity on a work item?](https://support.atlassian.com/jira-software-cloud/docs/what-are-the-different-types-of-activity-on-an-issue/): the History activity.
+ 
+- Atlassian, [What is a version?](https://support.atlassian.com/jira-software-cloud/docs/what-is-a-version/): "A version is a set of features and fixes released together as a single update to your app."
+ 
+- Atlassian Marketplace, [search for "requirements" in Jira Cloud apps](https://marketplace.atlassian.com/search?hosting=cloud&product=jira&query=requirements).
+ 
+- Object Management Group, [Requirements Interchange Format (ReqIF) 1.2](https://www.omg.org/spec/ReqIF/), 2016: the specification's purpose, exchanging requirements between organizations that cannot share the same repository.
+
+Source: https://www.plotune.net/research/articles/requirements-management-in-jira
+
+---
+
+# Requirements traceability matrix: a worked example for hardware
+
+Requirements guides
+
+
+
+Requirements guides  8 min read  Published 2026-12-01
+
+A requirements traceability matrix (RTM) is a table that links every requirement to the tests that verify it, and every test back to the requirement it exists for. Read one way, it answers "is each requirement verified?". Read the other way, it answers "why does this test exist?". For a hardware team, a useful matrix also records the result of each test and the level it was run at, because a pass on a bench prototype is not the same evidence as a pass on a pre-production unit. This guide builds one on a small product, shows the three gaps it must reveal, and ends with a template you can download.
+
+ 
+
+## Why the matrix is worth the effort
+
+ 
+
+A requirement that nobody tests is a requirement nobody knows is met. Finding that out late is expensive. A NASA study of hardware and software systems estimated how the cost of fixing a requirements error grows with the phase in which it is found. Its composite of three estimation methods puts the factor at 3 to 8 times in design, 7 to 16 times during build, 21 to 78 times in integration and test, and 29 to more than 1,500 times in operations, compared with fixing it while the requirements are being written.
+
+ 
+
+Relative cost to fix a requirements error, by the phase where it is found (log scale). Composite of three estimation methods for hardware and software systems, Table 13 in Stecklein et al., NASA Johnson Space Center, 2004.
+
+ 
+
+A matrix does not prevent requirement errors. It makes the missing links visible while they are still cheap: a requirement with no test is easy to see in a matrix and easy to miss in a folder of test reports.
+
+ 
+
+## The columns that matter
+
+ 
+
+ISO/IEC/IEEE 29148, the international standard for requirements engineering, defines what a good requirement looks like and the attributes requirements carry. For the matrix itself, the NASA Systems Engineering Handbook gives an example requirements verification matrix and suggests the minimum information it should hold. Its columns, condensed, are the ones most hardware teams need:
+
+ 
+
+| Column | What it holds | Why it matters |
+| --- | --- | --- |
+| Requirement ID | A unique identifier | Links survive renaming and reordering |
+| Requirement text | The "shall" statement | The test is written against this wording |
+| Source | The document and paragraph it comes from | Backward trace to the parent or customer |
+| Verification method | Test, analysis, inspection or demonstration | Not every requirement is verified by a test |
+| Success criteria | What counts as a pass | Removes argument at review time |
+| Phase or level | Where the verification is done | A bench pass is not a production pass |
+| Results | The document that holds the evidence | The proof, not a claim of proof |
+
+ 
+
+Two columns are worth adding for a team that changes requirements while it builds: the  revision  of the requirement each test was run against, and the  level reached  by each run. Without them the matrix cannot tell a current pass from an old one.
+
+ 
+
+## Forward and backward traceability
+
+ 
+
+Forward traceability starts from a requirement and follows it down to design and tests: every requirement must reach at least one verification. Backward traceability starts from a test, or a lower-level requirement, and follows it up: everything must trace to a reason. The NASA handbook asks for both directions, which it calls bidirectional traceability, between stakeholder expectations, requirements at each level, design documents, and test plans and procedures. It is direct about the backward case: a requirement with no parent is either an acceptable self-derived requirement, or a sign that the trace is flawed or that the requirement is gold plating.
+
+ 
+
+A matrix that is only filled in one direction hides half the problems. Teams usually fill it forward, from the requirements list, so the tests nobody can explain never show up.
+
+ 
+
+## A worked example: a handheld gas detector
+
+ 
+
+The example below is  sample data : GD-1, a handheld carbon monoxide detector invented for this guide. It has 14 requirements and 16 test cases, and three levels of evidence: L1 on the bench, L2 on prototypes, L3 on pre-production units. Each requirement states the level its verification must reach.
+
+ 
+
+Use the filters to show the gaps, select a requirement to light its tests, or select a test to light its requirement. Then change the alarm threshold in GD-01 from 50 ppm to 35 ppm and watch what happens to its results.
+
+ 
+
+Requirement
+
+None Test cases linked to no requirement.
+
+Pick a requirement or a test case to see what it is linked to.
+
+- Verified
+
+- Passed below required level
+
+- Failed
+
+- Not run
+
+- Result is stale (requirement changed)
+
+- Test without requirement
+
+Sample data: GD-1, a handheld gas detector invented for this guide. 14 requirements, 16 test cases, three levels (L1 bench, L2 prototype, L3 pre-production).
+
+ 
+
+This is a picture with sample data. [Build the live one with your own requirements](https://www.plotune.net/register/?from=rtm-guide).
+
+ 
+
+## The three gaps a matrix must reveal
+
+ 
+
+A requirement with no test.  GD-09 (self-test at power on) and GD-13 (alarm log survives a battery drain) have no test case. They may be met; nobody can show it. In a review these are the first rows to discuss: write a test, choose another verification method, or agree that the requirement is not needed.
+
+ 
+
+A test with no requirement.  TC-15 (vibration endurance) and TC-16 (backlight flicker) pass, but verify nothing in the specification. Either a requirement is missing, which is common for vibration, or the test is spending bench time on something nobody asked for. Backward traceability is the only way to find these.
+
+ 
+
+A test that passed below the level it must reach.  GD-03 (12 h runtime) and GD-11 (water jets) passed on prototypes, but both requirements must be shown on pre-production units. A matrix that only records pass and fail shows these rows as green. The required level and the level reached have to sit side by side in the matrix to catch it.
+
+ 
+
+The example also has one failure (TC-09, charge time) and one test that has not run (TC-11, keypad with gloves). Those are visible in any test report. The three gaps above are not, which is why they are the reason to keep a matrix.
+
+ 
+
+## When a requirement changes
+
+ 
+
+Change GD-01 in the matrix above and its two results turn stale. They were run against the 50 ppm wording; the requirement now says 35 ppm. The tests may still be valid, or the threshold in TC-01 may need to change, but until someone looks, a pass recorded against revision 1 says nothing about revision 2.
+
+ 
+
+This is the most common way a matrix goes wrong over a project: it stays green while the requirements under it move. Recording the revision a test was run against is what makes the stale results visible.
+
+ 
+
+## What breaks when the matrix lives in a spreadsheet
+
+ 
+
+A spreadsheet is a fine way to start, and the template below is one. The problems show up as the project grows:
+
+ 
+
+- Copies drift.  The matrix is a copy of the requirements and of the test results. Each update to either has to be made twice, by hand, and the copy is the one that falls behind. ([How results land on the requirement instead](https://www.plotune.net/rms/#rms-proof))
+ 
+- Revisions are not tracked.  A cell can be edited without anyone seeing what it said before, so a test can silently end up verifying a different sentence from the one it was written for. ([What a reworded requirement touches](https://www.plotune.net/rms/#rl-change))
+ 
+- Many-to-many links get flattened.  One requirement with three tests becomes three rows, or one row with three IDs in a cell. Both make the backward view hard to build. ([Following the links both ways](https://www.plotune.net/rms/#rl-thread))
+ 
+- Nothing stops a gap.  A filter shows the empty test column today; nothing warns you when a new requirement is added without one tomorrow. ([Requirements with no test, shown as they appear](https://www.plotune.net/rms/#rms-proof))
+ 
+- Review and approval happen elsewhere.  The matrix records links, not who approved the requirement text that the tests were written against. ([Review and approval on the change itself](https://www.plotune.net/rms/#rl-change))
+
+ 
+
+## When to move it into a system
+
+ 
+
+Keep the spreadsheet while one person owns the requirements and the tests, and the list fits on a screen. Move the matrix into requirements management software when any of these becomes true: several people change requirements, requirements change after tests have been written, someone outside the team (a customer or an auditor) will ask to see the trace, or the same product ships in variants that share most requirements. The point of the move is that the matrix stops being a document someone maintains and becomes a view of links that exist anyway.
+
+ 
+
+## Download the template
+
+ 
+
+The sample set comes in two forms. The CSV template holds the rows above, one line per requirement and test pair, with the requirement revision, the required level and the level reached; it is for working in a spreadsheet. Replace the rows with your own and keep the columns.
+
+ 
+
+The ReqIF file holds the same 14 sample requirements, to open in a free workspace: requirements management software imports it, and Plotune RMS brings it in as drafts for review. It carries the requirements only; you add the test cases in the workspace.
+
+ 
+
+[CSV template for a spreadsheet](https://www.plotune.net/research/requirements-traceability-matrix-sample.csv) [ReqIF file to open in a free workspace](https://www.plotune.net/research/gd-1-sample-requirements.reqif)
+
+ 
+
+## In Plotune RMS
+
+ 
+
+In [Plotune RMS](https://www.plotune.net/rms/) the matrix is not a separate file. Each test case is linked to the requirement revision it was written for, each run records its result and the level it reached, and a reworded requirement shows which tests were written for the old text before a person approves the change. Requirements without a test, and passes below the required level, show on their own. You can [create a free workspace](https://www.plotune.net/register/?from=rtm-guide), import the sample ReqIF file and add the tests yourself.
+
+ 
+
+## Sources
+
+ 
+
+- Stecklein, J. M., Dabney, J., Dick, B., Haskins, B., Lovell, R. and Moroney, G., [Error Cost Escalation Through the Project Life Cycle](https://ntrs.nasa.gov/citations/20100036670), NASA Johnson Space Center, 2004 (NTRS 20100036670). Abstract and Table 13, systems cost factors.
+ 
+- NASA, [NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev2](https://ntrs.nasa.gov/citations/20170001761). Section 6.2 (requirements management and bidirectional traceability), Table 4.2-2 (requirements metadata), Appendix D (requirements verification matrix).
+ 
+- IEEE, [ISO/IEC/IEEE 29148:2018, Systems and software engineering: Life cycle processes, Requirements engineering](https://standards.ieee.org/ieee/29148/6937/), abstract.
+
+Source: https://www.plotune.net/research/articles/requirements-traceability-matrix
 
 ---
 
