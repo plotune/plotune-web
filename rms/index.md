@@ -232,7 +232,7 @@ Yes. Creating a workspace is free and needs no credit card, and RMS is included.
 
 [See cloud pricing](https://www.plotune.net/pricing)
 
-Yes, as a ReqIF file, the exchange format most requirements systems export, among them IBM DOORS, Jama Connect, Polarion and Codebeamer. RMS previews the file, lets you choose how its types map, and imports the requirements as Drafts for your team to review. It also exports ReqIF for partners and suppliers.
+Yes, as a ReqIF file, the exchange format most requirements systems export, among them IBM DOORS, Jama Connect, Polarion and Codebeamer. RMS previews the file, recognises the common attribute names on its own, and imports the requirements as Drafts for your team to review. It also exports ReqIF for partners and suppliers.
 
 What your account and your role allow, in the projects you have access to. You choose read-only or full access, and you can revoke it at any time. Every change an assistant makes is recorded with its reason, and admins can stop agents from approving.
 
@@ -256,7 +256,7 @@ Yes. Creating a workspace is free and needs no credit card, and RMS is included.
 
 ## Can I bring requirements from another system?
 
-Yes, as a ReqIF file, the exchange format most requirements systems export, among them IBM DOORS, Jama Connect, Polarion and Codebeamer. RMS previews the file, lets you choose how its types map, and imports the requirements as Drafts for your team to review. It also exports ReqIF for partners and suppliers.
+Yes, as a ReqIF file, the exchange format most requirements systems export, among them IBM DOORS, Jama Connect, Polarion and Codebeamer. RMS previews the file, recognises the common attribute names on its own, and imports the requirements as Drafts for your team to review. It also exports ReqIF for partners and suppliers.
 
 ## What can my AI assistant see and do?
 
