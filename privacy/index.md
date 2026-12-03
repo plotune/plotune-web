@@ -53,9 +53,9 @@ The banner asks about two kinds of optional storage, separately. Nothing optiona
 
 - Analytics, only with your consent.  PostHog stores an identifier on your device so that visits can be told apart, records clicks and scrolling, and records session replays: a reconstruction of what happened on the page, in which the fields you type into are masked.
 
-- Advertising, only with your consent.  The Google tag stores advertising cookies to measure whether a visit that started from an advertisement led to a message or a sign-up. The LinkedIn Insight Tag is loaded and does the same for LinkedIn campaigns; if you are a LinkedIn member, LinkedIn may link this to your account under its own privacy policy.
+- Advertising, only with your consent.  The Google tag stores advertising cookies to measure whether a visit that started from an advertisement led to a message or a sign-up. The LinkedIn Insight Tag is loaded and does the same for LinkedIn campaigns; if you are a LinkedIn member, LinkedIn may link this to your account under its own privacy policy. The Reddit Pixel is loaded and does the same for Reddit campaigns: it sets a Reddit cookie and sends Reddit the page you are viewing, the referring page, your IP address, your browser type and which actions you complete (a page view, a sign-up, a message or a request sent to us), but never the text you enter in a form. If you are a Reddit user, Reddit may link this to your account under its own privacy policy.
 
-Without your consent,  we still count visits, and PostHog stores nothing on your device. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location; when you leave a page, how long you were on it; and whether you started or sent one of our forms, with the choices you made in it, such as the topic, products, country and sector, but never your email address or what you typed; and anonymous counts of how people get started, such as signing up or logging in, creating a workspace or project, switching on RMS and creating the first products, requirements and test cases there or importing a ReqIF file, sent as yes-or-no values and numbers without names, text or record identifiers. To group the pages of one visit, PostHog's servers compute a value from your IP address and browser that changes every day, so a visit cannot be followed from one day to the next and is not linked to you. Identifiers that an advertisement adds to the page address for its click, such as Google's `gclid`, are removed before anything is sent. Clicks, scrolling and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag is not loaded.
+Without your consent,  we still count visits, and PostHog stores nothing on your device. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location; when you leave a page, how long you were on it; and whether you started or sent one of our forms, with the choices you made in it, such as the topic, products, country and sector, but never your email address or what you typed; and anonymous counts of how people get started, such as signing up or logging in, creating a workspace or project, switching on RMS and creating the first products, requirements and test cases there or importing a ReqIF file, sent as yes-or-no values and numbers without names, text or record identifiers. To group the pages of one visit, PostHog's servers compute a value from your IP address and browser that changes every day, so a visit cannot be followed from one day to the next and is not linked to you. Identifiers that an advertisement adds to the page address for its click, such as Google's `gclid`, are removed before anything is sent. Clicks, scrolling and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag and the Reddit Pixel are not loaded.
 
 You can also block or delete cookies in your browser settings.
 
@@ -111,6 +111,7 @@ We do not sell personal data. We use the following providers to run the website 
 | Google | Sending account email; storing form submissions; Google sign-in if you choose it; advertising measurement if you allow it | Email address, form content, sign-in profile, advertising identifiers |
 | PostHog | Website analytics, on its United States cloud | Page views and visits without identifiers; with consent, identifiers, clicks and session replays |
 | LinkedIn | Advertising measurement, only if you allow it | Advertising identifiers |
+| Reddit | Advertising measurement, only if you allow it | Advertising identifiers, the page you view, your IP address and browser type, and which of our forms or sign-ups you completed (never what you typed) |
 | GitHub | Sign-in, if you choose it | Sign-in profile |
 | PayTR and Stripe | Payment processing when you pay us | The payment details you enter on their payment page |
 
@@ -170,6 +171,6 @@ Plotune, Aydınlı Mah., 34485 Tuzla/İstanbul, Türkiye. Email: contact@plotune
 
 When we change this notice we publish the new version here with its date. If a change affects how we use data you already gave us, we tell you by email or in the service.
 
-Last updated:  November 28, 2026
+Last updated:  December 3, 2026
 
 Source: https://www.plotune.net/privacy
