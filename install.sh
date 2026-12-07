@@ -1,23 +1,40 @@
 #!/usr/bin/env bash
-set -e
+# Installs the latest Plotune Desk for Linux: curl -fsSL https://plotune.net/install.sh | bash
+# The version, file and SHA-256 come from the Plotune version endpoint (GET https://api.plotune.net/v1/desk/latest/linux),
+# the same source as the download page. The download is checked against that SHA-256 before anything is installed.
+set -euo pipefail
 
-REPO="plotune/plotune-dl"
-PKG_NAME="plotune"
-ARCH="x86_64"
+API="${PLOTUNE_API:-https://api.plotune.net}"
 
 echo "Plotune installer starting"
 
 # -------- DEP CHECK --------
-command -v curl >/dev/null || { echo "curl is required"; exit 1; }
-command -v tar >/dev/null || { echo "tar is required"; exit 1; }
+for tool in curl sha256sum; do
+    command -v "$tool" >/dev/null || { echo "$tool is required"; exit 1; }
+done
+if [[ "$(uname -m)" != "x86_64" ]]; then
+    echo "Plotune for Linux is built for x86_64 only (this machine: $(uname -m))"
+    exit 1
+fi
 
-# -------- GET LATEST RELEASE --------
-API_URL="https://api.github.com/repos/$REPO/releases/latest"
+# -------- GET LATEST VERSION --------
+# The answer is one flat JSON object; read a field without needing jq.
+field() { printf '%s' "$LATEST_JSON" | tr -d '\n' | sed -n "s/.*\"$1\":[[:space:]]*\"\{0,1\}\([^\",}]*\)\"\{0,1\}.*/\1/p" | head -n1; }
 
-RELEASE_JSON="$(curl -fsSL "$API_URL")"
+if ! LATEST_JSON="$(curl -fsSL "$API/v1/desk/latest/linux")"; then
+    echo "Could not read the latest version from $API (see https://www.plotune.net/download)"
+    exit 1
+fi
 
-TAG="$(echo "$RELEASE_JSON" | grep '"tag_name"' | cut -d '"' -f4)"
-VERSION="${TAG#v}"
+VERSION="$(field version)"
+FILE_NAME="$(field file_name)"
+SHA256="$(field sha256)"
+URL="$(field download_url)"
+
+if [[ -z "$VERSION" || ! "$FILE_NAME" =~ ^[A-Za-z0-9._-]+$ || ! "$SHA256" =~ ^[a-f0-9]{64}$ || "$URL" != https://* ]]; then
+    echo "Unexpected answer from $API/v1/desk/latest/linux"
+    exit 1
+fi
 
 echo "Latest version: $VERSION"
 
@@ -39,42 +56,37 @@ if [[ "$INSTALLED_VERSION" != "none" ]]; then
     fi
 fi
 
-# -------- SELECT ASSET --------
-DEB_NAME="plotune-linux-x86_64.deb"
-TAR_NAME="plotune-linux-x86_64.tar.gz"
-
-DEB_URL="$(echo "$RELEASE_JSON" | grep "browser_download_url" | grep "$DEB_NAME" | cut -d '"' -f4)"
-TAR_URL="$(echo "$RELEASE_JSON" | grep "browser_download_url" | grep "$TAR_NAME" | cut -d '"' -f4)"
-
+# -------- DOWNLOAD AND VERIFY --------
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
-# -------- INSTALL DEB --------
-if [[ -n "$DEB_URL" ]]; then
-    echo "Installing via deb package"
+curl -fL "$URL" -o "$TMP_DIR/$FILE_NAME"
+echo "$SHA256  $TMP_DIR/$FILE_NAME" | sha256sum -c --status - || { echo "SHA-256 mismatch for $FILE_NAME; nothing was installed"; exit 1; }
+echo "SHA-256 verified"
 
-    curl -fL "$DEB_URL" -o "$TMP_DIR/$DEB_NAME"
+# -------- INSTALL --------
+case "$FILE_NAME" in
+    *.deb)
+        command -v dpkg >/dev/null || { echo "$FILE_NAME is a Debian package; use Snap or AUR on this system (https://www.plotune.net/download)"; exit 1; }
+        echo "Installing via deb package"
+        sudo dpkg -i "$TMP_DIR/$FILE_NAME" || sudo apt-get -f install -y
+        ;;
+    *.AppImage|*.appimage)
+        echo "Installing the AppImage"
+        sudo install -m755 "$TMP_DIR/$FILE_NAME" /usr/local/bin/plotune
+        ;;
+    *.tar.gz|*.tgz)
+        echo "Installing via tar archive"
+        tar -xzf "$TMP_DIR/$FILE_NAME" -C "$TMP_DIR"
+        BIN="$(find "$TMP_DIR" -mindepth 1 -maxdepth 3 -type f -name plotune -perm -u+x | head -n1)"
+        [[ -n "$BIN" ]] || { echo "No plotune executable in $FILE_NAME"; exit 1; }
+        sudo install -m755 "$BIN" /usr/local/bin/plotune
+        ;;
+    *)
+        echo "No installer for $FILE_NAME; download it from https://www.plotune.net/download"
+        exit 1
+        ;;
+esac
 
-    sudo dpkg -i "$TMP_DIR/$DEB_NAME" || sudo apt -f install -y
-
-    hash -r 2>/dev/null || true
-    echo "Plotune installed successfully"
-    exit 0
-fi
-
-# -------- FALLBACK TAR --------
-if [[ -n "$TAR_URL" ]]; then
-    echo "Installing via tar archive"
-
-    curl -fL "$TAR_URL" -o "$TMP_DIR/$TAR_NAME"
-    tar -xzf "$TMP_DIR/$TAR_NAME" -C "$TMP_DIR"
-
-    sudo install -m755 "$TMP_DIR/plotune-linux-x86_64/plotune" /usr/local/bin/plotune
-
-    hash -r 2>/dev/null || true
-    echo "Plotune installed successfully"
-    exit 0
-fi
-
-echo "No compatible Linux artifact found"
-exit 1
+hash -r 2>/dev/null || true
+echo "Plotune $VERSION installed successfully"
