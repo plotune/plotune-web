@@ -1,0 +1,55 @@
+# Workspace documentation
+
+How to use the Plotune workspace in Bridge Web and in the Plotune Desktop Application: sources, panels, calculations, recording and Bridge devices.
+
+[All documentation](https://www.plotune.net/docs)
+
+All workspace pages
+
+Bridge Web and the Plotune Desktop Application are the same workspace. You open log files or connect Bridge devices as sources, then look at their signals in panels on one or more canvases. Each page below describes one part of the interface, with the names of its buttons and menus as the app shows them.
+
+Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The desktop application is on the [download page](https://www.plotune.net/download). Start with [Bridge Web and the desktop application](https://www.plotune.net/docs/workspace/web-and-desktop) and [The workspace](https://www.plotune.net/docs/workspace/workspace).
+
+## Getting started
+
+- [Bridge Web and the desktop application](https://www.plotune.net/docs/workspace/web-and-desktop) The same workspace runs in the browser and as an installed application. What each one can do, and how to start.
+
+- [The workspace](https://www.plotune.net/docs/workspace/workspace) Canvases, floating and docked panels, the panel title bar, the left rail and its drawers, and the command palette.
+
+- [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources) Opening log files, the formats the workspace reads, source numbers and colours, DBCs and decoders, log sets and time offsets.
+
+- [Variables and adding signals](https://www.plotune.net/docs/workspace/variables) Finding a signal in the Variables drawer and putting it into a panel by dragging or with Add to.
+
+- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving) Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+
+- [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices) Adding a Bridge CAN or Bridge Serial device on the local network or through Plotune cloud, connecting it and starting a capture.
+
+## Components
+
+- [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope) Signals over time in strips, with cursors, notes, zoom and a value column.
+
+- [Values](https://www.plotune.net/docs/workspace/values) Latest value, minimum, maximum, mean and standard deviation of chosen signals.
+
+- [XY](https://www.plotune.net/docs/workspace/xy) One signal against others: an X signal and one or more Y signals, each Y in its own strip.
+
+- [Trace](https://www.plotune.net/docs/workspace/trace) Every CAN frame by time, by identifier or as ISO-TP messages, with filters and decoded names.
+
+- [Generator](https://www.plotune.net/docs/workspace/generator) Lists of CAN frames, DBC messages and serial commands, sent once or periodically.
+
+- [Terminal](https://www.plotune.net/docs/workspace/terminal) Serial traffic as text or hex, with a command line to send.
+
+- [Video](https://www.plotune.net/docs/workspace/video) A video file played in step with the workspace time, with a time offset and signal overlays.
+
+- [Map](https://www.plotune.net/docs/workspace/map) A track from a latitude and a longitude signal, coloured by a third signal, with optional map tiles.
+
+- [Diagnostics](https://www.plotune.net/docs/workspace/diagnostics) UDS requests to an ECU: sessions, security access, fault memory and identifiers.
+
+- [Calibration](https://www.plotune.net/docs/workspace/calibration) XCP calibration of characteristics from an A2L, online on an ECU or offline on a HEX or S-record image.
+
+## Calculations
+
+- [Calculations](https://www.plotune.net/docs/workspace/calculations) New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.
+
+- [Calculation language and functions](https://www.plotune.net/docs/workspace/calculation-reference) The language basics, every helper function and the math library, with arguments, results and an example each.
+
+Source: https://www.plotune.net/docs/workspace

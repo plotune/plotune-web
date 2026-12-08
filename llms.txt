@@ -23,7 +23,7 @@ Technical documentation describes implementation status and limitations. Researc
 
 ## Technical documentation
 
-- [Plotune documentation](https://www.plotune.net/docs/index.md): Plotune documentation: connect your AI assistant to Plotune, send events to Stream, the Plotune Nexus reference, the Bridge modules, and the documentation of the Plotune desktop application.
+- [Plotune documentation](https://www.plotune.net/docs/index.md): Plotune documentation: connect your AI assistant to Plotune, send events to Stream, the Plotune Nexus reference, the Bridge modules, and the workspace documentation for Bridge Web and the Plotune Desktop Application.
 - [Plotune MCP connector](https://www.plotune.net/docs/mcp/index.md): Connect Claude, ChatGPT or another MCP client to Plotune RMS, Stream and Nexus through one server, https://mcp.plotune.net/mcp: sign-in, access, projects, safety, limits and troubleshooting.
 - [Plotune Nexus Documentation](https://www.plotune.net/docs/nexus/index.md): Technical reference documentation for Plotune Nexus: security model, hardware and protocol compatibility, the MCP tool surface, system architecture, and deployment.
 - [Security & Trust Model](https://www.plotune.net/docs/nexus/security-model/index.md): How device ownership, key custody, and access boundaries work: what stays on the device, what a compromised session can and cannot do, and what is still being hardened.
@@ -33,6 +33,25 @@ Technical documentation describes implementation status and limitations. Researc
 - [Data Handling & Deployment Model](https://www.plotune.net/docs/nexus/data-handling/index.md): Where recorded data lands first, how it leaves the device, the bring-your-own-cloud model, and the checklist for deploying into a closed network with no internet access.
 - [Protocol Notes: CAN, UDS, DoIP, XCP](https://www.plotune.net/docs/nexus/protocols/index.md): Transport-level detail for the four protocols Nexus speaks today: addressing modes, discovery mechanics, and exactly what is production-qualified versus implemented-but-unqualified.
 - [Quick Start](https://www.plotune.net/docs/nexus/quick-start/index.md): From power-on to your first bounded hardware workflow: network setup, owner bootstrap, connecting an MCP client, and three runnable simulator-based examples that need no hardware yet.
+- [Workspace documentation](https://www.plotune.net/docs/workspace/index.md): Documentation of the Plotune workspace in Bridge Web and the Plotune Desktop Application: canvases and panels, opening log files, DBCs, the Oscilloscope, Trace, calculations, recording and Bridge devices.
+- [Bridge Web and the desktop application](https://www.plotune.net/docs/workspace/web-and-desktop/index.md): The same workspace runs in the browser and as an installed application. What each one can do, and how to start.
+- [The workspace](https://www.plotune.net/docs/workspace/workspace/index.md): Canvases, floating and docked panels, the panel title bar, the left rail and its drawers, and the command palette.
+- [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources/index.md): Opening log files, the formats the workspace reads, source numbers and colours, DBCs and decoders, log sets and time offsets.
+- [Variables and adding signals](https://www.plotune.net/docs/workspace/variables/index.md): Finding a signal in the Variables drawer and putting it into a panel by dragging or with Add to.
+- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving/index.md): Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+- [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices/index.md): Adding a Bridge CAN or Bridge Serial device on the local network or through Plotune cloud, connecting it and starting a capture.
+- [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope/index.md): Signals over time in strips, with cursors, notes, zoom and a value column.
+- [Values](https://www.plotune.net/docs/workspace/values/index.md): Latest value, minimum, maximum, mean and standard deviation of chosen signals.
+- [XY](https://www.plotune.net/docs/workspace/xy/index.md): One signal against others: an X signal and one or more Y signals, each Y in its own strip.
+- [Trace](https://www.plotune.net/docs/workspace/trace/index.md): Every CAN frame by time, by identifier or as ISO-TP messages, with filters and decoded names.
+- [Generator](https://www.plotune.net/docs/workspace/generator/index.md): Lists of CAN frames, DBC messages and serial commands, sent once or periodically.
+- [Terminal](https://www.plotune.net/docs/workspace/terminal/index.md): Serial traffic as text or hex, with a command line to send.
+- [Video](https://www.plotune.net/docs/workspace/video/index.md): A video file played in step with the workspace time, with a time offset and signal overlays.
+- [Map](https://www.plotune.net/docs/workspace/map/index.md): A track from a latitude and a longitude signal, coloured by a third signal, with optional map tiles.
+- [Diagnostics](https://www.plotune.net/docs/workspace/diagnostics/index.md): UDS requests to an ECU: sessions, security access, fault memory and identifiers.
+- [Calibration](https://www.plotune.net/docs/workspace/calibration/index.md): XCP calibration of characteristics from an A2L, online on an ECU or offline on a HEX or S-record image.
+- [Calculations](https://www.plotune.net/docs/workspace/calculations/index.md): New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.
+- [Calculation language and functions](https://www.plotune.net/docs/workspace/calculation-reference/index.md): The language basics, every helper function and the math library, with arguments, results and an example each.
 
 ## Research
 

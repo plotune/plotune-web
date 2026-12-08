@@ -1,0 +1,225 @@
+# Sources, files and decoders
+
+Opening log files, the formats the workspace reads, source numbers and colours, DBCs and decoders, log sets and time offsets.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Getting started
+
+## What a source is
+
+ 
+
+A source is anything that brings signals into the workspace: an open log file, a log set, a Bridge device, a local CAN interface or serial port (Plotune Desktop Application only), or a calculation.
+
+ 
+
+Every source has:
+
+ 
+
+- a  number , shown as `[1]`, `[2]` and so on;
+ 
+- a  colour , used for its chip everywhere it appears;
+ 
+- a  name , which you can change;
+ 
+- a  time offset , which moves its data on the time axis.
+
+ 
+
+A workspace holds up to 64 sources.
+
+ 
+
+## Source numbers and colours
+
+ 
+
+The number tells you where a signal comes from. Panels, the Variables drawer, the Trace and the calculation editor all show it as a small chip in the source's colour, for example `[2] ev-drive`.
+
+ 
+
+- Numbers are never reused within a workspace. Closing `[2]` does not give its number to the next file.
+ 
+- Numbers, colours and offsets are saved with the workspace.
+ 
+- Reopening the same file (same name and size) gives it its old number back, so panels that used its signals find them again.
+ 
+- You can change a number on the  General  tab of the source's configuration window. Numbers go up to 999.
+
+ 
+
+## Opening files
+
+ 
+
+Use one of these:
+
+ 
+
+- Add source → Open file…  in the left rail, or `Ctrl+O`.
+ 
+- Drop files onto the left rail or the Sources drawer.
+ 
+- Open a log or CSV file to analyse…  in the command palette.
+ 
+- In the desktop application,  Add source → Recent .
+
+ 
+
+You can open several files at once. Each one becomes its own source. A message says  Opened [1] name  and offers  Configure .
+
+ 
+
+Opening a file does not add its signals to any panel. Choose them in the Variables drawer, or right-click the source and choose  Open in Oscilloscope .
+
+ 
+
+### Supported formats
+
+ 
+
+| Format | Extensions | Notes |
+| --- | --- | --- |
+| CSV | .csv, .txt | The first column is the time in seconds, then one column per signal. A unit in brackets, as in Vehicle speed [km/h], becomes the signal's unit. The Oscilloscope's own CSV export opens too. |
+| Vector ASC | .asc | CAN and CAN FD. Decode with a DBC. |
+| Vector BLF | .blf | CAN and CAN FD. Decode with a DBC. |
+| candump log | .log | SocketCAN candump -l format. Decode with a DBC. |
+| MCAP | .mcap | JSON, ROS 1 and ROS 2 messages. |
+| MDF 4 | .mf4, .mdf | Measurement data files. |
+| PLTX | .pltx | Plotune recordings. Desktop application only. |
+| Video | .mp4, .m4v, .webm, .mov, .mkv | For the Video panel. The browser must be able to play the codec. |
+
+ 
+
+Large logs are not read in one go: they are read in parts as panels need them. The desktop application also opens logs of several gigabytes, which the browser cannot hold.
+
+ 
+
+## The Sources drawer
+
+ 
+
+The Sources drawer with two files, [1] wltc-drive with 1800 s and 25 signals and [2] ev-drive with 180 s and 19,803 frames, and the right-click menu of ev-drive: Configure, Open in Oscilloscope, Show in Trace and Remove.
+
+ 
+
+- Sources  opens the drawer.
+ 
+- A source row:  number, name, and a short summary (length and signal or frame count).
+ 
+- Quick actions  appear on the selected row.  More  has the same items as the right-click menu.
+ 
+- Right-click menu:   Configure…  (`Enter`),  Open in Oscilloscope ,  Show in Trace  (CAN logs only), and  Remove  (`Delete`).
+ 
+- The rail chip  of the same source, in its colour.
+
+ 
+
+Expand a source to see its channels and decoders. The drawer's header has  Collapse all ,  Add source  and  Collapse .
+
+ 
+
+## The configuration window
+
+ 
+
+Select a source and press `Enter`, or choose  Configure… . Changes apply at once;  Done  closes the window.
+
+ 
+
+The configuration window of [2] ev-drive on the Channels and decoders tab. CAN1 has the decoder ev-drive.dbc with 3 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
+
+ 
+
+- Source picker.  Switch to another source without closing the window (`Ctrl+[` and `Ctrl+]`).
+ 
+- Tabs.  `Ctrl+1` to `Ctrl+9` switch tabs.
+ 
+- Decoders of the channel , in priority order.
+ 
+- Add…  picks a DBC file.  Use existing  reuses a DBC that is already in the workspace.
+ 
+- Messages  filter:  All ,  Only  the chosen messages, or all  Except  the chosen ones.
+ 
+- Done  closes the window.
+
+ 
+
+The tabs depend on the kind of source:
+
+ 
+
+| Source | Tabs |
+| --- | --- |
+| CAN log file | General, Channels & decoders, Info |
+| CSV, MCAP or MDF file | General, Columns, Info |
+| Bridge CAN device | General, Channels, Decoders, Diagnostics, XCP, Info |
+| Bridge Serial device | General, Port, Decoder, Info |
+
+ 
+
+The  General  tab holds the name, number, colour and time offset. For a file it also has  Replace… , which opens another file in its place. For a device it also has the connection (local network or Plotune cloud) and what to do  On open  (connect, start capture).
+
+ 
+
+## DBCs and decoders
+
+ 
+
+A CAN source shows raw frames until a DBC decodes them.
+
+ 
+
+- Add a DBC on the channel in  Channels & decoders  (files) or  Decoders  (devices).
+ 
+- You can also drop a `.dbc` file on the rail. The Sources drawer opens, and you drop the file on the channel row.
+ 
+- A channel can have several DBCs. They are tried in order and the first one that knows a message decodes it. Drag the rows to change the order.
+ 
+- Decoded signals appear in the Variables drawer, grouped by message.
+
+ 
+
+Serial sources use a serial decoder instead. Open  Serial decoders…  from the command palette, or the  Decoder  tab of a Bridge Serial device.
+
+ 
+
+## Log sets
+
+ 
+
+A log set opens many log files of one test day together, with one set of decoders.
+
+ 
+
+- Choose  Add source → Open log set…  and pick the files.
+ 
+- The set appears in Sources as one group. Each file keeps its own number.
+ 
+- Configure  the set for its tabs:  General  (name, colour, offset of the whole set),  Files ,  Decoders  and  Info .
+ 
+- On  Files ,  Place  sets how the files line up on the time axis:  By start time  (from the start times in ASC and BLF headers),  From 0 , or  Manual .
+ 
+- On  Decoders , set the default decoders per channel. A file can add or replace decoders on its own  Channels & decoders  tab.
+
+ 
+
+## Time offsets
+
+ 
+
+Each source has a time offset in seconds, on its  General  tab. Use it to line up a log with a video, or two logs recorded with different clocks. Type the number of seconds, for example `12.5` or `-3`.
+
+ 
+
+- A video source has its offset in the Video panel and in its right-click menu ( Time offset , `O`). See [Video](https://www.plotune.net/docs/workspace/video).
+ 
+- In the Oscilloscope, hold `Alt` and drag a source's lane in the overview below the plot to shift it. See [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
+ 
+- A log set's offset is added to the offset of each of its files.
+
+Source: https://www.plotune.net/docs/workspace/sources

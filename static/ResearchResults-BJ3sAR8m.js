@@ -1,0 +1,1 @@
+import{p as e,t}from"./components-DkDQGTRD.js";import{t as n}from"./jsx-runtime-Wy9s6hX0.js";var r=n(),i=()=>{let n=e();return(0,r.jsx)(t,{to:`/research${n.search}`,replace:!0})};export{i as default};

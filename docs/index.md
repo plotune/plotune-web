@@ -78,23 +78,33 @@ Works with
 
 [Read the connector guide](https://www.plotune.net/docs/mcp)
 
-## Desktop app
+## Bridge Web and Plotune Desktop Application
 
-The documentation of the Plotune desktop application: its components, calculations, extensions and SDK.
+Two ways to run the same workspace. The documentation is the same for both.
 
-- [General](https://www.plotune.net/docs?page=general)
+In your browser
 
-- [Components](https://www.plotune.net/docs?page=components-oscilloscope)
+### Bridge Web
 
-- [Calculations](https://www.plotune.net/docs?page=calculations-mathematical)
+Nothing to install.
 
-- [Extensions](https://www.plotune.net/docs?page=extensions-offline)
+- [Open Bridge Web](https://bridge.plotune.net/)
 
-- [SDK](https://www.plotune.net/docs?page=sdk)
+[Get started](https://www.plotune.net/docs/workspace/web-and-desktop)
 
-- [Download the desktop app](https://www.plotune.net/download)
+On your computer
 
-- [Browse extensions](https://www.plotune.net/extensions)
+### Plotune Desktop Application
+
+Installed on Linux.
+
+- [Download](https://www.plotune.net/download)
+
+[Get started](https://www.plotune.net/docs/workspace/web-and-desktop)
+
+Find a topic
+
+[All workspace documentation](https://www.plotune.net/docs/workspace)
 
 ## Ask about your set-up
 

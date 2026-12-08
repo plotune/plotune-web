@@ -56,7 +56,7 @@ Installation steps
 
 [Download Now](https://aur.archlinux.org/packages/plotune-bin)[AUR Help ↗](https://wiki.archlinux.org/title/Arch_User_Repository)
 
-Need help?  Check out our [documentation](https://www.plotune.net/docs) or join our [community Discord](https://discord.gg/plotune) for support. Installer scripts are open source.
+Need help?  Check out the [workspace documentation](https://www.plotune.net/docs/workspace) or join our [community Discord](https://discord.gg/plotune) for support. Installer scripts are open source.
 
 Linux is the primary supported platform. Windows builds are provided on a best-effort basis.
 
