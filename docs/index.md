@@ -12,6 +12,8 @@ Requirements and test evidence  · Plotune RMS
 
 RMS runs in the browser and guides you as you go: you start by creating the product you are specifying, and requirements, tests and baselines all live under it. Its page shows each screen.
 
+- [Record CI test runs with an API token](https://www.plotune.net/docs/api-tokens)
+
 [See what RMS does](https://www.plotune.net/rms)
 
 Bench event history  · Plotune Stream
