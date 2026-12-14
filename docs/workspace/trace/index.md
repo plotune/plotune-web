@@ -28,7 +28,7 @@ With a DBC on the channel, each frame shows its message name, and you can expand
 
  
 
-A Trace of the log [1] ev-drive in the Time view. Columns Time, Channel, Dir, ID, Name, Len, Flags and Data list frames BMS_Status, INV_Motor and VCU_Vehicle. Callouts mark the source, the view switch, Filter, More and the Name column.
+A Trace of the log [2] demo-drive in the Time view, with the channel chip CAN1 chosen. Columns Time, Channel, Dir, ID, Name, Len, Flags and Data list the frames EngineStatus, VehicleDynamics, BrakeStatus and Transmission. Callouts mark the source, the view switch, Filter, More and the Name column.
 
  
 
@@ -48,13 +48,30 @@ A Trace of the log [1] ev-drive in the Time view. Columns Time, Channel, Dir, ID
 
  
 
-- Add a  Trace  panel. It shows every CAN channel of the connected devices.
- 
-- For a log file, right-click the source in the Sources drawer and choose  Show in Trace . A log gives a static Trace: it has no Follow or Pause.
+A new Trace shows nothing until you choose what it shows:
 
  
 
-An empty Trace says  No CAN channels  until there is a CAN source.
+- Drag  a CAN log, a device or one of their CAN channels from the Sources drawer onto the Trace.
+ 
+- Or press  Filter  (`Ctrl+F`) and turn on the channel chips you want. A chip is named after its source and channel, for example `[2] CAN1`.
+
+ 
+
+A log gives a static Trace: it has no Follow or Pause. Live channels of connected devices scroll as frames arrive.
+
+ 
+
+What an empty Trace says:
+
+ 
+
+| Message | Meaning |
+| --- | --- |
+| No CAN channels | No open source has a CAN channel. Open a CAN log or add a device. |
+| No channel chosen | There are CAN channels, but none is turned on in this Trace. |
+| No matches | The filter hides every frame. |
+| No frames | The chosen channels have no frames yet. |
 
  
 
@@ -126,6 +143,7 @@ For live data only:
 | Time | Since capture start, or Δ to the previous frame |
 | ISO-TP | Treat any ISO-TP-looking identifier as ISO-TP |
 | Copy selected row | Copies the frame as text |
+| Clear | Empties the list of live frames (live data only) |
 
  
 

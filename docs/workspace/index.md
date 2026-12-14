@@ -1,12 +1,12 @@
 # Workspace documentation
 
-How to use the Plotune workspace in Bridge Web and in the Plotune Desktop Application: sources, panels, calculations, recording and Bridge devices.
+How to use the Plotune workspace in Bridge Web and in the Plotune Desktop Application: sources, panels, calculations, recording, devices and extensions.
 
 [All documentation](https://www.plotune.net/docs)
 
 All workspace pages
 
-Bridge Web and the Plotune Desktop Application are the same workspace. You open log files or connect Bridge devices as sources, then look at their signals in panels on one or more canvases. Each page below describes one part of the interface, with the names of its buttons and menus as the app shows them.
+Bridge Web and the Plotune Desktop Application are the same workspace. You open log files or connect devices, network sources and extensions as sources, then look at their signals in panels on one or more canvases. Each page below describes one part of the interface, with the names of its buttons and menus as the app shows them.
 
 Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The desktop application is on the [download page](https://www.plotune.net/download). Start with [Bridge Web and the desktop application](https://www.plotune.net/docs/workspace/web-and-desktop) and [The workspace](https://www.plotune.net/docs/workspace/workspace).
 
@@ -20,15 +20,27 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [Variables and adding signals](https://www.plotune.net/docs/workspace/variables) Finding a signal in the Variables drawer and putting it into a panel by dragging or with Add to.
 
-- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving) Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving) Recording with the Recorder, exporting what a panel shows, and saving, opening and sharing workspaces.
 
 - [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices) Adding a Bridge CAN or Bridge Serial device on the local network or through Plotune cloud, connecting it and starting a capture.
+
+- [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources) CAN interfaces and serial ports of the computer, Nexus Edge devices, MQTT, WebSocket, TCP, UDP and DDS, and how their messages become signals.
+
+- [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders) Turning serial, TCP and UDP bytes into signals: line text, fixed binary frames, NMEA, Modbus RTU, SCPI and JSON.
+
+- [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions) Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
+
+- [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server) The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
 
 ## Components
 
 - [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope) Signals over time in strips, with cursors, notes, zoom and a value column.
 
 - [Values](https://www.plotune.net/docs/workspace/values) Latest value, minimum, maximum, mean and standard deviation of chosen signals.
+
+- [Recorder](https://www.plotune.net/docs/workspace/recorder) Live signals or CAN frames recorded to PLTX, CSV, ASC, BLF or candump, saved as a download or to disk, and uploaded to Plotune.
+
+- [Route](https://www.plotune.net/docs/workspace/route) Live signals or events sent to an extension, at a chosen rate or when a trigger becomes true.
 
 - [XY](https://www.plotune.net/docs/workspace/xy) One signal against others: an X signal and one or more Y signals, each Y in its own strip.
 

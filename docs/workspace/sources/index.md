@@ -12,7 +12,7 @@ Getting started
 
  
 
-A source is anything that brings signals into the workspace: an open log file, a log set, a Bridge device, a local CAN interface or serial port (Plotune Desktop Application only), or a calculation.
+A source is anything that brings signals into the workspace: an open log file, a log set, a video, a calibration image, a Bridge device, a CAN interface or serial port of the computer, a Nexus Edge device, a network source (MQTT, WebSocket, TCP, UDP or DDS), an extension, or a calculation.
 
  
 
@@ -74,7 +74,7 @@ You can open several files at once. Each one becomes its own source. A message s
 
  
 
-Opening a file does not add its signals to any panel. Choose them in the Variables drawer, or right-click the source and choose  Open in Oscilloscope .
+Opening a file does not add its signals to any panel. Choose them in the Variables drawer. See [Variables and adding signals](https://www.plotune.net/docs/workspace/variables).
 
  
 
@@ -95,6 +95,10 @@ Opening a file does not add its signals to any panel. Choose them in the Variabl
 
  
 
+A connected extension can add formats of its own: its file types then appear in the file dialog, and the extension reads the file. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
+
+ 
+
 Large logs are not read in one go: they are read in parts as panels need them. The desktop application also opens logs of several gigabytes, which the browser cannot hold.
 
  
@@ -103,23 +107,43 @@ Large logs are not read in one go: they are read in parts as panels need them. T
 
  
 
-The Sources drawer with two files, [1] wltc-drive with 1800 s and 25 signals and [2] ev-drive with 180 s and 19,803 frames, and the right-click menu of ev-drive: Configure, Open in Oscilloscope, Show in Trace and Remove.
+The Sources drawer with two files, [1] wltc-drive with 1800 s and 25 signals and [2] demo-drive with 60 s and 6,900 frames, and the right-click menu of demo-drive: Configure and Remove.
 
  
 
 - Sources  opens the drawer.
  
-- A source row:  number, name, and a short summary (length and signal or frame count).
+- A source row:  number, name, and a short summary (length and signal or frame count). A CAN log without a DBC says  No decoder .
  
 - Quick actions  appear on the selected row.  More  has the same items as the right-click menu.
  
-- Right-click menu:   Configure…  (`Enter`),  Open in Oscilloscope ,  Show in Trace  (CAN logs only), and  Remove  (`Delete`).
+- Right-click menu:   Configure…  (`Enter`) and  Remove  (`Delete`).
  
 - The rail chip  of the same source, in its colour.
 
  
 
+The right-click menu has more items when they apply:
+
+ 
+
+- Show variables , on an expanded row, opens the Variables drawer at this source.
+ 
+- Locate… , on a file that is not open, picks the file again.
+ 
+- Connect  or  Disconnect  ( Start  or  Stop  for an extension the desktop application started), on a device or a live source.
+ 
+- Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+ 
+- Remove from set  and  Close , on a file of a log set.
+
+ 
+
 Expand a source to see its channels and decoders. The drawer's header has  Collapse all ,  Add source  and  Collapse .
+
+ 
+
+To show a CAN log or device in a [Trace](https://www.plotune.net/docs/workspace/trace), drag its row, or one of its channels, onto the Trace.
 
  
 
@@ -131,7 +155,7 @@ Select a source and press `Enter`, or choose  Configure… . Changes apply at on
 
  
 
-The configuration window of [2] ev-drive on the Channels and decoders tab. CAN1 has the decoder ev-drive.dbc with 3 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
+The configuration window of [2] demo-drive on the Channels and decoders tab. CAN1 has the decoder demo-drive.dbc with 4 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
 
  
 
@@ -157,12 +181,17 @@ The tabs depend on the kind of source:
 | --- | --- |
 | CAN log file | General, Channels & decoders, Info |
 | CSV, MCAP or MDF file | General, Columns, Info |
-| Bridge CAN device | General, Channels, Decoders, Diagnostics, XCP, Info |
-| Bridge Serial device | General, Port, Decoder, Info |
+| Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
+| Nexus Edge device | General, Channels, Decoders, Info |
+| Bridge Serial device, serial port | General, Port, Decoder, Info |
+| MQTT, DDS | General, Topics, Info |
+| WebSocket | General, Info |
+| TCP, UDP | General, Decoder, Info |
+| Extension | General, Settings, Info |
 
  
 
-The  General  tab holds the name, number, colour and time offset. For a file it also has  Replace… , which opens another file in its place. For a device it also has the connection (local network or Plotune cloud) and what to do  On open  (connect, start capture).
+The  General  tab holds the name, number, colour and time offset. For a file it also has  Replace… , which opens another file in its place. For a device or a live source it also has the connection and  When opened :  Connect  connects the source when the workspace opens, and for devices  Start capture  also starts the capture.
 
  
 
@@ -184,7 +213,7 @@ A CAN source shows raw frames until a DBC decodes them.
 
  
 
-Serial sources use a serial decoder instead. Open  Serial decoders…  from the command palette, or the  Decoder  tab of a Bridge Serial device.
+Serial sources use a serial decoder instead. Open  Serial decoders…  from the command palette, or the  Decoder  tab of a serial source. See [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders).
 
  
 

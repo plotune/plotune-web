@@ -20,11 +20,15 @@ It works the same for live data from a device and for a log file. An Oscilloscop
 
  
 
-An Oscilloscope with three strips: vehicle speed, engine torque and engine speed on two axes, and gear. Two cursors C1 and C2 cross all strips, and the signal column on the right shows each signal's value at C1 and C2. Callouts mark the toolbar buttons and the signal column.
+An Oscilloscope with three strips: vehicle speed, engine torque and engine speed on two axes, and gear as a state bar. Two cursors A and C1 cross all strips, and the signal column on the right shows each signal's value at the cursors. Callouts mark the toolbar buttons and the signal column.
 
  
 
 - Fit all  (`A`) shows the whole time range and fits every value axis.
+ 
+- Zoom in  (`+`),  Zoom out  (`−`),  Fit time  (`X`) and  Fit values  (`Y`).
+ 
+- Add note  (`T`) and  Copy image .
  
 - Difference cursors  (`D`) shows the difference between two cursors.
  
@@ -38,6 +42,10 @@ An Oscilloscope with three strips: vehicle speed, engine torque and engine speed
 
  
 
+In a narrow panel, the toolbar keeps the first buttons and moves the others into  More .
+
+ 
+
 While the panel shows a live signal, the toolbar also has  Live  and  Freeze  (`Space` or `L`). Freeze stops the scrolling so you can look at the past while the data keeps arriving.
 
  
@@ -47,8 +55,6 @@ While the panel shows a live signal, the toolbar also has  Live  and  Freeze  (`
  
 
 - Drag signals from the Variables drawer onto a strip, or use  Add to…  and pick  Strip n ,  New strip  or  State bars . See [Variables and adding signals](https://www.plotune.net/docs/workspace/variables).
- 
-- Right-click a source in the Sources drawer and choose  Open in Oscilloscope .
  
 - An empty Oscilloscope shows a  Signals  button that opens the Variables drawer.
 
@@ -64,18 +70,34 @@ State bars  are thin rows below the strips for signals with two values, or with 
 
 | Group | Items |
 | --- | --- |
-| View | Zoom in (+), Zoom out (−), Fit time (X), Fit values (Y), Automatic range (R), Pan tool (P) and Zoom tool (Z), Span while live |
-| Cursors and notes | Add note (T), Sample-wise cursors, Remove all cursors |
+| View | Automatic range (R), Zoom tool (Z) or Pan tool (P), and Span while live with a live signal |
+| Cursors and notes | Sample-wise cursors, Remove all cursors |
 | Layout | Add strip, Equal heights, Legend, B−A column |
-| Data | Copy image, Download CSV of the signals in view |
+| Data | Download CSV of the view: the signals in view as a CSV file |
 
  
 
-Span while live  sets how much time a live view shows: 10 s, 30 s, 60 s, 5 min or a custom span.
+The buttons that a narrow panel hides are listed at the top of  More .
+
+ 
+
+Span while live  sets how much time a live view shows: 10 s, 30 s, 1 min or 5 min.
 
  
 
 Below the plot, the  overview  shows the whole time range with the visible part highlighted. With two or more sources, it has one thin lane per source in its colour, with its time offset written at the start.
+
+ 
+
+## Large signals and zooming out
+
+ 
+
+When a strip has more samples than it has pixels, each pixel column shows the lowest and the highest value in it, drawn as one solid band. The signal looks the same at every zoom: a band is never faded, and no average line is added. Where the data has a gap, the line has a gap too.
+
+ 
+
+Large logs are read in parts. When you zoom out over a large log, the Oscilloscope first fills the whole view coarsely, then draws it exactly. After a fast zoom or scroll, the exact picture follows as soon as the view stops moving.
 
  
 
@@ -99,7 +121,7 @@ Right-click a signal row in the signal column, or select it and press `Enter`:
 
  
 
-Right-click a strip for  Axes by unit ,  Each its own axis ,  Fit values ,  Add strip below ,  Move up ,  Move down  and  Remove strip .
+Right-click a strip for  Axes by unit ,  Each its own axis ,  Fit values ,  Add strip above ,  Add strip below ,  Move up ,  Move down  and  Remove strip . Right-click a cursor for  Remove cursor  and  Make difference cursor .
 
  
 

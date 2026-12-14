@@ -1,6 +1,6 @@
 # Recording, export and saving
 
-Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+Recording with the Recorder, exporting what a panel shows, and saving, opening and sharing workspaces.
 
 [Workspace documentation](https://www.plotune.net/docs/workspace)
 
@@ -8,34 +8,26 @@ All workspace pages
 
 Getting started
 
-## Recording CAN traffic
+## Recording
 
  
 
-The recording controls are in the top bar, to the left of  Start capture .
+Recording is done with a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel. Add one from the panel gallery, put live signals or CAN channels into it, and press  Record .  Stop  saves the file.
 
  
 
-- Connect a device. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).  Record  stays unavailable until a device is connected.
- 
-- Pick the file format in the format menu:
+A Recorder writes one of these formats, chosen in its  Configure  window:
 
  
 
-| Format | File |
-| --- | --- |
-| ASC | Vector ASC text, .asc |
-| BLF | Vector binary logging format, .blf |
-| candump | SocketCAN candump log, .log |
-| CSV | Spreadsheet, .csv |
- 
-- Press  Record . While it runs, the button becomes  Stop and save .
- 
-- Press  Stop and save  to finish the file.
-
- 
-
-The recording takes every frame from the device stream, in order, including CAN FD frames. It does not depend on what the Trace shows. Frames that the device reports as lost are counted, and noted in the formats that can hold a note.
+| Format | What it records | File |
+| --- | --- | --- |
+| PLTX | The Recorder's live signals | Plotune recording, .pltx |
+| CSV | The Recorder's live signals | Spreadsheet, .csv |
+| ASC | Every frame of the Recorder's CAN channels | Vector ASC text, .asc |
+| BLF | Every frame of the Recorder's CAN channels | Vector binary logging format, .blf |
+| candump | Every frame of the Recorder's CAN channels | SocketCAN candump log, .log |
+| CSV (CAN frames) | Every frame of the Recorder's CAN channels | Spreadsheet, .csv |
 
  
 
@@ -43,9 +35,9 @@ Where the file goes:
 
  
 
-- Bridge Web  keeps the recording in memory, up to a size limit, and saves it as a download when you stop.
+- Bridge Web  keeps the recording in memory, up to a size limit, and saves it as a download when you stop. It can also upload the file to a project's files in Plotune.
  
-- The Plotune Desktop Application  writes the file to disk while it records.
+- The Plotune Desktop Application  writes the file to disk while it records, in `Documents/Plotune/Recordings`.
 
  
 
@@ -59,7 +51,7 @@ A saved recording opens like any other log file. See [Sources, files and decoder
 
 | Panel | Export |
 | --- | --- |
-| Oscilloscope | More → Copy image, and More → Download CSV of the signals in view |
+| Oscilloscope | Copy image, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |
 | Diagnostics | More → Copy transcript |
@@ -99,7 +91,9 @@ Open it with the button at the foot of the left rail.
  
 - Export or import…  opens the export dialog.
  
-- About Plotune Bridge  shows information about the app.
+- MCP server ,  Copy MCP config  and  New MCP token  control the local MCP server. Desktop application only. See [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server).
+ 
+- About Plotune Bridge  (in the desktop application,  About  with the application's name) shows information about the app.
 
  
 

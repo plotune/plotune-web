@@ -12,7 +12,7 @@ Getting started
 
  
 
-The workspace with a docked Oscilloscope showing vehicle speed and engine speed, and a Values panel beside it. Numbered callouts mark the canvas tab, the arrange buttons, Add panel, Search, the recording controls, Start capture, the left rail buttons, the source chip and the workspace menu.
+The workspace with a docked Oscilloscope showing vehicle speed and engine speed, and a Values panel beside it. Numbered callouts mark the canvas tab, the arrange buttons, Add panel, Search, Start capture, the left rail buttons, Add source, the source chip and the workspace menu.
 
  
 
@@ -24,17 +24,19 @@ The workspace with a docked Oscilloscope showing vehicle speed and engine speed,
  
 - Search  (`Ctrl+K`) opens the command palette.
  
-- Recording.  The format (ASC, BLF, candump or CSV) and  Record . Record is available while a device is connected. See [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving).
- 
-- Start capture  starts the capture on the connected devices.
+- Start capture  starts the capture on the connected devices and live sources. While a capture runs it becomes  Stop capture , and the time since the start is shown beside it.
  
 - Drawers  of the left rail:  Sources ,  Variables  and  Calculations .
  
-- Add source  opens files and adds devices.
+- Add source  opens files and adds devices and other live sources.
  
 - Source chips.  One chip per source, with its number and colour. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
 - Workspace menu.  Rename, open, duplicate, export and import workspaces.
+
+ 
+
+At the right end of the top bar is  Sign in , or your account once you are signed in. While anything sends (a Generator item, tester present, a Route), the top bar also shows  ↑ n sending . To record, add a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel.
 
  
 
@@ -88,13 +90,13 @@ There are four ways:
  
 - In the command palette, type the panel name:  Add panel: Oscilloscope ,  Add panel: Trace  and so on.
  
-- On an empty canvas, pick one of the starters:  Trace ,  Oscilloscope ,  Diagnostics ,  Calibration , or  More panels  for the gallery.
+- On an empty canvas, pick one of the starters:  Trace ,  Oscilloscope ,  Diagnostics ,  Calibration , or  More  for the gallery.
  
-- Right-click the canvas and choose  Add panel .
+- Right-click an empty part of the canvas and pick a panel under  Add panel . The panel opens as a window where you clicked. An  Extensions  entry lists the panels of connected extensions.
 
  
 
-The Add a panel dialog with eleven panels: Trace, Oscilloscope, Terminal, Video, Map, Generator, Diagnostics, Calibration, Values, XY and Calculation.
+The Add a panel dialog with thirteen panels: Trace, Oscilloscope, Terminal, Video, Map, Generator, Diagnostics, Calibration, Values, Recorder, Route, XY and Calculation.
 
  
 
@@ -113,8 +115,14 @@ The gallery offers these panels. Each has its own page:
 | Diagnostics | UDS requests to an ECU |
 | Calibration | XCP calibration with an A2L |
 | Values | Latest, minimum, maximum, mean and standard deviation |
+| Recorder | Recording live signals or CAN frames to a file |
+| Route | Sending live signals, or events, to an extension |
 | XY | One signal against others |
 | Calculation | A new calculation and its editor |
+
+ 
+
+When a connected extension offers panels of its own, the gallery lists them too, under the extension's name. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
 
  
 
@@ -199,6 +207,7 @@ Press `Ctrl+K`, or click  Search  in the top bar. Type part of a command and pre
 | Rename this canvas… / Duplicate this canvas |  |
 | Add panel… | Alt+P |
 | Add panel: panel name |  |
+| Add panel: extension › panel (when an extension offers panels) |  |
 | Float all panels / Dock all panels |  |
 | Next window / Previous window | Alt+] / Alt+[ |
 | Expand all windows |  |

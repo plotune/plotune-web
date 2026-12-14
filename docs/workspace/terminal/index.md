@@ -12,7 +12,7 @@ Components
 
  
 
-The Terminal shows serial traffic and sends commands. One Terminal can show the ports of every serial source together: Bridge Serial devices, and in the Plotune Desktop Application the serial ports of the computer.  Text  and  Hex  are two views of the same bytes.
+The Terminal shows serial traffic and sends commands. One Terminal can show the ports of every serial source together: Bridge Serial devices, the serial ports of the computer, and in the Plotune Desktop Application TCP and UDP sources.  Text  and  Hex  are two views of the same bytes.
 
  
 
@@ -109,7 +109,7 @@ Saved commands  are kept as items of a Generator list. They can also be sent per
 
  
 
-For a port that has modem lines (local serial ports in the desktop application), the send bar shows them:  DTR  and  RTS  can be switched, and  CTS ,  DSR ,  DCD  and  RI  light up when they are on. Bridge Serial has no modem lines.
+For a port that has modem lines (serial ports of the computer), the send bar shows them:  DTR  and  RTS  can be switched, and  CTS ,  DSR ,  DCD  and  RI  light up when they are on. Bridge Serial has no modem lines.
 
  
 

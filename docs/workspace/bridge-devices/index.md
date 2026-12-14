@@ -115,7 +115,7 @@ Select the device and press `Enter`, or choose  Configure… .
 
  
 
-- General:  name, number, colour, time offset, the connection (local network or Plotune cloud) and  On open , which can connect the device and start the capture when the workspace opens.
+- General:  name, number, colour, time offset, the connection (local network or Plotune cloud), the  Allowed origin  to set on the device, and  When opened  ( Connect ,  Start capture ), which can connect the device and start the capture when the workspace opens.
  
 - Channels  (CAN): the CAN channels and their settings.
  
@@ -143,6 +143,6 @@ Select the device and press `Enter`, or choose  Configure… .
 
  
 
-The Plotune Desktop Application can also use CAN interfaces and serial ports of the computer itself:  Add source → CAN interface…  (SocketCAN, Vector VN16xx) and  Add source → Serial port… . They work like Bridge devices in the workspace.
+The workspace can also use CAN interfaces and serial ports of the computer itself, Nexus Edge devices and network sources. They work like Bridge devices in the workspace. See [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources).
 
 Source: https://www.plotune.net/docs/workspace/bridge-devices

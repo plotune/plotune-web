@@ -2229,7 +2229,7 @@ On your computer
 
 ### Plotune Desktop Application
 
-Installed on Linux.
+Installed on Linux or Windows.
 
 - [Download](https://www.plotune.net/download)
 
@@ -6650,13 +6650,13 @@ Source: https://www.plotune.net/docs/nexus/quick-start
 
 # Workspace documentation
 
-How to use the Plotune workspace in Bridge Web and in the Plotune Desktop Application: sources, panels, calculations, recording and Bridge devices.
+How to use the Plotune workspace in Bridge Web and in the Plotune Desktop Application: sources, panels, calculations, recording, devices and extensions.
 
 [All documentation](https://www.plotune.net/docs)
 
 All workspace pages
 
-Bridge Web and the Plotune Desktop Application are the same workspace. You open log files or connect Bridge devices as sources, then look at their signals in panels on one or more canvases. Each page below describes one part of the interface, with the names of its buttons and menus as the app shows them.
+Bridge Web and the Plotune Desktop Application are the same workspace. You open log files or connect devices, network sources and extensions as sources, then look at their signals in panels on one or more canvases. Each page below describes one part of the interface, with the names of its buttons and menus as the app shows them.
 
 Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The desktop application is on the [download page](https://www.plotune.net/download). Start with [Bridge Web and the desktop application](https://www.plotune.net/docs/workspace/web-and-desktop) and [The workspace](https://www.plotune.net/docs/workspace/workspace).
 
@@ -6670,15 +6670,27 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [Variables and adding signals](https://www.plotune.net/docs/workspace/variables) Finding a signal in the Variables drawer and putting it into a panel by dragging or with Add to.
 
-- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving) Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+- [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving) Recording with the Recorder, exporting what a panel shows, and saving, opening and sharing workspaces.
 
 - [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices) Adding a Bridge CAN or Bridge Serial device on the local network or through Plotune cloud, connecting it and starting a capture.
+
+- [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources) CAN interfaces and serial ports of the computer, Nexus Edge devices, MQTT, WebSocket, TCP, UDP and DDS, and how their messages become signals.
+
+- [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders) Turning serial, TCP and UDP bytes into signals: line text, fixed binary frames, NMEA, Modbus RTU, SCPI and JSON.
+
+- [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions) Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
+
+- [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server) The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
 
 ## Components
 
 - [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope) Signals over time in strips, with cursors, notes, zoom and a value column.
 
 - [Values](https://www.plotune.net/docs/workspace/values) Latest value, minimum, maximum, mean and standard deviation of chosen signals.
+
+- [Recorder](https://www.plotune.net/docs/workspace/recorder) Live signals or CAN frames recorded to PLTX, CSV, ASC, BLF or candump, saved as a download or to disk, and uploaded to Plotune.
+
+- [Route](https://www.plotune.net/docs/workspace/route) Live signals or events sent to an extension, at a chosen rate or when a trigger becomes true.
 
 - [XY](https://www.plotune.net/docs/workspace/xy) One signal against others: an X signal and one or more Y signals, each Y in its own strip.
 
@@ -6726,7 +6738,7 @@ The Plotune workspace runs in two places:
 
 - Bridge Web , in the browser at [bridge.plotune.net](https://bridge.plotune.net/). Nothing to install.
  
-- The Plotune Desktop Application , installed on your computer. It is available for Linux as the Debian package `plotune`, the snap `plotune` and the AUR package `plotune-bin`. See the [download page](https://www.plotune.net/download).
+- The Plotune Desktop Application , installed on your computer. On Linux it is available as the Debian package `plotune`, the snap `plotune` and the AUR package `plotune-bin`. On Windows it is available as an installer (`.exe`) and an MSIX package. See the [download page](https://www.plotune.net/download).
 
  
 
@@ -6742,11 +6754,19 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
  
 - Connect Bridge CAN and Bridge Serial devices on the local network, or through Plotune cloud. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).
  
+- Read Nexus Edge CAN devices of your Plotune projects, MQTT brokers and WebSocket servers. See [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources).
+ 
+- Use serial ports and SLCAN CAN adapters of the computer. Bridge Web reaches them through the browser's serial port access.
+ 
+- Turn serial bytes into signals with serial decoders, including NMEA, Modbus RTU and SCPI. See [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders).
+ 
+- Connect extensions and show their panels. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
+ 
 - Decode CAN with DBC files, run UDS diagnostics and XCP calibration.
  
 - Make calculations. See [Calculations](https://www.plotune.net/docs/workspace/calculations).
  
-- Record CAN traffic to ASC, BLF, candump or CSV.
+- Record live signals and CAN frames with the [Recorder](https://www.plotune.net/docs/workspace/recorder), and send live signals to an extension with [Route](https://www.plotune.net/docs/workspace/route).
  
 - Sign in with your Plotune account. The desktop application signs in through your system browser and keeps the session in the system keyring. Bridge Web signs in through a plotune.net window.
 
@@ -6762,10 +6782,16 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 | Native file dialogs and Recent | Files are opened by path, and the add-source menu lists recent files. A workspace reopens its files from their paths. |
 | Large logs | Logs of several gigabytes open in windows, without the frame limit that the browser has. |
 | PLTX recordings | .pltx files open only in the desktop application. |
-| Local CAN interfaces | CAN interface… in the add-source menu: SocketCAN interfaces and Vector VN16xx devices on the computer. |
-| Local serial ports | Serial port… in the add-source menu, with the modem lines. |
-| Recording to disk | A recording is written to disk while it runs. In the browser, it is kept in memory and saved as a download. |
-| Seed-and-key libraries | Native seed-and-key libraries (.so) for security access. |
+| Local CAN interfaces | CAN interface… in the add-source menu also lists SocketCAN interfaces and Vector VN16xx devices. Linux only. |
+| TCP, UDP and DDS | Network → TCP…, UDP… and DDS… in the add-source menu. Linux only. |
+| Extensions from a folder | Extension… → Folder… starts an extension program from its folder. See Extensions and extension panels. |
+| Recording to disk | The Recorder writes its file to disk while it records, in Documents/Plotune/Recordings. In the browser, a recording is kept in memory and saved as a download. Linux only. |
+| Local MCP server | An AI assistant on your computer can read and change the workspace. Linux only. See Local MCP server. |
+| Seed-and-key libraries | Native seed-and-key libraries (.so) for security access. Linux only. |
+
+ 
+
+On Windows, the desktop application does not have these yet: serial ports and SLCAN adapters, Nexus Edge devices, and the features marked  Linux only  above.
 
  
 
@@ -6779,10 +6805,11 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 | Saved in this browser | Workspaces are kept in the browser's storage. The workspace menu says Saved in this browser. Use Export or import… to move a workspace to another computer. |
 | Local network permission | The first time Bridge Web connects to a Bridge on the local network, it explains the browser's permission prompt for local network access. |
 | Reopening videos | A video file is reopened from the browser's remembered file handle, where the browser supports it. |
+| Upload to Plotune | The Recorder can upload each saved file to a project's files in Plotune. See Recorder. |
 
  
 
-Bridge Web needs a current desktop browser. When the browser lacks something it needs, Bridge Web shows a notice about it.
+Bridge Web needs a current desktop browser. Chrome, Edge and other Chromium browsers are supported. Serial ports need the browser's serial port access, which Chromium browsers have. When the browser lacks something it needs, Bridge Web shows a notice about it.
 
  
 
@@ -6794,7 +6821,7 @@ Bridge Web needs a current desktop browser. When the browser lacks something it 
  
 - Read [The workspace](https://www.plotune.net/docs/workspace/workspace) for the canvas, the panels and the left rail.
  
-- Open a log file with  Add source → Open file…  (`Ctrl+O`), or add a Bridge device.
+- Open a log file with  Add source → Open file…  (`Ctrl+O`), or add a device.
  
 - Add a panel, for example an Oscilloscope, and put signals into it from the Variables drawer. See [Variables and adding signals](https://www.plotune.net/docs/workspace/variables).
 
@@ -6820,7 +6847,7 @@ Getting started
 
  
 
-The workspace with a docked Oscilloscope showing vehicle speed and engine speed, and a Values panel beside it. Numbered callouts mark the canvas tab, the arrange buttons, Add panel, Search, the recording controls, Start capture, the left rail buttons, the source chip and the workspace menu.
+The workspace with a docked Oscilloscope showing vehicle speed and engine speed, and a Values panel beside it. Numbered callouts mark the canvas tab, the arrange buttons, Add panel, Search, Start capture, the left rail buttons, Add source, the source chip and the workspace menu.
 
  
 
@@ -6832,17 +6859,19 @@ The workspace with a docked Oscilloscope showing vehicle speed and engine speed,
  
 - Search  (`Ctrl+K`) opens the command palette.
  
-- Recording.  The format (ASC, BLF, candump or CSV) and  Record . Record is available while a device is connected. See [Recording, export and saving](https://www.plotune.net/docs/workspace/recording-and-saving).
- 
-- Start capture  starts the capture on the connected devices.
+- Start capture  starts the capture on the connected devices and live sources. While a capture runs it becomes  Stop capture , and the time since the start is shown beside it.
  
 - Drawers  of the left rail:  Sources ,  Variables  and  Calculations .
  
-- Add source  opens files and adds devices.
+- Add source  opens files and adds devices and other live sources.
  
 - Source chips.  One chip per source, with its number and colour. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
 - Workspace menu.  Rename, open, duplicate, export and import workspaces.
+
+ 
+
+At the right end of the top bar is  Sign in , or your account once you are signed in. While anything sends (a Generator item, tester present, a Route), the top bar also shows  ↑ n sending . To record, add a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel.
 
  
 
@@ -6896,13 +6925,13 @@ There are four ways:
  
 - In the command palette, type the panel name:  Add panel: Oscilloscope ,  Add panel: Trace  and so on.
  
-- On an empty canvas, pick one of the starters:  Trace ,  Oscilloscope ,  Diagnostics ,  Calibration , or  More panels  for the gallery.
+- On an empty canvas, pick one of the starters:  Trace ,  Oscilloscope ,  Diagnostics ,  Calibration , or  More  for the gallery.
  
-- Right-click the canvas and choose  Add panel .
+- Right-click an empty part of the canvas and pick a panel under  Add panel . The panel opens as a window where you clicked. An  Extensions  entry lists the panels of connected extensions.
 
  
 
-The Add a panel dialog with eleven panels: Trace, Oscilloscope, Terminal, Video, Map, Generator, Diagnostics, Calibration, Values, XY and Calculation.
+The Add a panel dialog with thirteen panels: Trace, Oscilloscope, Terminal, Video, Map, Generator, Diagnostics, Calibration, Values, Recorder, Route, XY and Calculation.
 
  
 
@@ -6921,8 +6950,14 @@ The gallery offers these panels. Each has its own page:
 | Diagnostics | UDS requests to an ECU |
 | Calibration | XCP calibration with an A2L |
 | Values | Latest, minimum, maximum, mean and standard deviation |
+| Recorder | Recording live signals or CAN frames to a file |
+| Route | Sending live signals, or events, to an extension |
 | XY | One signal against others |
 | Calculation | A new calculation and its editor |
+
+ 
+
+When a connected extension offers panels of its own, the gallery lists them too, under the extension's name. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
 
  
 
@@ -7007,6 +7042,7 @@ Press `Ctrl+K`, or click  Search  in the top bar. Type part of a command and pre
 | Rename this canvas… / Duplicate this canvas |  |
 | Add panel… | Alt+P |
 | Add panel: panel name |  |
+| Add panel: extension › panel (when an extension offers panels) |  |
 | Float all panels / Dock all panels |  |
 | Next window / Previous window | Alt+] / Alt+[ |
 | Expand all windows |  |
@@ -7036,7 +7072,7 @@ Getting started
 
  
 
-A source is anything that brings signals into the workspace: an open log file, a log set, a Bridge device, a local CAN interface or serial port (Plotune Desktop Application only), or a calculation.
+A source is anything that brings signals into the workspace: an open log file, a log set, a video, a calibration image, a Bridge device, a CAN interface or serial port of the computer, a Nexus Edge device, a network source (MQTT, WebSocket, TCP, UDP or DDS), an extension, or a calculation.
 
  
 
@@ -7098,7 +7134,7 @@ You can open several files at once. Each one becomes its own source. A message s
 
  
 
-Opening a file does not add its signals to any panel. Choose them in the Variables drawer, or right-click the source and choose  Open in Oscilloscope .
+Opening a file does not add its signals to any panel. Choose them in the Variables drawer. See [Variables and adding signals](https://www.plotune.net/docs/workspace/variables).
 
  
 
@@ -7119,6 +7155,10 @@ Opening a file does not add its signals to any panel. Choose them in the Variabl
 
  
 
+A connected extension can add formats of its own: its file types then appear in the file dialog, and the extension reads the file. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
+
+ 
+
 Large logs are not read in one go: they are read in parts as panels need them. The desktop application also opens logs of several gigabytes, which the browser cannot hold.
 
  
@@ -7127,23 +7167,43 @@ Large logs are not read in one go: they are read in parts as panels need them. T
 
  
 
-The Sources drawer with two files, [1] wltc-drive with 1800 s and 25 signals and [2] ev-drive with 180 s and 19,803 frames, and the right-click menu of ev-drive: Configure, Open in Oscilloscope, Show in Trace and Remove.
+The Sources drawer with two files, [1] wltc-drive with 1800 s and 25 signals and [2] demo-drive with 60 s and 6,900 frames, and the right-click menu of demo-drive: Configure and Remove.
 
  
 
 - Sources  opens the drawer.
  
-- A source row:  number, name, and a short summary (length and signal or frame count).
+- A source row:  number, name, and a short summary (length and signal or frame count). A CAN log without a DBC says  No decoder .
  
 - Quick actions  appear on the selected row.  More  has the same items as the right-click menu.
  
-- Right-click menu:   Configure…  (`Enter`),  Open in Oscilloscope ,  Show in Trace  (CAN logs only), and  Remove  (`Delete`).
+- Right-click menu:   Configure…  (`Enter`) and  Remove  (`Delete`).
  
 - The rail chip  of the same source, in its colour.
 
  
 
+The right-click menu has more items when they apply:
+
+ 
+
+- Show variables , on an expanded row, opens the Variables drawer at this source.
+ 
+- Locate… , on a file that is not open, picks the file again.
+ 
+- Connect  or  Disconnect  ( Start  or  Stop  for an extension the desktop application started), on a device or a live source.
+ 
+- Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+ 
+- Remove from set  and  Close , on a file of a log set.
+
+ 
+
 Expand a source to see its channels and decoders. The drawer's header has  Collapse all ,  Add source  and  Collapse .
+
+ 
+
+To show a CAN log or device in a [Trace](https://www.plotune.net/docs/workspace/trace), drag its row, or one of its channels, onto the Trace.
 
  
 
@@ -7155,7 +7215,7 @@ Select a source and press `Enter`, or choose  Configure… . Changes apply at on
 
  
 
-The configuration window of [2] ev-drive on the Channels and decoders tab. CAN1 has the decoder ev-drive.dbc with 3 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
+The configuration window of [2] demo-drive on the Channels and decoders tab. CAN1 has the decoder demo-drive.dbc with 4 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
 
  
 
@@ -7181,12 +7241,17 @@ The tabs depend on the kind of source:
 | --- | --- |
 | CAN log file | General, Channels & decoders, Info |
 | CSV, MCAP or MDF file | General, Columns, Info |
-| Bridge CAN device | General, Channels, Decoders, Diagnostics, XCP, Info |
-| Bridge Serial device | General, Port, Decoder, Info |
+| Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
+| Nexus Edge device | General, Channels, Decoders, Info |
+| Bridge Serial device, serial port | General, Port, Decoder, Info |
+| MQTT, DDS | General, Topics, Info |
+| WebSocket | General, Info |
+| TCP, UDP | General, Decoder, Info |
+| Extension | General, Settings, Info |
 
  
 
-The  General  tab holds the name, number, colour and time offset. For a file it also has  Replace… , which opens another file in its place. For a device it also has the connection (local network or Plotune cloud) and what to do  On open  (connect, start capture).
+The  General  tab holds the name, number, colour and time offset. For a file it also has  Replace… , which opens another file in its place. For a device or a live source it also has the connection and  When opened :  Connect  connects the source when the workspace opens, and for devices  Start capture  also starts the capture.
 
  
 
@@ -7208,7 +7273,7 @@ A CAN source shows raw frames until a DBC decodes them.
 
  
 
-Serial sources use a serial decoder instead. Open  Serial decoders…  from the command palette, or the  Decoder  tab of a Bridge Serial device.
+Serial sources use a serial decoder instead. Open  Serial decoders…  from the command palette, or the  Decoder  tab of a serial source. See [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders).
 
  
 
@@ -7264,11 +7329,11 @@ Getting started
 
  
 
-The Variables drawer lists every signal of every open source: decoded CAN signals, CSV columns, serial decoder fields and calculation outputs. Open it from the left rail, or with  Find variable  (`Shift+Ctrl+F`).
+The Variables drawer lists every signal of every open source: decoded CAN signals, file columns, serial decoder fields, values of network sources and extensions, and calculation outputs. Open it from the left rail, or with  Find variable  (`Shift+Ctrl+F`).
 
  
 
-The Variables drawer searching for temp: five temperature signals of [1] wltc-drive, two of them selected. At the bottom, 2 selected and the Add to button, with its menu open: Oscilloscope, Strip 1, New strip, State bars.
+The Variables drawer searching for temp: five temperature signals of [1] wltc-drive, two of them selected. At the bottom, 2 selected and the Add to button, with its menu open: Oscilloscope with Strip 1, New strip and State bars, then Values.
 
  
 
@@ -7317,7 +7382,7 @@ There are two ways, and both do the same thing.
 
  
 
-Drag.  Drag one or more selected signals from the drawer and drop them on a panel. Where you drop matters: on a strip of an Oscilloscope, on a slot of a Map, or on the code of a calculation, which makes the signal an input.
+Drag.  Drag one or more selected signals from the drawer and drop them on a panel. Where you drop matters: on a strip of an Oscilloscope, on a slot of a Map, on the code of a calculation, which makes the signal an input, or on a zone of an extension panel.
 
  
 
@@ -7331,14 +7396,12 @@ Add to….  Select the signals, then press  Add to…  (or `Enter`) and pick a p
 | Values | Values |
 | XY | XY. You then choose X or Y in the panel. |
 | Map | Latitude, Longitude, Colour |
+| Recorder | The Recorder's title. Live signals only. |
+| Route | The Route's title. Live signals only. |
 
  
 
-When the canvas has no panel that can take the signals, add one first. See [The workspace](https://www.plotune.net/docs/workspace/workspace).
-
- 
-
-A quick way to look at a whole file: right-click the source in the Sources drawer and choose  Open in Oscilloscope .
+When the canvas has no panel that can take the signals, add one first. See [The workspace](https://www.plotune.net/docs/workspace/workspace). A place that cannot take the selected signals is greyed out with the reason, for example  Live signals only  for a Recorder when the signals come from a log file.
 
  
 
@@ -7354,7 +7417,7 @@ Source: https://www.plotune.net/docs/workspace/variables
 
 # Recording, export and saving
 
-Recording CAN traffic to a file, exporting what a panel shows, and saving, opening and sharing workspaces.
+Recording with the Recorder, exporting what a panel shows, and saving, opening and sharing workspaces.
 
 [Workspace documentation](https://www.plotune.net/docs/workspace)
 
@@ -7362,34 +7425,26 @@ All workspace pages
 
 Getting started
 
-## Recording CAN traffic
+## Recording
 
  
 
-The recording controls are in the top bar, to the left of  Start capture .
+Recording is done with a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel. Add one from the panel gallery, put live signals or CAN channels into it, and press  Record .  Stop  saves the file.
 
  
 
-- Connect a device. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).  Record  stays unavailable until a device is connected.
- 
-- Pick the file format in the format menu:
+A Recorder writes one of these formats, chosen in its  Configure  window:
 
  
 
-| Format | File |
-| --- | --- |
-| ASC | Vector ASC text, .asc |
-| BLF | Vector binary logging format, .blf |
-| candump | SocketCAN candump log, .log |
-| CSV | Spreadsheet, .csv |
- 
-- Press  Record . While it runs, the button becomes  Stop and save .
- 
-- Press  Stop and save  to finish the file.
-
- 
-
-The recording takes every frame from the device stream, in order, including CAN FD frames. It does not depend on what the Trace shows. Frames that the device reports as lost are counted, and noted in the formats that can hold a note.
+| Format | What it records | File |
+| --- | --- | --- |
+| PLTX | The Recorder's live signals | Plotune recording, .pltx |
+| CSV | The Recorder's live signals | Spreadsheet, .csv |
+| ASC | Every frame of the Recorder's CAN channels | Vector ASC text, .asc |
+| BLF | Every frame of the Recorder's CAN channels | Vector binary logging format, .blf |
+| candump | Every frame of the Recorder's CAN channels | SocketCAN candump log, .log |
+| CSV (CAN frames) | Every frame of the Recorder's CAN channels | Spreadsheet, .csv |
 
  
 
@@ -7397,9 +7452,9 @@ Where the file goes:
 
  
 
-- Bridge Web  keeps the recording in memory, up to a size limit, and saves it as a download when you stop.
+- Bridge Web  keeps the recording in memory, up to a size limit, and saves it as a download when you stop. It can also upload the file to a project's files in Plotune.
  
-- The Plotune Desktop Application  writes the file to disk while it records.
+- The Plotune Desktop Application  writes the file to disk while it records, in `Documents/Plotune/Recordings`.
 
  
 
@@ -7413,7 +7468,7 @@ A saved recording opens like any other log file. See [Sources, files and decoder
 
 | Panel | Export |
 | --- | --- |
-| Oscilloscope | More → Copy image, and More → Download CSV of the signals in view |
+| Oscilloscope | Copy image, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |
 | Diagnostics | More → Copy transcript |
@@ -7453,7 +7508,9 @@ Open it with the button at the foot of the left rail.
  
 - Export or import…  opens the export dialog.
  
-- About Plotune Bridge  shows information about the app.
+- MCP server ,  Copy MCP config  and  New MCP token  control the local MCP server. Desktop application only. See [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server).
+ 
+- About Plotune Bridge  (in the desktop application,  About  with the application's name) shows information about the app.
 
  
 
@@ -7592,7 +7649,7 @@ Select the device and press `Enter`, or choose  Configure… .
 
  
 
-- General:  name, number, colour, time offset, the connection (local network or Plotune cloud) and  On open , which can connect the device and start the capture when the workspace opens.
+- General:  name, number, colour, time offset, the connection (local network or Plotune cloud), the  Allowed origin  to set on the device, and  When opened  ( Connect ,  Start capture ), which can connect the device and start the capture when the workspace opens.
  
 - Channels  (CAN): the CAN channels and their settings.
  
@@ -7620,9 +7677,615 @@ Select the device and press `Enter`, or choose  Configure… .
 
  
 
-The Plotune Desktop Application can also use CAN interfaces and serial ports of the computer itself:  Add source → CAN interface…  (SocketCAN, Vector VN16xx) and  Add source → Serial port… . They work like Bridge devices in the workspace.
+The workspace can also use CAN interfaces and serial ports of the computer itself, Nexus Edge devices and network sources. They work like Bridge devices in the workspace. See [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources).
 
 Source: https://www.plotune.net/docs/workspace/bridge-devices
+
+---
+
+# Interfaces and network sources
+
+CAN interfaces and serial ports of the computer, Nexus Edge devices, MQTT, WebSocket, TCP, UDP and DDS, and how their messages become signals.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Getting started
+
+## Live sources besides Bridge devices
+
+ 
+
+Besides files and [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices), the workspace reads live data from interfaces of your computer, from Nexus Edge devices of your Plotune projects and from the network. Each one is a source with its own number, colour, time offset and configuration window, like any other. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+
+ 
+
+All of them are in the add-source menu of the left rail:
+
+ 
+
+The Add source menu of the left rail: CAN interface, Serial port, Bridge device, Nexus Edge, Network, Extension, then Open file, Open calibration image and Open log set.
+
+ 
+
+| Entry | What it adds | Where |
+| --- | --- | --- |
+| CAN interface… | A CAN interface of the computer | Both; SocketCAN and Vector only in the desktop application |
+| Serial port… | A serial port of the computer | Both |
+| Bridge device | A Bridge CAN, Bridge Serial or cloud device | Both |
+| Nexus Edge… | A CAN device of a Nexus Edge, read only | Both |
+| Network → MQTT… | Messages of an MQTT broker | Both |
+| Network → WebSocket… | Messages of a WebSocket server | Both |
+| Network → TCP…, UDP… | Bytes from a TCP connection or UDP datagrams | Desktop application |
+| Network → DDS… | Topics of a DDS domain | Desktop application |
+| Extension… | A program that offers signals | Both. See Extensions and extension panels. |
+
+ 
+
+A new source opens its configuration window. Nothing is added to a panel by itself: put its signals into panels from the Variables drawer.  Start capture  in the top bar starts every connected source together, and  Stop capture  stops them.
+
+ 
+
+## CAN interfaces and serial ports of the computer
+
+ 
+
+CAN interface…  lists the CAN interfaces the computer has and follows them as they are plugged in and out:
+
+ 
+
+- SocketCAN  interfaces such as `can0`, classic CAN and CAN FD. The bit rate is the one set in the system. Desktop application on Linux.
+ 
+- Vector VN16xx  USB interfaces. The VN1610 is supported; a VN1640A opens as experimental. On Linux, the installed packages give your user access to the device. Desktop application on Linux.
+ 
+- SLCAN  adapters: USB serial CAN adapters that speak the SLCAN protocol.
+
+ 
+
+Serial port…  lists the serial ports of the computer. Its  Port  tab sets the baud rate, data bits, parity and stop bits, and the [Terminal](https://www.plotune.net/docs/workspace/terminal) shows the modem lines.
+
+ 
+
+In Bridge Web, both entries open the browser's own port chooser. Pick the port and allow it. Bridge Web finds the same adapter again by its USB identity the next time the workspace opens.
+
+ 
+
+On Linux, when the desktop application has no permission to open the device, it shows the command that gives your user access, with  Copy command . Run it in a terminal and start the application again.
+
+ 
+
+A CAN interface has the same tabs as a Bridge CAN device, so the Trace, the Oscilloscope, the Generator, Diagnostics and Calibration work with it in the same way.
+
+ 
+
+## Nexus Edge devices
+
+ 
+
+Nexus Edge…  reads a CAN device that is attached to a Nexus Edge of one of your Plotune projects.
+
+ 
+
+- Sign in with your Plotune account.
+ 
+- Choose a  Project . Its Edges and their CAN devices are listed, each with its state, such as  Online ,  Offline  or  In use .
+ 
+- Press  Connect  beside a device.
+
+ 
+
+A Nexus Edge device is read only: it feeds the Trace, the Oscilloscope and the other panels that show data, but it cannot send. Its configuration window has  General ,  Channels ,  Decoders  and  Info .
+
+ 
+
+## MQTT
+
+ 
+
+- Choose  Network → MQTT… .
+ 
+- On  General , enter the broker's  Address , for example `wss://broker.example.com:8884/mqtt`. Add  User ,  Password  and  Client ID  when the broker needs them. Press  Connect .
+ 
+- On  Topics , add the topics to subscribe to with  Add topic , each with its  QoS  (0 or 1). Wildcards such as `plant/+/temp` work.  Paste list  adds many topics at once, one per line.
+
+ 
+
+Bridge Web connects to brokers over WebSocket (`ws://` or `wss://`). The desktop application also connects over TCP: `mqtt://host:1883` or `mqtts://host:8883`.
+
+ 
+
+The password is kept in the system keyring by the desktop application, and only in memory by Bridge Web. It is never shown again.
+
+ 
+
+## WebSocket
+
+ 
+
+- Choose  Network → WebSocket… .
+ 
+- On  General , enter the server's  Address  (`ws://` or `wss://`) and press  Connect .
+ 
+- When the server needs a request first, for example a subscription, type it in  Send on connect . It is sent after every connect.
+
+ 
+
+When the connection is lost, the WebSocket and MQTT sources try again after 1, 2, 4, 8, 15 and 30 seconds, then every 30 seconds.
+
+ 
+
+## How messages become signals
+
+ 
+
+MQTT, WebSocket and the JSON decoder of TCP and UDP sources read each message as JSON:
+
+ 
+
+- Every number in the message is a signal, named by its path, for example `motor.speed` or `cells[3].voltage`. A `true` or `false` is 1 or 0.
+ 
+- A message that is a bare number is one signal.
+ 
+- Text values and `null` are not signals.
+ 
+- With MQTT, the signals of each topic are grouped under the topic.
+
+ 
+
+By default a sample's time is the time the message arrived. Set  Time  to  From message  to take it from the message: give the  Path  of the time value, such as `time` or `meta.ts`, and its  Unit : `s`, `ms`, `µs`, `ns` or  ISO  for a date and time text. A message whose time cannot be read is left out.
+
+ 
+
+A message is left out when it is not JSON, is larger than 64 KiB, nests deeper than 8 levels or holds more than 256 values. A source takes up to 2000 signals. The  Info  tab counts the messages, the signals and what was left out, with the reason.
+
+ 
+
+## TCP and UDP
+
+ 
+
+TCP and UDP sources bring bytes, like a serial port. Desktop application on Linux.
+
+ 
+
+- TCP… : the  Address  (host) and  Port  of the server, and  TLS  for an encrypted connection.
+ 
+- UDP… : the  Port  to listen on. To join a multicast group, enter the  Group  and, if needed, the network  Interface .
+
+ 
+
+Their  Decoder  tab turns the bytes into signals with a serial decoder, for example JSON lines. See [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders). The [Terminal](https://www.plotune.net/docs/workspace/terminal) shows their traffic.
+
+ 
+
+## DDS
+
+ 
+
+DDS…  joins a DDS domain as a reader. Desktop application on Linux.
+
+ 
+
+- On  General , set the  Domain  number.  Interface  is  Automatic  unless the computer has several networks. Add  Peers  when discovery has to reach other hosts directly. Press  Connect .
+ 
+- On  Topics , the topics the domain advertises are listed with their  Type  and the number of  Writers . Tick  Subscribe  for the topics you want.  Filter topics  narrows the list.
+
+ 
+
+The fields of each subscribed topic become signals under the topic.  Time  is the arrival time, or the time the writer stamped on the sample ( Source ). DDS only reads: it never writes to the domain.
+
+Source: https://www.plotune.net/docs/workspace/live-sources
+
+---
+
+# Serial decoders
+
+Turning serial, TCP and UDP bytes into signals: line text, fixed binary frames, NMEA, Modbus RTU, SCPI and JSON.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Getting started
+
+## What a serial decoder does
+
+ 
+
+A serial decoder turns the bytes of a serial source into signals. Serial sources are Bridge Serial devices, serial ports of the computer, and TCP and UDP sources. Without a decoder, their bytes show only in the [Terminal](https://www.plotune.net/docs/workspace/terminal).
+
+ 
+
+Decoders are kept in the workspace, up to 32. One decoder can serve several ports. Each port uses at most one decoder.
+
+ 
+
+The decoded fields appear in the Variables drawer under the source, and the Terminal shows each decoded frame as one mark with its fields.
+
+ 
+
+## Opening the editor
+
+ 
+
+- Serial decoders…  in the command palette opens the workspace's decoders.
+ 
+- The  Decoder  tab of a serial source's configuration window opens the decoder of that port. A new decoder made there is bound to the port.
+
+ 
+
+The Serial decoders window with a Line text decoder named logger-cols: line end \n, format Columns with a comma separator, prefix LOG and time from column 1. Four fields t, rpm, temp and thr show their column, scale, unit and decoded value, below a preview of five captured lines, two of them rejected.
+
+ 
+
+- Decoder menu:   New ,  Duplicate ,  Import… ,  Export…  and  Delete… . Delete offers  Undo .
+ 
+- Name  of the decoder.
+ 
+- Kind:   Line text ,  Fixed binary ,  NMEA ,  Modbus RTU ,  SCPI  or  JSON .
+ 
+- Counters  of the preview: frames or lines decoded, rejected and skipped.
+ 
+- Open capture…  loads a file of recorded bytes to try the decoder on.  Pause preview  stops the live bytes from changing the preview.
+ 
+- Fields:  one row per signal, with the decoded value of the last frame.
+
+ 
+
+Every change applies at once. Export writes the decoder as a JSON file, and Import reads one.
+
+ 
+
+## Line text
+
+ 
+
+For devices that print one line of text per sample.
+
+ 
+
+- Line end:  LF, CRLF or CR.
+ 
+- Format: Columns  splits a line at the  Separator , for example `,` or a tab. Each field names the number of the column it reads; 1 is the first column.
+ 
+- Format: key=value  reads lines such as `temp=21.5 rpm=830`. Each field names the key it reads.
+ 
+- Prefix:  only lines that start with this text are decoded. Leave it empty to decode every line.
+ 
+- Time:   Arrival  uses the time the line arrived.  Field  takes the time from a field of the line, in seconds after its scale and offset.
+
+ 
+
+## Fixed binary
+
+ 
+
+For devices that send binary frames.
+
+ 
+
+- Framing: Sync  finds each frame by its sync bytes, written in hex, for example `AA 55`.  COBS  frames end with a zero byte.
+ 
+- Length: Fixed  gives every frame the same number of bytes.  Field  reads the length from a field of the frame. The length is the whole frame, sync bytes and checksum included.
+ 
+- Checksum:  None, sum8, xor8, CRC-8, CRC-16/CCITT, CRC-16/Modbus or CRC-32, with the first and last byte it covers and the byte where it sits. A frame with a wrong checksum is rejected.
+ 
+- Time:   Arrival , or  Field  for a time field in the frame.
+
+ 
+
+Each field has an  Offset  in bytes, a  Type  (`u8`, `i8`, `u16`, `i16`, `u32`, `i32`, `f32`, `f64`, or `bits` for single bits), an  Order  ( LE  or  BE ), and a  Scale  and  Add : the value is the raw number times the scale, plus the add. `bits` fields count bits from the least significant bit of the frame's first byte.
+
+ 
+
+## NMEA
+
+ 
+
+For GNSS receivers that send NMEA 0183 sentences such as `$GPGGA`, `$GNRMC` and `$GPVTG`. There are no fields to set: the decoder gives `lat`, `lon`, `altitude`, `fix_quality`, `satellites`, `hdop`, `speed`, `course`, `status` and `speed_kmh`. A sentence with a wrong checksum is counted and left out. The time is the arrival time.
+
+ 
+
+The `lat` and `lon` signals can go straight into a [Map](https://www.plotune.net/docs/workspace/map).
+
+ 
+
+## Modbus RTU
+
+ 
+
+For instruments that answer Modbus RTU requests. The decoder asks; the device answers. It needs a source that can send.
+
+ 
+
+- Interval:  how often every field is read, in ms.
+ 
+- Timeout:  how long to wait for an answer, in ms.
+
+ 
+
+Each field reads one value: the  Unit ID  of the device (1 to 247), the  Table  ( Holding  or  Input  registers), the register  Address , the  Type  (`u16`, `i16`, `u32`, `i32` or `f32`), the word  Order  of 32-bit values, and the  Scale  and  Add . The decoder only reads: it never writes a register.
+
+ 
+
+## SCPI
+
+ 
+
+For instruments that answer text queries, such as power supplies and multimeters. It needs a source that can send.
+
+ 
+
+- Interval  and  Timeout , as for Modbus RTU.
+ 
+- Line end:  LF, CRLF or CR.
+
+ 
+
+Each field sends a  Query , for example `MEAS:VOLT?`, and reads the answer. When an answer holds several values separated by commas,  Index  picks one: 1 is the first number of the answer.  Scale  and  Add  apply as above.
+
+ 
+
+## JSON
+
+ 
+
+For devices that send one JSON object per line. There are no fields to set: every number and every `true` or `false` in a line becomes a signal, named by its path, as for [network sources](https://www.plotune.net/docs/workspace/live-sources).  Time  is  Arrival , or  Field  with the path and unit of a time value in the line.
+
+Source: https://www.plotune.net/docs/workspace/serial-decoders
+
+---
+
+# Extensions and extension panels
+
+Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Getting started
+
+## What an extension is
+
+ 
+
+An extension is a separate program that works with the workspace. It can:
+
+ 
+
+- offer  live signals , which you use like the signals of any other source;
+ 
+- have  settings  of its own, shown in its configuration window;
+ 
+- open  file formats  of its own: its file types then appear in the file dialog of  Open file… ;
+ 
+- take signals from the workspace, through a [Route](https://www.plotune.net/docs/workspace/route) or a signal zone of its panel;
+ 
+- show  panels  of its own: inputs, values, buttons and drop zones that the workspace draws for it.
+
+ 
+
+Extensions are written with the Plotune SDK. Find ready ones on the [extensions page](https://www.plotune.net/extensions).
+
+ 
+
+An extension is a source with its own number and colour. Its signals are in the Variables drawer, and the Sources drawer shows its state.
+
+ 
+
+## Adding an extension
+
+ 
+
+Add source → Extension…  adds one.
+
+ 
+
+In Bridge Web , start the extension yourself. When it starts, it prints its connection address, for example `ws://127.0.0.1:43120/plotune/v2#token=…`. Paste the whole address into  Address  on the  General  tab and press  Connect . The part after `#token=` is a secret: Bridge Web keeps it in this browser, never in the workspace or an export. When the browser no longer has it, the tab says  Paste the address again .
+
+ 
+
+In the desktop application ,  Extension…  asks how:
+
+ 
+
+- Folder…  picks the extension's folder. The application starts the program itself and stops it when you press  Stop  or close the application. If the program ends by itself, it is started again after 1, 5 and 30 seconds, then not again until you press  Start .
+ 
+- Address…  connects to an extension you started yourself, as in Bridge Web. The secret part of the address is kept in the system keyring.
+
+ 
+
+Starting an extension runs a program with your rights. The application starts only extensions you added.
+
+ 
+
+An address with `ws://` must point to your own computer (`127.0.0.1` or `localhost`). An extension on another computer needs a `wss://` address.
+
+ 
+
+When opened: Connect  ( Start  for a folder) connects the extension when the workspace opens.
+
+ 
+
+## Settings and information
+
+ 
+
+- Settings  shows the extension's own form. Every change is sent at once. A value the extension refuses shows the reason under the field. A password is only sent, never shown back.
+ 
+- Info  shows the address, the extension's name and version, its state, the time since it connected, reconnects, the frames and samples it sent and what was dropped. Started from a folder, it also shows the program's CPU and memory use.
+ 
+- Stop  (or  Disconnect ) ends the connection. The workspace does not connect again until you ask.
+ 
+- Revoke…  forgets the extension's secret and the trust in its panels. The address must be pasted again, and the panels ask for trust again.
+
+ 
+
+## Extension panels
+
+ 
+
+When a connected extension offers panels, you add them like any other panel:
+
+ 
+
+- In the panel gallery, under the extension's name.
+ 
+- In the command palette:  Add panel:  extension  ›  panel  .
+ 
+- Right-click the canvas:  Extensions  lists each extension with its panels.
+
+ 
+
+An extension panel named Motor tuning from the extension Lab bench, docked and unlocked. The Tuning page shows the Gains section with Kp, a Target speed slider, an Enable switch, a Mode choice and a Note, and the State section with the Speed value, a State indicator showing Run, a Load meter, a Time in mode pie, a Clear fault button, a link and a Max temperature zone.
+
+ 
+
+- Source chip  of the extension, with its state dot.
+ 
+- Locked  or  Writes on , and the lock button.
+ 
+- More:   Rename… ,  Float ,  Show another extension panel ,  Signal zones…  and  Close .
+ 
+- Pages  of the panel, as tabs. A narrow panel shows a  Page  list instead.
+ 
+- Inputs:  numbers, sliders, switches, choices and text fields.
+ 
+- Values:  signal values, indicators, meters and pie charts.
+ 
+- A signal zone:  drop a signal on it to send that signal to the extension.
+
+ 
+
+The workspace draws every part of the panel. It works docked, floating and in a narrow window: below a certain width it becomes one column.
+
+ 
+
+### Locked until you unlock it
+
+ 
+
+Every extension panel opens  Locked . While it is locked, inputs, buttons and zones do nothing; values still update and links still open. Press the lock to unlock it, and the chip says  Writes on .
+
+ 
+
+The first unlock of any panel of an extension asks whether you trust it:  Unlock  or  Keep locked . The answer is remembered for that extension. A changed extension folder, a new secret or  Revoke  asks again.
+
+ 
+
+Some buttons and switches ask once more before they act, because the extension marked them so.
+
+ 
+
+### Signal zones
+
+ 
+
+A zone takes signals from the workspace. Drag a signal from the Variables drawer onto it. The zone says when a signal is of the wrong kind. The first route of each zone asks you first. The route also appears, read-only, in [Route](https://www.plotune.net/docs/workspace/route) panels.
+
+ 
+
+### Links
+
+ 
+
+A link opens a web page in your system browser. Only `https` addresses open, and the first time for each address the workspace asks:  Open in browser  or  Cancel .
+
+ 
+
+### Warnings
+
+ 
+
+An extension can show a warning dialog,  Warning  or  Critical , with up to three actions and  Dismiss . Warnings are off until you turn them on with the  Warnings  switch in the  Panels  section of the extension's  Info  tab. While they are off, they are counted there. The actions of a warning need the extension's trust.
+
+ 
+
+### When the extension is not connected
+
+ 
+
+A panel whose extension is not connected says so, with  Connect  and  Open Sources . Its place in the layout and the signals in its zones are kept in the workspace, so the panel comes back when the extension connects again.
+
+Source: https://www.plotune.net/docs/workspace/extensions
+
+---
+
+# Local MCP server
+
+The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Getting started
+
+## What it is for
+
+ 
+
+The Plotune Desktop Application has an MCP server of its own, for AI assistants on your computer, such as Claude Code or Claude Desktop. Through it, an assistant can see what is open in the workspace, read signal values, and put signals into panels, the same way you do with clicks. Desktop application on Linux.
+
+ 
+
+It is a different server from the Plotune MCP server at `mcp.plotune.net`, which reaches your Plotune projects in the cloud. See [Plotune MCP connector](https://www.plotune.net/docs/mcp) for that one.
+
+ 
+
+The server is off until you turn it on. It listens only on your own computer, at `http://127.0.0.1:43118/mcp`, and every request needs its token.
+
+ 
+
+## Turning it on
+
+ 
+
+Open the workspace menu at the foot of the left rail:
+
+ 
+
+- Choose  MCP server . A check mark shows it is on, and a message says  MCP server on .
+ 
+- Choose  Copy MCP config . The configuration for your assistant, with the address and the token, is now on the clipboard.
+ 
+- Paste it into your assistant's MCP settings. The server is named `plotune-desk` there.
+
+ 
+
+The token is never shown; it is only copied.  New MCP token  makes a new one: the old token stops working, and the new configuration is on the clipboard. Choose  MCP server  again to turn the server off.
+
+ 
+
+If another program uses port 43118, the server cannot start and the message says so.
+
+ 
+
+## What an assistant can do
+
+ 
+
+| Tool | What it does |
+| --- | --- |
+| list_sources | Lists the sources: number, name, kind, whether open, and how many signals |
+| list_signals | Lists signals with their name, unit, source, time span and latest value |
+| read_window | Reads the samples of signals in a time window, thinned when there are many |
+| list_panels | Lists the panels of the current canvas and their signals |
+| add_panel | Adds a panel to the current canvas, as Add panel does |
+| add_signals | Adds signals to a panel, as Add to… does |
+| remove_signals | Removes signals from a panel |
+| oscilloscope_set_span | Sets how much time a live Oscilloscope shows |
+| oscilloscope_set_running | Freezes a live Oscilloscope, or lets it follow again |
+| recorder_start, recorder_stop | Presses Record or Stop on a Recorder |
+| recorder_last_file | Tells the name and path of a Recorder's last file |
+
+ 
+
+An assistant works on the workspace as it is open: what it changes, you see at once, and you can undo it as if you had done it. It cannot open files, connect devices, send CAN frames or change calibration.
+
+Source: https://www.plotune.net/docs/workspace/mcp-server
 
 ---
 
@@ -7648,11 +8311,15 @@ It works the same for live data from a device and for a log file. An Oscilloscop
 
  
 
-An Oscilloscope with three strips: vehicle speed, engine torque and engine speed on two axes, and gear. Two cursors C1 and C2 cross all strips, and the signal column on the right shows each signal's value at C1 and C2. Callouts mark the toolbar buttons and the signal column.
+An Oscilloscope with three strips: vehicle speed, engine torque and engine speed on two axes, and gear as a state bar. Two cursors A and C1 cross all strips, and the signal column on the right shows each signal's value at the cursors. Callouts mark the toolbar buttons and the signal column.
 
  
 
 - Fit all  (`A`) shows the whole time range and fits every value axis.
+ 
+- Zoom in  (`+`),  Zoom out  (`−`),  Fit time  (`X`) and  Fit values  (`Y`).
+ 
+- Add note  (`T`) and  Copy image .
  
 - Difference cursors  (`D`) shows the difference between two cursors.
  
@@ -7666,6 +8333,10 @@ An Oscilloscope with three strips: vehicle speed, engine torque and engine speed
 
  
 
+In a narrow panel, the toolbar keeps the first buttons and moves the others into  More .
+
+ 
+
 While the panel shows a live signal, the toolbar also has  Live  and  Freeze  (`Space` or `L`). Freeze stops the scrolling so you can look at the past while the data keeps arriving.
 
  
@@ -7675,8 +8346,6 @@ While the panel shows a live signal, the toolbar also has  Live  and  Freeze  (`
  
 
 - Drag signals from the Variables drawer onto a strip, or use  Add to…  and pick  Strip n ,  New strip  or  State bars . See [Variables and adding signals](https://www.plotune.net/docs/workspace/variables).
- 
-- Right-click a source in the Sources drawer and choose  Open in Oscilloscope .
  
 - An empty Oscilloscope shows a  Signals  button that opens the Variables drawer.
 
@@ -7692,18 +8361,34 @@ State bars  are thin rows below the strips for signals with two values, or with 
 
 | Group | Items |
 | --- | --- |
-| View | Zoom in (+), Zoom out (−), Fit time (X), Fit values (Y), Automatic range (R), Pan tool (P) and Zoom tool (Z), Span while live |
-| Cursors and notes | Add note (T), Sample-wise cursors, Remove all cursors |
+| View | Automatic range (R), Zoom tool (Z) or Pan tool (P), and Span while live with a live signal |
+| Cursors and notes | Sample-wise cursors, Remove all cursors |
 | Layout | Add strip, Equal heights, Legend, B−A column |
-| Data | Copy image, Download CSV of the signals in view |
+| Data | Download CSV of the view: the signals in view as a CSV file |
 
  
 
-Span while live  sets how much time a live view shows: 10 s, 30 s, 60 s, 5 min or a custom span.
+The buttons that a narrow panel hides are listed at the top of  More .
+
+ 
+
+Span while live  sets how much time a live view shows: 10 s, 30 s, 1 min or 5 min.
 
  
 
 Below the plot, the  overview  shows the whole time range with the visible part highlighted. With two or more sources, it has one thin lane per source in its colour, with its time offset written at the start.
+
+ 
+
+## Large signals and zooming out
+
+ 
+
+When a strip has more samples than it has pixels, each pixel column shows the lowest and the highest value in it, drawn as one solid band. The signal looks the same at every zoom: a band is never faded, and no average line is added. Where the data has a gap, the line has a gap too.
+
+ 
+
+Large logs are read in parts. When you zoom out over a large log, the Oscilloscope first fills the whole view coarsely, then draws it exactly. After a fast zoom or scroll, the exact picture follows as soon as the view stops moving.
 
  
 
@@ -7727,7 +8412,7 @@ Right-click a signal row in the signal column, or select it and press `Enter`:
 
  
 
-Right-click a strip for  Axes by unit ,  Each its own axis ,  Fit values ,  Add strip below ,  Move up ,  Move down  and  Remove strip .
+Right-click a strip for  Axes by unit ,  Each its own axis ,  Fit values ,  Add strip above ,  Add strip below ,  Move up ,  Move down  and  Remove strip . Right-click a cursor for  Remove cursor  and  Make difference cursor .
 
  
 
@@ -7851,6 +8536,206 @@ Source: https://www.plotune.net/docs/workspace/values
 
 ---
 
+# Recorder
+
+Live signals or CAN frames recorded to PLTX, CSV, ASC, BLF or candump, saved as a download or to disk, and uploaded to Plotune.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Components
+
+## What it is for
+
+ 
+
+The Recorder writes live data to a file: the live signals you put into it, or every frame of the CAN channels you put into it. It records only what is in the panel. Several Recorders can record at the same time, each to its own file.
+
+ 
+
+A Recorder panel recording three live signals of the extension Lab bench (speed, current and temperature), with their latest values and units. The title row shows the running clock and the size written so far, and the Stop, Configure, Add signals and More buttons.
+
+ 
+
+- Record  starts the recording. While it runs, it becomes  Stop .
+ 
+- The status:  the time since the start and the size written. Lost data is counted here too.
+ 
+- Configure  sets the format and the file name.
+ 
+- Add signals  opens the Variables drawer.
+ 
+- More  has  Remove all signals .
+ 
+- The rows:  one per signal, with its source, its latest value and its unit; or one per CAN channel.
+
+ 
+
+While a recording runs, the list of signals and  Configure  are locked.
+
+ 
+
+## Adding signals and CAN channels
+
+ 
+
+- Signals:  drag live signals from the Variables drawer onto the panel, or select them and use  Add to…  with the Recorder's name. A Recorder takes up to 25 signals. Signals of a log file cannot be recorded: the menu says  Live signals only .
+ 
+- CAN channels:  drag a live CAN source, or one of its channels, from the Sources drawer onto the panel. Or right-click the source or channel and pick the Recorder under  Add to . A Recorder takes up to 64 CAN channels.
+
+ 
+
+To remove a row, select it and press `Delete`, or right-click it.
+
+ 
+
+## Format and name
+
+ 
+
+Configure  opens a window with:
+
+ 
+
+| Setting | Choices |
+| --- | --- |
+| Format | Signals: PLTX or CSV. CAN frames: ASC, BLF, candump or CSV. |
+| Name | The start of the file name, up to 48 characters. The file is named name-YYYYMMDD-HHMMSS with the format's extension. |
+| Upload to Plotune | Bridge Web only. See below. |
+
+ 
+
+A signals format records the panel's signals. A CAN frames format records every frame of the panel's CAN channels, in order, including CAN FD frames, whatever any Trace shows. Frames the device reports as lost are counted, and noted in the formats that can hold a note.
+
+ 
+
+BLF is offered only where the browser can compress; otherwise the Recorder writes PLTX.
+
+ 
+
+## Where the file goes
+
+ 
+
+- Bridge Web  keeps the recording in memory, up to a size limit, and saves it as a download when you press  Stop .
+ 
+- The Plotune Desktop Application  writes the file to disk while it records, in `Documents/Plotune/Recordings`, so a crash does not lose what was already written.
+
+ 
+
+After  Stop , the title row shows the file's name; point at it for its size and frame or sample count. If saving failed,  Retry  saves it again. Nothing is opened or plotted by itself: open the file like any log. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+
+ 
+
+## Upload to Plotune
+
+ 
+
+In Bridge Web, turn on  Upload to Plotune  in  Configure  to send each saved file to the files of a Plotune project, in the background. You must be signed in, and the file goes to the project chosen under  Project  in your account's cloud devices window. A message says where the file went, or why it could not go, for example when the project has no storage left or your role cannot upload.
+
+Source: https://www.plotune.net/docs/workspace/recorder
+
+---
+
+# Route
+
+Live signals or events sent to an extension, at a chosen rate or when a trigger becomes true.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Components
+
+## What it is for
+
+ 
+
+Route sends live signals from the workspace to an extension: for example, the measured speed to an extension that controls a test bench, or an event to an extension that logs it. It works in two modes:
+
+ 
+
+- Live:  sends the chosen signals continuously, at a rate you choose.
+ 
+- Events:  watches trigger signals and sends an event each time a trigger becomes true.
+
+ 
+
+Route needs a connected extension that accepts signals. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions). Nothing is sent until you press  Start , and nothing that Route sends is kept in the workspace.
+
+ 
+
+A Route panel in Live mode with the target extension Lab bench chosen, the rate set to 10 Hz, and three live signals grouped under their source with their latest values.
+
+ 
+
+- Target:  the extension to send to.
+ 
+- Mode:   Live  or  Events .
+ 
+- Start , and  Stop  while it runs. While it runs, the panel shows the time since the start, and in Events mode how many events were sent.
+ 
+- Rate  (Live mode).
+ 
+- The signals , grouped by source and message, with their latest values.
+
+ 
+
+## Adding signals
+
+ 
+
+Drag live signals from the Variables drawer onto the panel, or select them and use  Add to…  with the Route's name. Only live signals can be routed: signals of a log file say  Live signals only . Right-click a signal for  Pace by  and  Remove , or a source or message for  Remove .  More → Remove all signals  empties the list.
+
+ 
+
+While Route runs, its target, mode, rate and signals are locked.
+
+ 
+
+## Live mode
+
+ 
+
+Rate  sets how often the signals are sent:
+
+ 
+
+- All samples  sends every sample as it arrives.
+ 
+- 1 kHz ,  100 Hz ,  10 Hz  or  1 Hz  sends the latest value of each signal at that rate.
+ 
+- Pace by  a signal (in the signal's right-click menu) sends whenever that signal has a new sample.
+
+ 
+
+## Events mode
+
+ 
+
+- Choose  Events . When the target accepts only events, Route switches to Events by itself.
+ 
+- Press  Add event  ( + ). Name the event, and drop a trigger signal on it, or pick one from its list.
+ 
+- Press  Start .
+
+ 
+
+An event is sent each time its trigger changes from 0 to any other value. A trigger that stays silent for a while counts as 0, so its next value is a new event. Right-click an event for  Rename  and  Remove . A Route holds up to 64 events.
+
+ 
+
+## Signal zones of extension panels
+
+ 
+
+When you drop a signal on a zone of an extension panel, that route is listed in Route panels too, read-only. Change it on the zone itself. See [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions).
+
+Source: https://www.plotune.net/docs/workspace/route
+
+---
+
 # XY
 
 One signal against others: an X signal and one or more Y signals, each Y in its own strip.
@@ -7953,7 +8838,7 @@ With a DBC on the channel, each frame shows its message name, and you can expand
 
  
 
-A Trace of the log [1] ev-drive in the Time view. Columns Time, Channel, Dir, ID, Name, Len, Flags and Data list frames BMS_Status, INV_Motor and VCU_Vehicle. Callouts mark the source, the view switch, Filter, More and the Name column.
+A Trace of the log [2] demo-drive in the Time view, with the channel chip CAN1 chosen. Columns Time, Channel, Dir, ID, Name, Len, Flags and Data list the frames EngineStatus, VehicleDynamics, BrakeStatus and Transmission. Callouts mark the source, the view switch, Filter, More and the Name column.
 
  
 
@@ -7973,13 +8858,30 @@ A Trace of the log [1] ev-drive in the Time view. Columns Time, Channel, Dir, ID
 
  
 
-- Add a  Trace  panel. It shows every CAN channel of the connected devices.
- 
-- For a log file, right-click the source in the Sources drawer and choose  Show in Trace . A log gives a static Trace: it has no Follow or Pause.
+A new Trace shows nothing until you choose what it shows:
 
  
 
-An empty Trace says  No CAN channels  until there is a CAN source.
+- Drag  a CAN log, a device or one of their CAN channels from the Sources drawer onto the Trace.
+ 
+- Or press  Filter  (`Ctrl+F`) and turn on the channel chips you want. A chip is named after its source and channel, for example `[2] CAN1`.
+
+ 
+
+A log gives a static Trace: it has no Follow or Pause. Live channels of connected devices scroll as frames arrive.
+
+ 
+
+What an empty Trace says:
+
+ 
+
+| Message | Meaning |
+| --- | --- |
+| No CAN channels | No open source has a CAN channel. Open a CAN log or add a device. |
+| No channel chosen | There are CAN channels, but none is turned on in this Trace. |
+| No matches | The filter hides every frame. |
+| No frames | The chosen channels have no frames yet. |
 
  
 
@@ -8051,6 +8953,7 @@ For live data only:
 | Time | Since capture start, or Δ to the previous frame |
 | ISO-TP | Treat any ISO-TP-looking identifier as ISO-TP |
 | Copy selected row | Copies the frame as text |
+| Clear | Empties the list of live frames (live data only) |
 
  
 
@@ -8198,7 +9101,7 @@ Components
 
  
 
-The Terminal shows serial traffic and sends commands. One Terminal can show the ports of every serial source together: Bridge Serial devices, and in the Plotune Desktop Application the serial ports of the computer.  Text  and  Hex  are two views of the same bytes.
+The Terminal shows serial traffic and sends commands. One Terminal can show the ports of every serial source together: Bridge Serial devices, the serial ports of the computer, and in the Plotune Desktop Application TCP and UDP sources.  Text  and  Hex  are two views of the same bytes.
 
  
 
@@ -8295,7 +9198,7 @@ Saved commands  are kept as items of a Generator list. They can also be sent per
 
  
 
-For a port that has modem lines (local serial ports in the desktop application), the send bar shows them:  DTR  and  RTS  can be switched, and  CTS ,  DSR ,  DCD  and  RI  light up when they are on. Bridge Serial has no modem lines.
+For a port that has modem lines (serial ports of the computer), the send bar shows them:  DTR  and  RTS  can be switched, and  CTS ,  DSR ,  DCD  and  RI  light up when they are on. Bridge Serial has no modem lines.
 
  
 

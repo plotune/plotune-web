@@ -98,7 +98,7 @@ On your computer
 
 ### Plotune Desktop Application
 
-Installed on Linux.
+Installed on Linux or Windows.
 
 - [Download](https://www.plotune.net/download)
 

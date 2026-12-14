@@ -1,0 +1,31 @@
+import{t as e}from"./jsx-runtime-Wy9s6hX0.js";import{n as t}from"./lib-rkeVO_fE.js";var n=e();function r(e){let r={a:`a`,code:`code`,em:`em`,h2:`h2`,li:`li`,ol:`ol`,p:`p`,strong:`strong`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...t(),...e.components},{Shot:i}=r;return i||a(`Shot`,!0),(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.h2,{children:`What it is for`}),`
+`,(0,n.jsx)(r.p,{children:`The Recorder writes live data to a file: the live signals you put into it, or every frame of the CAN channels you put into it. It records only what is in the panel. Several Recorders can record at the same time, each to its own file.`}),`
+`,(0,n.jsx)(i,{name:`recorder`,alt:`A Recorder panel recording three live signals of the extension Lab bench (speed, current and temperature), with their latest values and units. The title row shows the running clock and the size written so far, and the Stop, Configure, Add signals and More buttons.`}),`
+`,(0,n.jsxs)(r.ol,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`Record`}),` starts the recording. While it runs, it becomes `,(0,n.jsx)(r.strong,{children:`Stop`}),`.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`The status:`}),` the time since the start and the size written. Lost data is counted here too.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`Configure`}),` sets the format and the file name.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`Add signals`}),` opens the Variables drawer.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`More`}),` has `,(0,n.jsx)(r.strong,{children:`Remove all signals`}),`.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`The rows:`}),` one per signal, with its source, its latest value and its unit; or one per CAN channel.`]}),`
+`]}),`
+`,(0,n.jsxs)(r.p,{children:[`While a recording runs, the list of signals and `,(0,n.jsx)(r.strong,{children:`Configure`}),` are locked.`]}),`
+`,(0,n.jsx)(r.h2,{children:`Adding signals and CAN channels`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`Signals:`}),` drag live signals from the Variables drawer onto the panel, or select them and use `,(0,n.jsx)(r.strong,{children:`Add to…`}),` with the Recorder's name. A Recorder takes up to 25 signals. Signals of a log file cannot be recorded: the menu says `,(0,n.jsx)(r.strong,{children:`Live signals only`}),`.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`CAN channels:`}),` drag a live CAN source, or one of its channels, from the Sources drawer onto the panel. Or right-click the source or channel and pick the Recorder under `,(0,n.jsx)(r.strong,{children:`Add to`}),`. A Recorder takes up to 64 CAN channels.`]}),`
+`]}),`
+`,(0,n.jsxs)(r.p,{children:[`To remove a row, select it and press `,(0,n.jsx)(r.code,{children:`Delete`}),`, or right-click it.`]}),`
+`,(0,n.jsx)(r.h2,{children:`Format and name`}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:`Configure`}),` opens a window with:`]}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:`Setting`}),(0,n.jsx)(r.th,{children:`Choices`})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:`Format`})}),(0,n.jsxs)(r.td,{children:[(0,n.jsx)(r.strong,{children:`Signals:`}),` PLTX or CSV. `,(0,n.jsx)(r.strong,{children:`CAN frames:`}),` ASC, BLF, candump or CSV.`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:`Name`})}),(0,n.jsxs)(r.td,{children:[`The start of the file name, up to 48 characters. The file is named `,(0,n.jsx)(r.em,{children:`name`}),`-`,(0,n.jsx)(r.em,{children:`YYYYMMDD`}),`-`,(0,n.jsx)(r.em,{children:`HHMMSS`}),` with the format's extension.`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:`Upload to Plotune`})}),(0,n.jsx)(r.td,{children:`Bridge Web only. See below.`})]})]})]}),`
+`,(0,n.jsx)(r.p,{children:`A signals format records the panel's signals. A CAN frames format records every frame of the panel's CAN channels, in order, including CAN FD frames, whatever any Trace shows. Frames the device reports as lost are counted, and noted in the formats that can hold a note.`}),`
+`,(0,n.jsx)(r.p,{children:`BLF is offered only where the browser can compress; otherwise the Recorder writes PLTX.`}),`
+`,(0,n.jsx)(r.h2,{children:`Where the file goes`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`Bridge Web`}),` keeps the recording in memory, up to a size limit, and saves it as a download when you press `,(0,n.jsx)(r.strong,{children:`Stop`}),`.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:`The Plotune Desktop Application`}),` writes the file to disk while it records, in `,(0,n.jsx)(r.code,{children:`Documents/Plotune/Recordings`}),`, so a crash does not lose what was already written.`]}),`
+`]}),`
+`,(0,n.jsxs)(r.p,{children:[`After `,(0,n.jsx)(r.strong,{children:`Stop`}),`, the title row shows the file's name; point at it for its size and frame or sample count. If saving failed, `,(0,n.jsx)(r.strong,{children:`Retry`}),` saves it again. Nothing is opened or plotted by itself: open the file like any log. See `,(0,n.jsx)(r.a,{href:`/docs/workspace/sources`,children:`Sources, files and decoders`}),`.`]}),`
+`,(0,n.jsx)(r.h2,{children:`Upload to Plotune`}),`
+`,(0,n.jsxs)(r.p,{children:[`In Bridge Web, turn on `,(0,n.jsx)(r.strong,{children:`Upload to Plotune`}),` in `,(0,n.jsx)(r.strong,{children:`Configure`}),` to send each saved file to the files of a Plotune project, in the background. You must be signed in, and the file goes to the project chosen under `,(0,n.jsx)(r.strong,{children:`Project`}),` in your account's cloud devices window. A message says where the file went, or why it could not go, for example when the project has no storage left or your role cannot upload.`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}function a(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}export{i as default};
