@@ -210,6 +210,8 @@ A CAN source shows raw frames until a DBC decodes them.
 - A channel can have several DBCs. They are tried in order and the first one that knows a message decodes it. Drag the rows to change the order.
  
 - Decoded signals appear in the Variables drawer, grouped by message.
+ 
+- To read or change the DBC file itself, open it in the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor).
 
  
 

@@ -58,6 +58,10 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [Calibration](https://www.plotune.net/docs/workspace/calibration) XCP calibration of characteristics from an A2L, online on an ECU or offline on a HEX or S-record image.
 
+## Tools
+
+- [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
+
 ## Calculations
 
 - [Calculations](https://www.plotune.net/docs/workspace/calculations) New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.

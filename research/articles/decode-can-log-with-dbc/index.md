@@ -50,6 +50,10 @@ Step 3 below shows Bridge Web giving the same four values for that frame.
 
  
 
+To read or change a DBC file on its own, without a log, see [DBC viewer and editor, online and free](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online).
+
+ 
+
 ## Step 1: open the CAN log
 
  

@@ -1,0 +1,260 @@
+# DBC Editor
+
+A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Tools
+
+## What it is for
+
+ 
+
+The DBC Editor opens a CAN database (`.dbc`) file to read it, change it and save it. It needs no source and no device: only the file. It is a  tool : a canvas that holds one full-size DBC Editor panel.
+
+ 
+
+## Opening the DBC Editor
+
+ 
+
+The New canvas dialog: a canvas name, six layouts (Blank, Capture, Debug a signal, Transmit and test, Diagnostics, Analysis) and, under a divider labelled Tools, the DBC Editor card.
+
+ 
+
+- New canvas  (the  +  after the canvas tabs, or `Alt+N`), then  DBC Editor  under  Tools .
+ 
+- Or in the command palette (`Ctrl+K`):  New tool: DBC Editor .
+
+ 
+
+Either way, a new canvas named  DBC Editor  opens, with  New  and  Open :
+
+ 
+
+- Open  (`Ctrl+O`) reads a `.dbc` file. Files up to 5 MB open, in UTF-8 or Windows-1252.
+ 
+- New  starts an empty file named `Untitled.dbc`.
+
+ 
+
+The editor works on its own copy of the file. A DBC that decodes a source ([Sources, files and decoders](https://www.plotune.net/docs/workspace/sources)) does not change when you edit the file here; add the saved file to the channel again to use the new version.
+
+ 
+
+## The editor at a glance
+
+ 
+
+The DBC Editor with plotune-demo-drive.dbc open: the panel bar with the file name, 4 messages, 11 signals, 4 nodes and No errors; the message tree on the left with EngineStatus expanded; the EngineStatus message with its layout and signals in the middle; the EngineSpeed signal on the right.
+
+ 
+
+The panel bar shows:
+
+ 
+
+- The file name.  A dot after it means there are unsaved changes.
+ 
+- Counts  of messages, signals and nodes.
+ 
+- No errors , or the number of errors (see Errors below).
+ 
+- Undo  (`Ctrl+Z`),  Open  (`Ctrl+O`),  Save  (`Ctrl+S`) and  More  ( File properties ,  Save as… ). Redo is `Ctrl+Y` or `Ctrl+Shift+Z`.
+
+ 
+
+Below are three columns: the  message tree , the selected  message , and the selected  signal .
+
+ 
+
+## The message tree and search
+
+ 
+
+ID  lists the messages in ID order (standard frames first, then extended), each with its signals.  Node  lists the nodes, each with the messages it sends; messages with no sender are under `Vector__XXX`, the DBC name for "no node". Select a node to see its page: its name, its comment, the messages it sends and the messages whose signals it receives.
+
+ 
+
+In the tree, the arrow keys move and open or close rows, `Enter` selects, and `Delete` removes the selected item. Right-click an item for its menu.
+
+ 
+
+The search box with brake typed in. Results are grouped: Messages (BrakeStatus), Signals (BrakePedal, BrakePressure) and Comments (Brake pedal switch.). BrakePedal is selected, with the values 0 Released and 1 Pressed in the signal column.
+
+ 
+
+The search box finds text in message names and IDs, signal names, comments and value descriptions. Results are grouped under  Messages ,  Signals ,  Comments  and  Values . Picking a value opens its signal with that value highlighted. `Esc` clears the search.
+
+ 
+
+The  +  beside the search box adds a  Message , a  Signal  (into the selected message) or a  Node . Whatever you add is selected, with its name ready to type.
+
+ 
+
+## A message
+
+ 
+
+| Field | What it holds |
+| --- | --- |
+| Name | A DBC name: letters, digits and _, not starting with a digit. |
+| ID | The identifier, in hex (0x120) or decimal. |
+| Frame | Standard (11 bit) or Extended (29 bit). |
+| DLC | The payload length in bytes: 0 to 8, or 12 to 64 for CAN FD. |
+| Sender | The node that sends the message, from the file's nodes. |
+| Comment | The message's comment (CM_ BO_). |
+
+ 
+
+Under the fields are the  Layout  and the  Signals  table.
+
+ 
+
+Signals  lists the message's signals with Name, Start, Length, Order, Factor, Offset, Unit and the number of Values. Double-click a cell to edit it; `Enter` keeps the change and `Esc` drops it. On a row, `Enter` or `F2` edits the name, the up and down arrows move between rows, and `Delete` removes the signal.  + Signal  adds a signal on the first free bits of the message. A message with multiplexed signals also shows a  Mux  column.
+
+ 
+
+## The layout
+
+ 
+
+The layout has one row per payload byte and one column per bit, bit 7 on the left and bit 0 on the right. Each signal is a bar over the bits it covers, in its own colour, with a dot at its least significant bit. Free cells show their DBC bit number (byte × 8 + bit).
+
+ 
+
+| Byte order | Start bit is | Example |
+| --- | --- | --- |
+| Intel (@1) | the least significant bit | start 16, length 12: byte 2 and bits 0 to 3 of byte 3 |
+| Motorola (@0) | the most significant bit | start 7, length 16: byte 0 (high byte) and byte 1 |
+
+ 
+
+With the mouse:
+
+ 
+
+- Click  a bar to select its signal.
+ 
+- Drag  across free bits to make a new signal there.
+ 
+- Drag a bar  to move it, or  drag one of its ends  to change its length.
+
+ 
+
+With a bar focused (`Tab` reaches the layout):
+
+ 
+
+| Key | Action |
+| --- | --- |
+| ← → | Move the signal by one bit. |
+| ↑ ↓ | Move the signal by one byte. |
+| Shift+← Shift+→ | Make the signal one bit longer or shorter. |
+| Delete | Remove the signal. |
+| Esc | Cancel a drag. |
+
+ 
+
+Every move or resize is one step for  Undo .
+
+ 
+
+## A signal
+
+ 
+
+The right column edits the selected signal:
+
+ 
+
+| Field | What it holds |
+| --- | --- |
+| Name and Comment | As for a message. |
+| Start bit and Length | Where the signal is (see The layout above). |
+| Byte order | Intel or Motorola. Changing it keeps the least significant bit in place where possible. |
+| Type | Unsigned, Signed, Float (32 bit) or Double (64 bit). |
+| Factor and Offset | Physical value = raw value × factor + offset. |
+| Min, Max and Unit | The physical range and unit. |
+| Receivers | The nodes that receive the signal. Pick them from the file's nodes; × removes one. |
+| Values | Value descriptions (VAL_), such as 0 Released. + Value adds one; edit its number or text in place, × removes it. |
+
+ 
+
+A text field keeps its change when you press `Enter` or leave it. A value it cannot take (for example a name with a space) is marked and not kept.
+
+ 
+
+## Errors
+
+ 
+
+The editor checks the file after every change:
+
+ 
+
+- signals that overlap in a message;
+ 
+- signals that run past the message's DLC;
+ 
+- IDs used by more than one message;
+ 
+- signal names used twice in one message;
+ 
+- names that are not valid DBC names.
+
+ 
+
+Multiplexed signals on different multiplexer values may share bits; they are not an overlap.
+
+ 
+
+The panel bar reads Error 1 of 1: WheelAngle and WheelRate overlap. In the layout, the four shared bits of byte 1 are hatched in red, and the line under it reads WheelRate overlaps WheelAngle, bits 12 to 15.
+
+ 
+
+The panel bar shows the number of errors. Click it to go to the next error: it selects the item and names the problem. In the layout, overlapping bits are hatched and listed under the layout. Errors do not stop a save.
+
+ 
+
+## Saving
+
+ 
+
+Save  (`Ctrl+S`) writes the file under its name. In Bridge Web the file goes to your downloads; the desktop application asks where to save it.  More › Save as…  saves under a new name.  More › File properties  edits the file's version string and its overall comment.
+
+ 
+
+Saving keeps what the editor does not edit: comments, attributes and attribute definitions, value tables, signal groups, environment variables and any line it does not understand are written back unchanged.
+
+ 
+
+Not editable yet: multiplexing (the `M` and `mNN` markers) and attributes (such as `GenMsgCycleTime`). Both are kept when you save.
+
+ 
+
+The working copy is kept in the workspace: reload the page, or close and reopen the application, and the file is still open with its unsaved changes. Closing the DBC Editor panel forgets it.
+
+ 
+
+## Narrow windows
+
+ 
+
+The DBC Editor in a narrower window: the message tree is replaced by a picker showing 0x0C8 EngineStatus, 1 of 4, opened here as a popover with the search box and the tree. The panel bar has a Messages and Nodes switch.
+
+ 
+
+In a narrower window, the tree becomes a picker above the message. It shows the selected message and its place, such as  1 of 4 ; click it to open the tree, or use its search and  +  buttons.  Messages  and  Nodes  in the panel bar switch the grouping. In a very narrow window, the signal fields move under the message.
+
+ 
+
+## A worked example
+
+ 
+
+The research guide [DBC viewer and editor, online and free](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online) opens a sample DBC, searches it, adds a message with an Intel and a Motorola signal, and fixes an overlap step by step.
+
+Source: https://www.plotune.net/docs/workspace/dbc-editor

@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-Wy9s6hX0.js";/* empty css               */e();var n=t();function r({src:e,alt:t,width:r,height:i,narrow:a=!1}){return(0,n.jsx)(`figure`,{className:a?`gd-shot gd-shot--narrow`:`gd-shot`,children:(0,n.jsx)(`img`,{src:e,alt:t,width:r,height:i,loading:`lazy`,decoding:`async`})})}export{r as t};
