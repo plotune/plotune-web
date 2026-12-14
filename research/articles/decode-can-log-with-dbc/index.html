@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="en"><head><style>:root {
+  --toastify-color-light: #fff;
+  --toastify-color-dark: #121212;
+  --toastify-color-info: #3498db;
+  --toastify-color-success: #07bc0c;
+  --toastify-color-warning: #f1c40f;
+  --toastify-color-error: hsl(6, 78%, 57%);
+  --toastify-color-transparent: rgba(255, 255, 255, 0.7);
+
+  --toastify-icon-color-info: var(--toastify-color-info);
+  --toastify-icon-color-success: var(--toastify-color-success);
+  --toastify-icon-color-warning: var(--toastify-color-warning);
+  --toastify-icon-color-error: var(--toastify-color-error);
+
+  --toastify-container-width: fit-content;
+  --toastify-toast-width: 320px;
+  --toastify-toast-offset: 16px;
+  --toastify-toast-top: max(var(--toastify-toast-offset), env(safe-area-inset-top));
+  --toastify-toast-right: max(var(--toastify-toast-offset), env(safe-area-inset-right));
+  --toastify-toast-left: max(var(--toastify-toast-offset), env(safe-area-inset-left));
+  --toastify-toast-bottom: max(var(--toastify-toast-offset), env(safe-area-inset-bottom));
+  --toastify-toast-background: #fff;
+  --toastify-toast-padding: 14px;
+  --toastify-toast-min-height: 64px;
+  --toastify-toast-max-height: 800px;
+  --toastify-toast-bd-radius: 6px;
+  --toastify-toast-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  --toastify-font-family: sans-serif;
+  --toastify-z-index: 9999;
+  --toastify-text-color-light: #757575;
+  --toastify-text-color-dark: #fff;
+
+  /* Used only for colored theme */
+  --toastify-text-color-info: #fff;
+  --toastify-text-color-success: #fff;
+  --toastify-text-color-warning: #fff;
+  --toastify-text-color-error: #fff;
+
+  --toastify-spinner-color: #616161;
+  --toastify-spinner-color-empty-area: #e0e0e0;
+  --toastify-color-progress-light: linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55);
+  --toastify-color-progress-dark: #bb86fc;
+  --toastify-color-progress-info: var(--toastify-color-info);
+  --toastify-color-progress-success: var(--toastify-color-success);
+  --toastify-color-progress-warning: var(--toastify-color-warning);
+  --toastify-color-progress-error: var(--toastify-color-error);
+  /* used to control the opacity of the progress trail */
+  --toastify-color-progress-bgo: 0.2;
+}
+
+.Toastify__toast-container {
+  z-index: var(--toastify-z-index);
+  -webkit-transform: translate3d(0, 0, var(--toastify-z-index));
+  position: fixed;
+  width: var(--toastify-container-width);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.Toastify__toast-container--top-left {
+  top: var(--toastify-toast-top);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--top-center {
+  top: var(--toastify-toast-top);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--top-right {
+  top: var(--toastify-toast-top);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+.Toastify__toast-container--bottom-left {
+  bottom: var(--toastify-toast-bottom);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--bottom-center {
+  bottom: var(--toastify-toast-bottom);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--bottom-right {
+  bottom: var(--toastify-toast-bottom);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+
+.Toastify__toast {
+  --y: 0px;
+  position: relative;
+  touch-action: none;
+  width: var(--toastify-toast-width);
+  min-height: var(--toastify-toast-min-height);
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: var(--toastify-toast-padding);
+  border-radius: var(--toastify-toast-bd-radius);
+  box-shadow: var(--toastify-toast-shadow);
+  max-height: var(--toastify-toast-max-height);
+  font-family: var(--toastify-font-family);
+  /* webkit only issue #791 */
+  z-index: 0;
+  /* inner swag */
+  display: flex;
+  flex: 1 auto;
+  align-items: center;
+  word-break: break-word;
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container {
+    width: 100vw;
+    left: env(safe-area-inset-left);
+    margin: 0;
+  }
+  .Toastify__toast-container--top-left,
+  .Toastify__toast-container--top-center,
+  .Toastify__toast-container--top-right {
+    top: env(safe-area-inset-top);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--bottom-left,
+  .Toastify__toast-container--bottom-center,
+  .Toastify__toast-container--bottom-right {
+    bottom: env(safe-area-inset-bottom);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--rtl {
+    right: env(safe-area-inset-right);
+    left: initial;
+  }
+  .Toastify__toast {
+    --toastify-toast-width: 100%;
+    margin-bottom: 0;
+    border-radius: 0;
+  }
+}
+
+.Toastify__toast-container[data-stacked='true'] {
+  width: var(--toastify-toast-width);
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container[data-stacked='true'] {
+    width: 100vw;
+  }
+}
+
+.Toastify__toast--stacked {
+  position: absolute;
+  width: 100%;
+  transform: translate3d(0, var(--y), 0) scale(var(--s));
+  transition: transform 0.3s;
+}
+
+.Toastify__toast--stacked[data-collapsed] .Toastify__toast-body,
+.Toastify__toast--stacked[data-collapsed] .Toastify__close-button {
+  transition: opacity 0.1s;
+}
+
+.Toastify__toast--stacked[data-collapsed='false'] {
+  overflow: visible;
+}
+
+.Toastify__toast--stacked[data-collapsed='true']:not(:last-child) > * {
+  opacity: 0;
+}
+
+.Toastify__toast--stacked:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: calc(var(--g) * 1px);
+  bottom: 100%;
+}
+
+.Toastify__toast--stacked[data-pos='top'] {
+  top: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'] {
+  bottom: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'].Toastify__toast--stacked:before {
+  transform-origin: top;
+}
+
+.Toastify__toast--stacked[data-pos='top'].Toastify__toast--stacked:before {
+  transform-origin: bottom;
+}
+
+.Toastify__toast--stacked:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  transform: scaleY(3);
+  z-index: -1;
+}
+
+.Toastify__toast--rtl {
+  direction: rtl;
+}
+
+.Toastify__toast--close-on-click {
+  cursor: pointer;
+}
+
+.Toastify__toast-icon {
+  margin-inline-end: 10px;
+  width: 22px;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.Toastify--animate {
+  animation-fill-mode: both;
+  animation-duration: 0.5s;
+}
+
+.Toastify--animate-icon {
+  animation-fill-mode: both;
+  animation-duration: 0.3s;
+}
+
+.Toastify__toast-theme--dark {
+  background: var(--toastify-color-dark);
+  color: var(--toastify-text-color-dark);
+}
+
+.Toastify__toast-theme--light {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--auto {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--default {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--info {
+  color: var(--toastify-text-color-info);
+  background: var(--toastify-color-info);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--success {
+  color: var(--toastify-text-color-success);
+  background: var(--toastify-color-success);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--warning {
+  color: var(--toastify-text-color-warning);
+  background: var(--toastify-color-warning);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--error {
+  color: var(--toastify-text-color-error);
+  background: var(--toastify-color-error);
+}
+
+.Toastify__progress-bar-theme--light {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar-theme--dark {
+  background: var(--toastify-color-progress-dark);
+}
+
+.Toastify__progress-bar-theme--auto {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar--info {
+  background: var(--toastify-color-progress-info);
+}
+
+.Toastify__progress-bar--success {
+  background: var(--toastify-color-progress-success);
+}
+
+.Toastify__progress-bar--warning {
+  background: var(--toastify-color-progress-warning);
+}
+
+.Toastify__progress-bar--error {
+  background: var(--toastify-color-progress-error);
+}
+
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--info,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--success,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--warning,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--error {
+  background: var(--toastify-color-transparent);
+}
+
+.Toastify__close-button {
+  color: #fff;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: transparent;
+  outline: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.Toastify__toast--rtl .Toastify__close-button {
+  left: 6px;
+  right: unset;
+}
+
+.Toastify__close-button--light {
+  color: #000;
+  opacity: 0.3;
+}
+
+.Toastify__close-button--auto {
+  color: #000;
+  opacity: 0.3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .Toastify__toast-theme--auto {
+    background: var(--toastify-color-dark);
+    color: var(--toastify-text-color-dark);
+  }
+
+  .Toastify__progress-bar-theme--auto {
+    background: var(--toastify-color-progress-dark);
+  }
+
+  .Toastify__close-button--auto {
+    color: #fff;
+    opacity: 0.7;
+  }
+}
+
+.Toastify__close-button > svg {
+  fill: currentColor;
+  height: 16px;
+  width: 14px;
+}
+
+.Toastify__close-button:hover,
+.Toastify__close-button:focus {
+  opacity: 1;
+}
+
+@keyframes Toastify__trackProgress {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.Toastify__progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: left;
+}
+
+.Toastify__progress-bar--animated {
+  animation: Toastify__trackProgress linear 1 forwards;
+}
+
+.Toastify__progress-bar--controlled {
+  transition: transform 0.2s;
+}
+
+.Toastify__progress-bar--rtl {
+  right: 0;
+  left: initial;
+  transform-origin: right;
+  border-bottom-left-radius: initial;
+}
+
+.Toastify__progress-bar--wrp {
+  position: absolute;
+  overflow: hidden;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  border-bottom-left-radius: var(--toastify-toast-bd-radius);
+  border-bottom-right-radius: var(--toastify-toast-bd-radius);
+}
+
+.Toastify__progress-bar--wrp[data-hidden='true'] {
+  opacity: 0;
+}
+
+.Toastify__progress-bar--bg {
+  opacity: var(--toastify-color-progress-bgo);
+  width: 100%;
+  height: 100%;
+}
+
+.Toastify__spinner {
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 100%;
+  border-color: var(--toastify-spinner-color-empty-area);
+  border-right-color: var(--toastify-spinner-color);
+  animation: Toastify__spin 0.65s linear infinite;
+}
+
+@keyframes Toastify__bounceInRight {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(-25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(-5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutRight {
+  20% {
+    opacity: 1;
+    transform: translate3d(-20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInLeft {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(-3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(-10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutLeft {
+  20% {
+    opacity: 1;
+    transform: translate3d(20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(-2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInUp {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(0, 3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0);
+  }
+  75% {
+    transform: translate3d(0, 10px, 0);
+  }
+  90% {
+    transform: translate3d(0, -5px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes Toastify__bounceOutUp {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -2000px, 0);
+  }
+}
+
+@keyframes Toastify__bounceInDown {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, 25px, 0);
+  }
+  75% {
+    transform: translate3d(0, -10px, 0);
+  }
+  90% {
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutDown {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 2000px, 0);
+  }
+}
+
+.Toastify__bounce-enter--top-left,
+.Toastify__bounce-enter--bottom-left {
+  animation-name: Toastify__bounceInLeft;
+}
+
+.Toastify__bounce-enter--top-right,
+.Toastify__bounce-enter--bottom-right {
+  animation-name: Toastify__bounceInRight;
+}
+
+.Toastify__bounce-enter--top-center {
+  animation-name: Toastify__bounceInDown;
+}
+
+.Toastify__bounce-enter--bottom-center {
+  animation-name: Toastify__bounceInUp;
+}
+
+.Toastify__bounce-exit--top-left,
+.Toastify__bounce-exit--bottom-left {
+  animation-name: Toastify__bounceOutLeft;
+}
+
+.Toastify__bounce-exit--top-right,
+.Toastify__bounce-exit--bottom-right {
+  animation-name: Toastify__bounceOutRight;
+}
+
+.Toastify__bounce-exit--top-center {
+  animation-name: Toastify__bounceOutUp;
+}
+
+.Toastify__bounce-exit--bottom-center {
+  animation-name: Toastify__bounceOutDown;
+}
+
+@keyframes Toastify__zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes Toastify__zoomOut {
+  from {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+    transform: translate3d(0, var(--y), 0) scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.Toastify__zoom-enter {
+  animation-name: Toastify__zoomIn;
+}
+
+.Toastify__zoom-exit {
+  animation-name: Toastify__zoomOut;
+}
+
+@keyframes Toastify__flipIn {
+  from {
+    transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(1, 0, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+@keyframes Toastify__flipOut {
+  from {
+    transform: translate3d(0, var(--y), 0) perspective(400px);
+  }
+  30% {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, -20deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, 90deg);
+    opacity: 0;
+  }
+}
+
+.Toastify__flip-enter {
+  animation-name: Toastify__flipIn;
+}
+
+.Toastify__flip-exit {
+  animation-name: Toastify__flipOut;
+}
+
+@keyframes Toastify__slideInRight {
+  from {
+    transform: translate3d(110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInLeft {
+  from {
+    transform: translate3d(-110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInUp {
+  from {
+    transform: translate3d(0, 110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInDown {
+  from {
+    transform: translate3d(0, -110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutRight {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutLeft {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(-110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutDown {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, 500px, 0);
+  }
+}
+
+@keyframes Toastify__slideOutUp {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, -500px, 0);
+  }
+}
+
+.Toastify__slide-enter--top-left,
+.Toastify__slide-enter--bottom-left {
+  animation-name: Toastify__slideInLeft;
+}
+
+.Toastify__slide-enter--top-right,
+.Toastify__slide-enter--bottom-right {
+  animation-name: Toastify__slideInRight;
+}
+
+.Toastify__slide-enter--top-center {
+  animation-name: Toastify__slideInDown;
+}
+
+.Toastify__slide-enter--bottom-center {
+  animation-name: Toastify__slideInUp;
+}
+
+.Toastify__slide-exit--top-left,
+.Toastify__slide-exit--bottom-left {
+  animation-name: Toastify__slideOutLeft;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-right,
+.Toastify__slide-exit--bottom-right {
+  animation-name: Toastify__slideOutRight;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-center {
+  animation-name: Toastify__slideOutUp;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--bottom-center {
+  animation-name: Toastify__slideOutDown;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+@keyframes Toastify__spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Single Page Apps for GitHub Pages: restore the real path after the 404.html redirect. -->
+  <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&');
+        }).join('?');
+        window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+      }
+    }(window.location));
+  </script>
+
+  <!--
+    Per-route <title>, description, canonical, and og:title/description/url are
+    supplied at runtime by react-helmet-async (see src/components/Seo.jsx), so
+    they are intentionally NOT duplicated here. This file keeps only the global,
+    non-varying tags plus a homepage-default title fallback for non-JS crawlers.
+  -->
+  
+  <meta name="keywords" content="Plotune, engineering workspace, requirements management, RMS, event history, Plotune Stream, Plotune Nexus, Plotune Bridge, test automation, MCP">
+  <meta name="author" content="Plotune">
+  <meta name="theme-color" content="#F7F6F2">
+
+  <!-- Open Graph (global, non-varying) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plotune">
+  <meta property="og:image" content="https://www.plotune.net/logo512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <!-- Twitter (global, non-varying) -->
+  <!-- "summary": the only shared image is the square 512x512 logo (a large card needs a wide image). -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://www.plotune.net/logo512.png">
+
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/logo192.png">
+  <link rel="describedby" href="https://www.plotune.net/llms.txt" type="text/markdown">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="Plotune Research" href="https://www.plotune.net/research/rss.xml">
+
+  <!-- Cookie consent (src/consent.js, banner in src/components/CookieConsent.jsx). The choice is
+       kept in localStorage "plotune_consent" as {"v":2,"analytics":bool,"ads":bool}; keep the key and
+       version here in step with src/consent.js (any other version counts as no choice). Google Consent
+       Mode v2 starts denied; analytics_storage follows "analytics", the three ad signals follow "ads",
+       and the LinkedIn Insight Tag and the Reddit Pixel are loaded only when "ads" is true. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.__plotuneConsent = null;
+    try {
+      var storedConsent = JSON.parse(window.localStorage.getItem('plotune_consent'));
+      if (storedConsent && storedConsent.v === 2 && typeof storedConsent.analytics === 'boolean' && typeof storedConsent.ads === 'boolean') {
+        window.__plotuneConsent = { analytics: storedConsent.analytics, ads: storedConsent.ads };
+      }
+    } catch (e) { /* storage blocked: treated as no choice yet */ }
+    // Consent Mode v2 defaults, before the Google tag's config runs.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('set', 'ads_data_redaction', true);
+    if (window.__plotuneConsent && (window.__plotuneConsent.analytics || window.__plotuneConsent.ads)) {
+      var adsState = window.__plotuneConsent.ads ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: adsState, ad_user_data: adsState, ad_personalization: adsState, analytics_storage: window.__plotuneConsent.analytics ? 'granted' : 'denied' });
+    }
+  </script>
+
+  <!-- Google tag (gtag.js) for Google Ads conversion tracking (AW-18495931723). The conversions
+       themselves are fired from React, see src/utils/googleAds.js. -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-18495931723"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'AW-18495931723');
+  </script>
+
+  <!-- LinkedIn Insight Tag: loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.lintrk does not exist, so LinkedIn
+       conversion calls are no-ops. -->
+  <script type="text/javascript">
+    _linkedin_partner_id = "10933481";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    window.plotuneLoadLinkedIn = function () {
+      if (window.__plotuneLinkedInLoaded) return;
+      window.__plotuneLinkedInLoaded = true;
+      (function (l) {
+        if (!l) {
+          window.lintrk = function (a, b) { window.lintrk.q.push([a, b]); };
+          window.lintrk.q = [];
+        }
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+      }(window.lintrk));
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadLinkedIn();
+  </script>
+
+  <!-- Reddit Pixel (a2_jrdf1on93rem): loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.rdt does not exist, so Reddit
+       conversion calls (src/utils/reddit.js) are no-ops. PageVisit is sent here for the first page and by
+       src/components/RedditPageVisit.jsx for later route changes. -->
+  <script>
+    window.plotuneLoadReddit = function () {
+      if (window.__plotuneRedditLoaded) return;
+      window.__plotuneRedditLoaded = true;
+      !function (w, d) {
+        if (!w.rdt) {
+          var p = w.rdt = function () { p.sendEvent ? p.sendEvent.apply(p, arguments) : p.callQueue.push(arguments); };
+          p.callQueue = [];
+          var t = d.createElement("script");
+          t.src = "https://www.redditstatic.com/ads/pixel.js";
+          t.async = true;
+          var s = d.getElementsByTagName("script")[0];
+          s.parentNode.insertBefore(t, s);
+        }
+      }(window, document);
+      window.rdt('init', 'a2_jrdf1on93rem');
+      window.rdt('track', 'PageVisit');
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadReddit();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.plotune.net/#organization",
+        "name": "Plotune",
+        "url": "https://www.plotune.net/",
+        "logo": "https://www.plotune.net/logo512.png",
+        "description": "Plotune builds an engineering workspace in the cloud, with RMS for requirements and Stream for event history, and the Nexus and Bridge hardware that connects it to real test systems."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.plotune.net/#website",
+        "url": "https://www.plotune.net/",
+        "name": "Plotune",
+        "description": "Plotune is one engineering workspace in the cloud. Add RMS for requirements and Stream for event history to each project, and connect Nexus and Bridge hardware.",
+        "publisher": { "@id": "https://www.plotune.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Plotune",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.plotune.net/",
+        "publisher": { "@id": "https://www.plotune.net/#organization" },
+        "description": "The Plotune workspace holds projects and the tools each one uses. RMS keeps requirements with review, traceability links, test evidence and baselines. Stream keeps one explorable event history from tools, test benches and scripts."
+      },
+      {
+        "@type": "Service",
+        "name": "Plotune Nexus",
+        "provider": { "@id": "https://www.plotune.net/#organization" },
+        "url": "https://www.plotune.net/nexus",
+        "description": "Plotune Nexus is a managed, local-first appliance on Plotune-defined hardware that connects to real test systems and exposes bounded, AI-ready actions over a standard MCP surface. Captured data and artifacts stay local until the team chooses where to send them."
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin="" src="/static/index-BDlPE3Ne.js"></script>
+  <link rel="modulepreload" crossorigin="" href="/static/jsx-runtime-Wy9s6hX0.js">
+  <link rel="modulepreload" crossorigin="" href="/static/components-DkDQGTRD.js">
+  <link rel="modulepreload" crossorigin="" href="/static/lib-DIzdzQKT.js">
+  <link rel="modulepreload" crossorigin="" href="/static/attribution-B_cYAbCN.js">
+  <link rel="modulepreload" crossorigin="" href="/static/prerender-OoyOmq9k.js">
+  <link rel="modulepreload" crossorigin="" href="/static/iconBase-CpxCOd5X.js">
+  <link rel="modulepreload" crossorigin="" href="/static/fi-BeOw86mU.js">
+  <link rel="modulepreload" crossorigin="" href="/static/consent-jQnArbMD.js">
+  <link rel="modulepreload" crossorigin="" href="/static/preload-helper-7y9sWmk5.js">
+  <link rel="stylesheet" crossorigin="" href="/static/index-3-lj7WNE.css">
+<link rel="modulepreload" as="script" crossorigin="" href="/static/ResearchArticle-B9rqy6Cw.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/lib-rkeVO_fE.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/articles-CrQjnR4k.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/benchmark-CTaqIF2u.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/solutions-CimOGUfS.js"><title data-head="">CAN bus decoder in the browser: decode a CAN log with a DBC file | Plotune Research</title><meta name="description" content="Decode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded." data-head=""><link rel="canonical" href="https://www.plotune.net/research/articles/decode-can-log-with-dbc/" data-head=""><link rel="alternate" type="text/markdown" href="https://www.plotune.net/research/articles/decode-can-log-with-dbc/index.md" data-head=""><meta property="og:title" content="CAN bus decoder in the browser: decode a CAN log with a DBC file | Plotune Research" data-head=""><meta property="og:description" content="Decode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded." data-head=""><meta property="og:url" content="https://www.plotune.net/research/articles/decode-can-log-with-dbc/" data-head=""><meta name="twitter:title" content="CAN bus decoder in the browser: decode a CAN log with a DBC file | Plotune Research" data-head=""><meta name="twitter:description" content="Decode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded." data-head=""><meta name="plotune:tag" content="can-decode-guide" data-head=""><link rel="modulepreload" as="script" crossorigin="" href="/static/decode-can-log-with-dbc-tgYlaK_E.js"><link rel="stylesheet" crossorigin="" href="/static/guides-BWMkgfcE.css"></head>
+<body>
+  <div id="root"><div class="app site-public"><div class="research-site"><header class="research-header"><div class="research-brand"><a class="research-brand-plotune" href="/" aria-label="Plotune home"><img alt="" src="/static/logo-C_1zPeN1.png"><span translate="no">Plotune</span></a><a aria-label="Plotune Research home" href="/research" data-discover="true"><strong translate="no">Research</strong></a></div><button class="research-menu" aria-expanded="false">Menu</button><nav class=""><a class="" href="/research" data-discover="true">Overview</a><a class="" href="/research/reports" data-discover="true">Reports</a><a class="" href="/research/reports#guides" data-discover="true">Guides</a><a class="" href="/research/methodology" data-discover="true">Methodology</a><div class="rss-control"><button class="rss-button" aria-label="RSS options" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"></circle><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"></path></svg></button></div><a class="research-login" href="/login" data-discover="true">Log in</a><a class="research-register" href="/register" data-discover="true">Register</a></nav></header><main><article class="research-article" data-plotune-tag="can-decode-guide"><header><p>CAN / ECU Testing</p><h1>CAN bus decoder in the browser: decode a CAN log with a DBC file</h1><div class="research-meta" aria-label="Study metadata"><span>CAN / ECU Testing</span><span>6 min read</span><span>Published 2026-12-13</span></div></header><p>A CAN log on its own is a list of identifiers and bytes: <code>0C8  C5 12 7E 2D 07 00 00 00</code>. A DBC file says what those bytes mean: which message <code>0x0C8</code> is, where each signal sits in it, and how to turn the raw bits into a value with a unit. A CAN bus decoder puts the two together. This guide does that in a browser tab with <a href="https://bridge.plotune.net/">Plotune Bridge Web</a>, on a sample log you can download, and shows how to check the result by hand.</p>
+<p>Nothing is installed and nothing is uploaded: the log and the DBC are read by the page, in your browser.</p>
+<p class="gd-downloads"><a class="gd-download" href="https://bridge.plotune.net/">Open Bridge Web</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.asc" download="">Sample log (ASC)</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.dbc" download="">Sample DBC</a></p>
+<h2>What a CAN bus decoder does with a DBC file</h2>
+<p>A DBC file lists messages by identifier, and for each message its signals. One line of the sample DBC:</p>
+<pre tabindex="0" aria-label="Two lines of the sample DBC"><code>BO_ 200 EngineStatus: 8 ECU
+SG_ EngineSpeed : 0|16@1+ (0.25,0) [0|16383.75] "rpm" VCU</code></pre>
+<p>Message 200 (<code>0x0C8</code>) is <code>EngineStatus</code>, 8 bytes long. <code>EngineSpeed</code> starts at bit 0, is 16 bits long, little-endian (<code>@1</code>, Intel byte order) and unsigned (<code>+</code>). Its physical value is the raw value times 0.25, plus 0, in rpm. A decoder applies that rule to every frame with that identifier. Here is the last <code>EngineStatus</code> frame of the sample log, <code>C5 12 7E 2D 07 00 00 00</code>, decoded by hand:</p>
+<table tabindex="0"><thead><tr><th>Signal</th><th>Bits</th><th>Raw bytes</th><th>Raw value</th><th>Rule</th><th>Value</th></tr></thead><tbody><tr><td>EngineSpeed</td><td>0 to 15</td><td><code>C5 12</code></td><td><code>0x12C5</code> = 4805</td><td>× 0.25</td><td>1201.25 rpm</td></tr><tr><td>CoolantTemp</td><td>16 to 23</td><td><code>7E</code></td><td>126</td><td>× 1 − 40</td><td>86 degC</td></tr><tr><td>ThrottlePosition</td><td>24 to 31</td><td><code>2D</code></td><td>45</td><td>× 0.4</td><td>18 %</td></tr><tr><td>AliveCounter</td><td>32 to 35</td><td><code>07</code></td><td>7</td><td>× 1</td><td>7</td></tr></tbody></table>
+<p>Step 3 below shows Bridge Web giving the same four values for that frame.</p>
+<h2>Step 1: open the CAN log</h2>
+<p>Open <a href="https://bridge.plotune.net/">bridge.plotune.net</a>. Choose <strong>Add source</strong> (the <strong>+</strong> on the left rail), then <strong>Open file…</strong>, or press <code>Ctrl+O</code>, and pick the log. You can also drop the file onto the rail.</p>
+<figure class="gd-shot gd-shot--narrow"><img alt="Bridge Web with the Add source menu open on the left rail: CAN interface, Serial port, Bridge device, Nexus Edge, Network, Extension, Open file (Ctrl+O), Open calibration image and Open log set." width="480" height="974" loading="lazy" decoding="async" src="/research/can-decode/can-decode-open-file.webp"></figure>
+<p>The log becomes source <code>[1]</code>. A short message says <strong>Opened [1] plotune-demo-drive</strong> and offers <strong>Configure</strong>. These formats open:</p>
+<table tabindex="0"><thead><tr><th>Format</th><th>Extension</th><th>Written by</th></tr></thead><tbody><tr><td>Vector ASC</td><td><code>.asc</code></td><td>Vector CANalyzer and CANoe, python-can, many loggers</td></tr><tr><td>Vector BLF</td><td><code>.blf</code></td><td>Vector CANalyzer and CANoe, python-can</td></tr><tr><td>candump log</td><td><code>.log</code></td><td>SocketCAN <code>candump -l</code> on Linux</td></tr></tbody></table>
+<p>CAN FD frames in ASC and BLF are read too. Large logs are read in parts as the panels need them, so a log does not have to fit in memory at once.</p>
+<h2>Step 2: attach the DBC to the channel</h2>
+<p>Open <strong>Sources</strong> (the top icon on the rail), select the log and choose <strong>Configure</strong>. On <strong>Channels &amp; decoders</strong>, press <strong>Add…</strong> next to the channel and pick the <code>.dbc</code> file. Instead of the window, you can also drop the <code>.dbc</code> file onto the channel row in the Sources drawer.</p>
+<figure class="gd-shot"><img alt="The configuration window of source [1] plotune-demo-drive on Channels and decoders: channel CAN1 with 6,900 frames and the decoder plotune-demo-drive.dbc with 4 messages, the DBC buttons Add and Use existing, and the Messages filter All, Only and Except." width="2000" height="688" loading="lazy" decoding="async" src="/research/can-decode/can-decode-attach-dbc.webp"></figure>
+<p>A channel can hold several DBCs. They are tried in order, and the first one that knows an identifier decodes it. <strong>Messages</strong> limits decoding to some messages, or leaves some out. Press <strong>Done</strong>.</p>
+<h2>Step 3: read the decoded messages in the Trace</h2>
+<p>Add a <strong>Trace</strong> panel from the tiles on the empty canvas. A new Trace starts with no channel turned on: press <strong>Filter</strong> (the funnel), then the channel chip <strong>[1] CAN1</strong>. Every frame now shows its message name.</p>
+<p><strong>By ID</strong> shows one row per identifier with its count, its cycle time and the last data. Press a row's chevron, or double-click it, to see its decoded signals.</p>
+<figure class="gd-shot"><img alt="The Trace in the By ID view: EngineStatus, VehicleDynamics, BrakeStatus and Transmission with their counts and cycle times. EngineStatus is expanded: last data C5 12 7E 2D 07, EngineSpeed 1201.25 rpm, CoolantTemp 86 degC, ThrottlePosition 18 %, AliveCounter 7." width="1720" height="600" loading="lazy" decoding="async" src="/research/can-decode/can-decode-trace-by-id.webp"></figure>
+<p>The values are the ones worked out by hand above. The rate and cycle line is a quick check of the log itself: <code>EngineStatus</code> arrives every 20.0 ms, with no gaps.</p>
+<h2>Step 4: plot the signals</h2>
+<p>Add an <strong>Oscilloscope</strong> panel and press <strong>+ Signals</strong>. The <strong>Variables</strong> drawer lists every decoded signal, grouped by message. Search for a signal and drag it onto the plot. To give a signal its own strip, right-click it and choose <strong>New strip</strong>. Signals with two states or a value table, such as <code>BrakePedal</code> and <code>GearSelector</code>, go to the state bars below the strips by themselves.</p>
+<figure class="gd-shot"><img alt="The Oscilloscope with three strips over the 60 s sample drive: VehicleSpeed rising to 90 km/h and braking to 30 km/h, EngineSpeed between 800 and 1500 rpm with gear shifts, and BrakePressure peaking near 22 bar. State bars below show BrakePedal Released and Pressed, and GearSelector P, N and D." width="2200" height="1320" loading="lazy" decoding="async" src="/research/can-decode/can-decode-oscilloscope.webp"></figure>
+<p>From here the <a href="/docs/workspace/oscilloscope">Oscilloscope documentation</a> covers cursors, zoom and export.</p>
+<h2>The sample log and DBC</h2>
+<p>The sample is a 60 second drive of an invented vehicle: idle, accelerate to 90 km/h, cruise with a lane change, brake to 30 km/h. It has four messages on one channel (<code>EngineStatus</code> and <code>VehicleDynamics</code> every 20 ms, <code>BrakeStatus</code> every 100 ms, <code>Transmission</code> every 200 ms), 6,900 frames in all, with signed and unsigned signals, scaling, offsets and two value tables.</p>
+<p>The data is generated by a script, not recorded from a vehicle, and is released under CC0 1.0: use it for anything. The same frames come in two formats, and the decoded values were checked against the open-source Python library cantools.</p>
+<p class="gd-downloads"><a class="gd-download" href="/research/plotune-demo-drive.asc" download="">Log, Vector ASC</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.log" download="">Log, candump</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.dbc" download="">DBC</a></p>
+<h2>Coming from another CAN tool</h2>
+<p>Many people looking for a CAN bus decoder already know a desktop tool: SavvyCAN, BUSMASTER, PCAN-View, Vector CANalyzer. Those tools also capture from hardware. Bridge Web covers the reading part in a browser tab: open a recorded log, apply a DBC, look at messages and plot signals, on a machine where nothing can be installed.</p>
+<p>Two limits to know before you start. Logs in other formats, such as PCAN-View <code>.trc</code> files, do not open yet; convert them to ASC, BLF or candump first. And logs of several gigabytes are too large for a browser tab: the Plotune desktop application opens them in the same workspace.</p>
+<h2>In Bridge Web</h2>
+<p>Everything above runs in <a href="https://bridge.plotune.net/">Bridge Web</a>, free and without an account. The same workspace connects to Plotune Bridge devices for live capture and sending, and to Diagnostics and Calibration panels; the <a href="/docs/workspace/sources">workspace documentation</a> describes each part.</p>
+<p class="gd-downloads"><a class="gd-download" href="https://bridge.plotune.net/">Open Bridge Web</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.asc" download="">Sample log (ASC)</a> <a class="gd-download gd-download--quiet" href="/research/plotune-demo-drive.dbc" download="">Sample DBC</a></p></article></main><footer class="research-footer"><span>(c) 2026 <span translate="no">Plotune</span> <span translate="no">Research</span></span><a href="/research/rss.xml">RSS feed</a><button type="button" class="research-cookie-settings">Cookie settings</button></footer></div></div><section class="Toastify" aria-live="polite" aria-atomic="false" aria-relevant="additions text" aria-label="Notifications Alt+T"></section></div>
+
+
+</body></html>
