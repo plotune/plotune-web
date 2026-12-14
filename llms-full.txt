@@ -8633,7 +8633,7 @@ Right-click a signal row in the signal column, or select it and press `Enter`:
 
  
 
-Right-click a strip for  Axes by unit ,  Each its own axis ,  Fit values ,  Add strip above ,  Add strip below ,  Move up ,  Move down  and  Remove strip . Right-click a cursor for  Remove cursor  and  Make difference cursor .
+Right-click a strip for  Axes by unit ,  Each its own axis ,  Split strip by unit ,  Fit values ,  Add strip above ,  Add strip below ,  Move up ,  Move down  and  Remove strip . Right-click a cursor for  Remove cursor  and  Make difference cursor .
 
  
 
