@@ -7344,9 +7344,37 @@ A log set opens many log files of one test day together, with one set of decoder
  
 - Configure  the set for its tabs:  General  (name, colour, offset of the whole set),  Files ,  Decoders  and  Info .
  
-- On  Files ,  Place  sets how the files line up on the time axis:  By start time  (from the start times in ASC and BLF headers),  From 0 , or  Manual .
+- On  Files ,  Place  sets how the files line up on the time axis:  By start time  (from the start times in the file headers),  From 0 , or  Manual .
  
 - On  Decoders , set the default decoders per channel. A file can add or replace decoders on its own  Channels & decoders  tab.
+
+ 
+
+### A set as one source
+
+ 
+
+While the files of a set are open, the set is also one more source with its own number, for example `[23] Log set 1` after files `[1]`–`[22]`. Its signals run across all its files, so one signal shows the whole test day in one line.
+
+ 
+
+- Files of one kind join: all MF4, all CAN logs (ASC, BLF) and so on. A set that mixes kinds stays a group of separate files.
+ 
+- Between two files nothing was recorded, so nothing is drawn there. Files less than one second apart count as one continuous recording.
+ 
+- Where two files overlap, the file that starts first holds the time up to its own end.
+ 
+- A signal joins when every file that has it agrees on its name, unit and value names. A name that a file holds more than once joins with all its copies only when every file holds it the same number of times; otherwise only the first copy joins. The set's  Info  tab lists the signals that did not join, and why.
+ 
+- With a cursor in the Oscilloscope, a signal of the set shows which file holds that time, for example `[2]`.
+ 
+- In a calculation, `timer()` and other counters start again after the time between two files.
+ 
+- The files stay their own sources, and you can still pick them one by one in Variables.
+ 
+- The set counts as one source towards the 64.
+ 
+- After a reload in the browser, pick the set's files again with  Open…  on its  Files  tab. One pick reopens them all, and the set gets its old number back.
 
  
 
