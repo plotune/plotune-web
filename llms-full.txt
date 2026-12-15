@@ -8432,7 +8432,7 @@ While the panel shows a live signal, the toolbar also has  Live  and  Freeze  (`
 
  
 
-State bars  are thin rows below the strips for signals with two values, or with named values from a DBC value table or an A2L (a gear, a state). Such signals land there by themselves. Drag a state bar into a strip to draw it as a step line, and back below the strips to make it a bar again. At a cursor, the column shows the state name.
+State bars  are thin rows below the strips for signals with two values, or with named values from a DBC value table, an A2L or an MF4 value-to-text table (a gear, a state). Such signals land there by themselves. Drag a state bar into a strip to draw it as a step line, and back below the strips to make it a bar again. At a cursor, the column shows the state name. From an MF4, only integer signals with no unit (or `-`, `bit`) get names; a measured value whose table only names special values (Init, Error, Not available) stays a curve.
 
  
 
