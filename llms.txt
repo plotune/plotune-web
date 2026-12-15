@@ -93,7 +93,6 @@ Technical documentation describes implementation status and limitations. Researc
 - [One engineering workspace, in the cloud.](https://www.plotune.net/about/index.md): Plotune is an engineering workspace in the cloud with RMS for requirements and Stream for event history, plus Nexus and Bridge for real test hardware.
 - [Careers at Plotune](https://www.plotune.net/careers/index.md): Published page content.
 - [Download Plotune Desktop](https://www.plotune.net/download/index.md): Download the Plotune desktop app for Windows and Linux and use it for local visualization and engineering data workflows.
-- [Extensions](https://www.plotune.net/extensions/index.md): Extend Plotune with a growing marketplace of integrations and tools for data sources, processing, and export.
 - [Legal information](https://www.plotune.net/legal/index.md): Published page content.
 - [Privacy policy](https://www.plotune.net/privacy/index.md): What personal data Plotune collects, why, who receives it, how long it is kept and how to use your rights under GDPR and KVKK.
 - [Connect your AI assistant to Plotune.](https://www.plotune.net/connect/index.md): Connect Microsoft Copilot, ChatGPT, Claude, VS Code, Cursor, Claude Code or Codex to Plotune: pick your app and follow the shortest way to set it up.

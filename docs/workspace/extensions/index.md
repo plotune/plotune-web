@@ -28,7 +28,7 @@ An extension is a separate program that works with the workspace. It can:
 
  
 
-Extensions are written with the Plotune SDK. Find ready ones on the [extensions page](https://www.plotune.net/extensions).
+Extensions are written with the Plotune SDK.
 
  
 
