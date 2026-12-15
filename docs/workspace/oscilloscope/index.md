@@ -113,7 +113,7 @@ Right-click a signal row in the signal column, or select it and press `Enter`:
 | --- | --- | --- |
 | Fit values |  | Fits the value axis to this signal |
 | Own axis | O | Gives the signal its own value axis |
-| Share axis | S | Puts it on a shared axis. Not available when the units differ; the menu says why. |
+| Share axis | S | Puts the chosen curves on one axis, also when their units differ. |
 | Colour and line… | C | Colour, width and style of the line |
 | Hide curve / Show curve | Space | Hides the line but keeps the row |
 | Move to… | M | Another strip, a new strip, or the state bars |
