@@ -46,7 +46,7 @@ The state dot is green when the calculation runs, red when it has an error, and 
 
  
 
-Each calculation's  More  menu has  Rename… ,  Duplicate  and  Delete . Deleting a calculation closes its panels; the message offers  Undo .
+Each calculation's  More  menu has  Rename… ,  Duplicate  and  Delete ; right-click a calculation in the Variables drawer for the same menu. Closing a calculation's panel does not delete it. Deleting a calculation closes its panels; the message offers  Undo .
 
  
 
