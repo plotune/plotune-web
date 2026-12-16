@@ -7344,7 +7344,31 @@ A log set opens many log files of one test day together, with one set of decoder
  
 - Configure  the set for its tabs:  General  (name, colour, offset of the whole set),  Files ,  Decoders  and  Info .
  
-- On  Files ,  Place  sets how the files line up on the time axis:  By start time  (from the start times in the file headers),  From 0 , or  Manual .
+- On  Files ,  Place  sets how the files line up on the time axis:  By start time  (from the start times in the file headers),  From 0 ,  Manual , or  Clock signal .
+ 
+- Under the files, a time line shows where each file sits. Pick a joint between two files to see one signal on both sides of it.
+
+ 
+
+### Placing files by a clock signal
+
+ 
+
+When the file headers disagree with the time the car recorded, place the files by a clock signal that every file holds.
+
+ 
+
+- Choose  Place → Clock signal . Nothing moves yet.
+ 
+- Pick  Signal  for one clock signal (seconds, or milliseconds such as a GPS time in ms), or  H:M:S  for separate hour, minute and second signals. Then press  Align .
+ 
+- The files then keep the offsets the clock gives. To fine-tune them, switch to  Manual ; another placement ends the clock alignment.
+ 
+- An hour, minute and second clock carries no date. Midnight is counted inside a file and between files in their start-time order.
+ 
+- A file without the clock, or whose clock jumps or never changes, is placed by its header start time and marked  Start . Hover the mark for the reason.
+ 
+- Where the clock moves a file more than one second away from what the header times say, the file shows the difference, for example  Δ +2.3 s .
  
 - On  Decoders , set the default decoders per channel. A file can add or replace decoders on its own  Channels & decoders  tab.
 
