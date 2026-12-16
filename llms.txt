@@ -44,7 +44,7 @@ Technical documentation describes implementation status and limitations. Researc
 - [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources/index.md): CAN interfaces and serial ports of the computer, Nexus Edge devices, MQTT, WebSocket, TCP, UDP and DDS, and how their messages become signals.
 - [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders/index.md): Turning serial, TCP and UDP bytes into signals: line text, fixed binary frames, NMEA, Modbus RTU, SCPI and JSON.
 - [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions/index.md): Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
-- [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server/index.md): The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
+- [Agent tools](https://www.plotune.net/docs/workspace/mcp-server/index.md): Letting an AI assistant work in the workspace: the local MCP server of the desktop application, WebMCP in Bridge Web, and the tools.
 - [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope/index.md): Signals over time in strips, with cursors, notes, zoom and a value column.
 - [Values](https://www.plotune.net/docs/workspace/values/index.md): Latest value, minimum, maximum, mean and standard deviation of chosen signals.
 - [Recorder](https://www.plotune.net/docs/workspace/recorder/index.md): Live signals or CAN frames recorded to PLTX, CSV, ASC, BLF or candump, saved as a download or to disk, and uploaded to Plotune.

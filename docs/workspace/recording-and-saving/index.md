@@ -91,9 +91,7 @@ Open it with the button at the foot of the left rail.
  
 - Export or import…  opens the export dialog.
  
-- MCP server ,  Copy MCP config  and  New MCP token  control the local MCP server. Desktop application only. See [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server).
- 
-- About Plotune Bridge  (in the desktop application,  About  with the application's name) shows information about the app.
+- Settings…  opens the settings:  Agent tools  (see [Agent tools](https://www.plotune.net/docs/workspace/mcp-server)) and  About , which shows the product, version, target and commit of the app.
 
  
 

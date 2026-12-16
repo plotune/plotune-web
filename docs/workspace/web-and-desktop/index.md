@@ -66,7 +66,7 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 | TCP, UDP and DDS | Network → TCP…, UDP… and DDS… in the add-source menu. Linux only. |
 | Extensions from a folder | Extension… → Folder… starts an extension program from its folder. See Extensions and extension panels. |
 | Recording to disk | The Recorder writes its file to disk while it records, in Documents/Plotune/Recordings. In the browser, a recording is kept in memory and saved as a download. Linux only. |
-| Local MCP server | An AI assistant on your computer can read and change the workspace. Linux only. See Local MCP server. |
+| Local MCP server | An AI assistant on your computer can read and change the workspace. Linux only. See Agent tools. |
 | Seed-and-key libraries | Native seed-and-key libraries (.so) for security access. Linux only. |
 
  
@@ -86,6 +86,7 @@ On Windows, the desktop application does not have these yet: serial ports and SL
 | Local network permission | The first time Bridge Web connects to a Bridge on the local network, it explains the browser's permission prompt for local network access. |
 | Reopening videos | A video file is reopened from the browser's remembered file handle, where the browser supports it. |
 | Upload to Plotune | The Recorder can upload each saved file to a project's files in Plotune. See Recorder. |
+| WebMCP | An AI assistant in the browser can read and change the workspace, where the browser has WebMCP. See Agent tools. |
 
  
 

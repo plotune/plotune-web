@@ -30,7 +30,7 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions) Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
 
-- [Local MCP server](https://www.plotune.net/docs/workspace/mcp-server) The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
+- [Agent tools](https://www.plotune.net/docs/workspace/mcp-server) Letting an AI assistant work in the workspace: the local MCP server of the desktop application, WebMCP in Bridge Web, and the tools.
 
 ## Components
 

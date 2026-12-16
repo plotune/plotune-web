@@ -1,6 +1,6 @@
-# Local MCP server
+# Agent tools
 
-The MCP server of the desktop application: turning it on, connecting an AI assistant, and what the assistant can do.
+Letting an AI assistant work in the workspace: the local MCP server of the desktop application, WebMCP in Bridge Web, and the tools.
 
 [Workspace documentation](https://www.plotune.net/docs/workspace)
 
@@ -12,27 +12,31 @@ Getting started
 
  
 
-The Plotune Desktop Application has an MCP server of its own, for AI assistants on your computer, such as Claude Code or Claude Desktop. Through it, an assistant can see what is open in the workspace, read signal values, and put signals into panels, the same way you do with clicks. Desktop application on Linux.
+An AI assistant can work in the workspace the way you do with clicks: see what is open, read signal values, and put signals into panels. The desktop application offers this through a local MCP server; Bridge Web offers the same tools to the browser through WebMCP.
 
  
 
-It is a different server from the Plotune MCP server at `mcp.plotune.net`, which reaches your Plotune projects in the cloud. See [Plotune MCP connector](https://www.plotune.net/docs/mcp) for that one.
+Both are off until you turn them on in  Settings → Agent tools . Open  Settings…  from the workspace menu at the foot of the left rail.
 
  
 
-The server is off until you turn it on. It listens only on your own computer, at `http://127.0.0.1:43118/mcp`, and every request needs its token.
+They are different from the Plotune MCP server at `mcp.plotune.net`, which reaches your Plotune projects in the cloud. See [Plotune MCP connector](https://www.plotune.net/docs/mcp) for that one.
 
  
 
-## Turning it on
+## Desktop application: local MCP server
 
  
 
-Open the workspace menu at the foot of the left rail:
+For AI assistants on your computer, such as Claude Code or Claude Desktop. Desktop application on Linux. The server listens only on your own computer, at `http://127.0.0.1:43118/mcp`, and every request needs its token.
 
  
 
-- Choose  MCP server . A check mark shows it is on, and a message says  MCP server on .
+In  Settings → Agent tools :
+
+ 
+
+- Turn on  MCP server . A message says  MCP server on .
  
 - Choose  Copy MCP config . The configuration for your assistant, with the address and the token, is now on the clipboard.
  
@@ -40,11 +44,33 @@ Open the workspace menu at the foot of the left rail:
 
  
 
-The token is never shown; it is only copied.  New MCP token  makes a new one: the old token stops working, and the new configuration is on the clipboard. Choose  MCP server  again to turn the server off.
+The token is never shown; it is only copied.  New MCP token  makes a new one: the old token stops working, and the new configuration is on the clipboard. Turn  MCP server  off to stop the server.
 
  
 
 If another program uses port 43118, the server cannot start and the message says so.
+
+ 
+
+## Bridge Web: WebMCP
+
+ 
+
+WebMCP lets a web page offer tools to an AI assistant in the browser. Bridge Web registers the workspace tools with the browser only while  WebMCP  is on in  Settings → Agent tools . Bridge Web remembers the choice in this browser.
+
+ 
+
+The switch can be turned on only where the browser has WebMCP; elsewhere it stays off, and its info icon says so. Today that is Chrome with WebMCP turned on, for example with the WebMCP flag in `chrome://flags`. Other browsers do not have it yet.
+
+ 
+
+An assistant reaches the tools through the browser:
+
+ 
+
+- Claude Code, with the Chrome DevTools MCP server connected to that Chrome window.
+ 
+- Claude in Chrome, which can call the page's tools from the page.
 
  
 
@@ -57,14 +83,23 @@ If another program uses port 43118, the server cannot start and the message says
 | list_sources | Lists the sources: number, name, kind, whether open, and how many signals |
 | list_signals | Lists signals with their name, unit, source, time span and latest value |
 | read_window | Reads the samples of signals in a time window, thinned when there are many |
-| list_panels | Lists the panels of the current canvas and their signals |
-| add_panel | Adds a panel to the current canvas, as Add panel does |
-| add_signals | Adds signals to a panel, as Add to… does |
-| remove_signals | Removes signals from a panel |
+| list_panels | Lists the panels of the current canvas, their signals and where each sits (strip, state bars, X or Y) |
+| add_panel | Adds an Oscilloscope, Values, XY, Route (desktop application) or Recorder to the current canvas, as Add panel does |
+| add_signals | Adds signals to a panel, as Add to… does: to an Oscilloscope strip, a new strip or the state bars, or as X or Y on an XY |
+| remove_signals | Removes signals from a panel, or all of them |
+| panel_read | Reads what a panel shows as numbers: Oscilloscope values at the cursors and B−A, Values latest, min, max, mean and std dev, XY values at the cursors, Route target, mode, rate and state |
+| panel_set_cursors | Places an Oscilloscope's cursors (C1–C4 and the A/B pair) or an XY's two cursors |
+| oscilloscope_set_view | Shows a time range on an Oscilloscope, or fits it all |
+| values_reset | Presses Reset live values on a Values panel |
 | oscilloscope_set_span | Sets how much time a live Oscilloscope shows |
 | oscilloscope_set_running | Freezes a live Oscilloscope, or lets it follow again |
 | recorder_start, recorder_stop | Presses Record or Stop on a Recorder |
 | recorder_last_file | Tells the name and path of a Recorder's last file |
+| calculation_reference | Gives the calculation language reference |
+| calculation_list, calculation_get | Lists the calculations, or reads one with its code and state |
+| calculation_check | Checks calculation code without saving it |
+| calculation_create, calculation_update | Makes a calculation, or changes one |
+| calculation_duplicate, calculation_delete | Duplicates or deletes a calculation |
 
  
 
