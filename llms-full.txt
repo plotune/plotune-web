@@ -8468,7 +8468,7 @@ State bars  are thin rows below the strips for signals with two values, or with 
 | --- | --- |
 | View | Automatic range (R), Zoom tool (Z) or Pan tool (P), and Span while live with a live signal |
 | Cursors and notes | Sample-wise cursors, Remove all cursors |
-| Layout | Add strip, Equal heights, Legend, B−A column |
+| Layout | Add strip, Equal heights, Legend, Value tags (each signal's value next to the active cursor), B−A column |
 | Data | Download CSV of the view: the signals in view as a CSV file |
 
  
