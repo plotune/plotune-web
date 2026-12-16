@@ -62,8 +62,6 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
 
-- [Recording files](https://www.plotune.net/docs/workspace/recording-files) A tool to split a recording or a log set into pieces, or save one time range of it, as PLTX or in the format it came in.
-
 ## Calculations
 
 - [Calculations](https://www.plotune.net/docs/workspace/calculations) New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.

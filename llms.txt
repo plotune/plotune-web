@@ -58,7 +58,6 @@ Technical documentation describes implementation status and limitations. Researc
 - [Diagnostics](https://www.plotune.net/docs/workspace/diagnostics/index.md): UDS requests to an ECU: sessions, security access, fault memory and identifiers.
 - [Calibration](https://www.plotune.net/docs/workspace/calibration/index.md): XCP calibration of characteristics from an A2L, online on an ECU or offline on a HEX or S-record image.
 - [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor/index.md): A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
-- [Recording files](https://www.plotune.net/docs/workspace/recording-files/index.md): A tool to split a recording or a log set into pieces, or save one time range of it, as PLTX or in the format it came in.
 - [Calculations](https://www.plotune.net/docs/workspace/calculations/index.md): New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.
 - [Calculation language and functions](https://www.plotune.net/docs/workspace/calculation-reference/index.md): The language basics, every helper function and the math library, with arguments, results and an example each.
 

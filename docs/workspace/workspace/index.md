@@ -52,7 +52,7 @@ A workspace has one or more canvases. Each canvas has its own panels and its own
 
  
 
-- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) and [Recording files](https://www.plotune.net/docs/workspace/recording-files): a tool fills the new canvas with one panel.
+- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor): a tool fills the new canvas with one panel.
  
 - Switch canvas:  click its tab, or press `Alt+1` to `Alt+9`.
  
