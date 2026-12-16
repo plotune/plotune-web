@@ -163,6 +163,7 @@ These helpers remember something from one sample to the next. Each call keeps it
 | hold(x, cond) | x: value; cond: condition | x while cond is on; otherwise the last value held | SpeedAtBrake = hold(VehicleSpeed, Brake == 0) keeps the speed from when the brake was pressed | A gap until cond has been on once. |
 | changed(x) | x: value | true at a sample where x differs from the previous sample | GearShift = changed(Gear) | false at the first sample. |
 | timer(cond) | cond: condition | Seconds cond has been on without a break; 0 while it is off | Hot = timer(CoolantTemp > 105) | Starts from 0 each time cond turns on. |
+| latch(cond, reset) | cond: condition; reset: condition, optional | true from the first sample where cond is on, until reset is on | Tripped = latch(CellTemp > 60, Ignition == 0) stays true after one over-temperature, until the ignition goes off | false at the start. Without reset it stays true. When cond and reset are on at the same sample, reset wins. A gap changes nothing. |
 
  
 

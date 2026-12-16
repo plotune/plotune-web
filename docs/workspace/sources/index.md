@@ -281,7 +281,7 @@ While the files of a set are open, the set is also one more source with its own 
  
 - With a cursor in the Oscilloscope, a signal of the set shows which file holds that time, for example `[2]`.
  
-- In a calculation, `timer()` and other counters start again after the time between two files.
+- In a calculation, `timer()`, `latch()` and other helpers that keep state start again after the time between two files.
  
 - The files stay their own sources, and you can still pick them one by one in Variables.
  
