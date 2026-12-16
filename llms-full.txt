@@ -7360,7 +7360,7 @@ When the file headers disagree with the time the car recorded, place the files b
 
 - Choose  Place → Clock signal . Nothing moves yet.
  
-- Pick  Signal  for one clock signal (seconds, or milliseconds such as a GPS time in ms), or  H:M:S  for separate hour, minute and second signals. Then press  Align .
+- Pick  Signal  for one clock signal (in seconds or milliseconds), or  H:M:S  for separate hour, minute and second signals. Each button opens the list of the signals every file holds; signals whose names look like a clock come first under  Suggested . Then press  Align .
  
 - The files then keep the offsets the clock gives. To fine-tune them, switch to  Manual ; another placement ends the clock alignment.
  
