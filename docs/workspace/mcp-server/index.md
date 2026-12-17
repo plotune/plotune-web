@@ -60,7 +60,29 @@ WebMCP lets a web page offer tools to an AI assistant in the browser. Bridge Web
 
  
 
-The switch can be turned on only where the browser has WebMCP; elsewhere it stays off, and its info icon says so. Today that is Chrome with WebMCP turned on, for example with the WebMCP flag in `chrome://flags`. Other browsers do not have it yet.
+The switch can be turned on only where the browser has WebMCP; elsewhere it stays off, and its info icon says so. Today that is Chrome, Edge or Brave, version 146 or newer, with WebMCP turned on. Firefox and Safari do not have it yet.
+
+ 
+
+### Turn on WebMCP in the browser
+
+ 
+
+If the info icon next to  WebMCP  says the browser has no WebMCP:
+
+ 
+
+- Open the browser's flags page: `chrome://flags/#enable-webmcp-testing` in Chrome, `edge://flags/#enable-webmcp-testing` in Edge, `brave://flags/#enable-webmcp-testing` in Brave. You can also search that page for "WebMCP".
+ 
+- Set the WebMCP flag to  Enabled .
+ 
+- Choose  Relaunch , so the browser restarts.
+ 
+- Open Bridge Web again and turn on  WebMCP  in  Settings → Agent tools .
+
+ 
+
+While  WebMCP  is on, the tools are at `document.modelContext`, and also at the older `navigator.modelContext` for assistants that still look there: `getTools()` lists them and `executeTool(tool, arguments)` calls one.
 
  
 
