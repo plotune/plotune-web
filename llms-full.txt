@@ -2143,6 +2143,20 @@ Start with `plotune_projects_list`. It lists your workspaces, projects, your rol
 
 Every other tool takes `project_id`. You may leave it out only when exactly one of your projects has that product; with several, it is required for reads and changes alike.
 
+## Calling tools from code
+
+Every tool follows the same rules, so a script, such as one written by the code mode of Claude Code, Codex or OpenCode, needs one way to read results, errors, lists, jobs and times.
+
+| Part | Rule |
+| --- | --- |
+| Results | Every tool publishes an outputSchema. A successful call returns the whole result as structuredContent, and the same object as JSON text. |
+| Errors | A failed call has isError: true and no structuredContent. Its text is {"error": {"code", "message", "field"?, "tip"?, "details"?}}; field names the input at fault. |
+| Lists | A list returns items and nextCursor, which is null on the last page. Pass it as cursor for the next page. |
+| Jobs | Every job answer has done and outcome: null until done, then succeeded, failed, cancelled, timed_out or lost. Status tools take wait_s, up to 50 seconds, and answer when the job is done or the wait ends. |
+| nexus_exec | Waits for the command up to 50 seconds and returns its final status. A longer command answers done: false with its job_id. With run_in_background: true it answers at once. |
+| Ids | workspace_id (workspaceId in RMS) is always a workspace and project_id a project, as plotune_projects_list lists them. |
+| Times and limits | Points in time are ISO 8601 UTC, named *_at (*At in RMS). Durations are seconds, named *_s. A limit of null means no limit. |
+
 ## Safety
 
 - Every tool is marked as read-only, changing data, or destructive. Tools that change data or control test hardware carry those marks, so your AI app can ask you before it runs them.
