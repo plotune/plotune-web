@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 374" font-family="system-ui,sans-serif" fill="#ecf6ff" font-size="20">
+  <rect width="960" height="374" rx="20" fill="#102138"/>
+  <text x="36" y="44" font-size="17" letter-spacing="3" fill="#b5cce5">FILE ORDER →</text>
+  <g fill="#213c5c">
+    <rect x="36" y="68" width="138" height="80" rx="8"/><rect x="184" y="68" width="215" height="80" rx="8"/>
+    <rect x="409" y="68" width="215" height="80" rx="8" stroke="#64dfcc" fill="#18454e"/>
+    <rect x="634" y="68" width="156" height="80" rx="8"/><rect x="800" y="68" width="124" height="80" rx="8"/>
+  </g>
+  <g text-anchor="middle"><text x="105" y="116">Catalog</text><text x="291" y="102">Segment A</text><text x="517" y="102">Segment B</text><text x="712" y="116">Root index</text><text x="862" y="116">Footer</text>
+    <g fill="#bbd0e7" font-size="16"><text x="291" y="129">committed</text><text x="517" y="129">committed</text></g>
+  </g>
+  <path d="M862 150V187H712V151M712 187H517V150M517 187V236" fill="none" stroke="#6ae1ce" stroke-width="3"/>
+  <path d="M701 164L712 150 723 164M506 164L517 150 528 164M506 224L517 238 528 224" fill="#6ae1ce"/>
+  <text x="36" y="201" fill="#6ae1ce" font-size="17" letter-spacing="3">LOOKUP PATH</text>
+  <g text-anchor="middle">
+    <rect x="36" y="244" width="888" height="96" rx="10" fill="#1c324d"/>
+    <rect x="209" y="254" width="207" height="76" rx="7" fill="#246059"/><rect x="425" y="254" width="196" height="76" rx="7" fill="#246059"/>
+    <text x="123" y="299" fill="#a6bad3">Other pages</text><text x="312" y="299">Shared time</text><text x="523" y="299">Torque values</text><text x="772" y="299">Index and commit</text>
+  </g>
+</svg>

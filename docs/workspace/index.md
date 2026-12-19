@@ -62,6 +62,8 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
 
+- [Recording files](https://www.plotune.net/docs/workspace/recording-files) A tool to split a recording or a log set into pieces, or save one time range of it, as PLTX or in the format it came in.
+
 - [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer) A tool to read ODX and PDX diagnostic databases: variants and inheritance, search, services with their byte layout and decoding, DIDs, DTCs, jobs, export to Diagnostics, Compare and Checker.
 
 ## Calculations

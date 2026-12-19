@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" font-family="system-ui,sans-serif" fill="#eaf4ff" font-size="21">
+  <rect width="960" height="396" rx="20" fill="#102138"/>
+  <path stroke="#334963" d="M208 60H920M208 145H920M208 230H920M208 315H920M208 60V315M386 60V315M564 60V315M742 60V315M920 60V315"/>
+  <rect x="475" y="60" width="178" height="255" fill="#56e2cb" opacity=".13"/>
+  <path d="M475 315V52H653V315" fill="none" stroke="#56e2cb" stroke-dasharray="5 4"/>
+  <text x="564" y="36" text-anchor="middle" fill="#66edd7">200 ms window</text>
+  <text x="26" y="108">Torque</text><text x="26" y="193">Motor current</text><text x="26" y="278">Control state</text>
+  <g fill="none" stroke-width="4" stroke-linejoin="round">
+    <path stroke="#62ddcf" d="M208 82L298 85 408 80 535 81 559 130 597 128 628 85 760 80 920 84"/>
+    <path stroke="#8bbaff" d="M208 173L280 168 347 176 388 169 487 173 551 164 572 210 610 207 645 172 740 170 847 174 920 169"/>
+    <path stroke="#ffbf72" d="M208 297H530V250H626V297H920"/>
+  </g>
+  <g text-anchor="middle" fill="#bfcede"><text x="208" y="357">12.0 s</text><text x="386" y="357">12.2 s</text><text x="564" y="357">12.4 s</text><text x="742" y="357">12.6 s</text><text x="900" y="357">12.8 s</text></g>
+</svg>

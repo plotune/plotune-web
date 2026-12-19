@@ -154,13 +154,13 @@ TopicSort
 
 ## Guides
 
-[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)
+[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-17 · 4 min read · GuideWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)
 
 ## Published reports
 
- 18 reports
+ 19 reports
 
-[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
+[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
 
 Source: https://www.plotune.net/research/reports
 
@@ -4434,6 +4434,98 @@ Source: https://www.plotune.net/research/articles/odx-explorer-open-odx-files-on
 
 ---
 
+# What is a PLTX file? Reading time series and CAN recordings
+
+CAN / ECU Testing
+
+
+
+CAN / ECU Testing  4 min read  Published 2026-12-17
+
+A  PLTX file  is a binary recording of time-stamped signals. Plotune uses the `.pltx` extension. The format lets a chart ask for a specific signal over a specific interval, even when the recording contains thousands of channels.
+
+ 
+
+Imagine a motor controller that briefly cuts torque at 12.4 seconds. You want to compare requested torque, measured current and the controller state. The first useful view might cover just 200 milliseconds. Reading every temperature sensor and every bus frame from the rest of the drive would delay that view.
+
+ 
+
+## How a PLTX reader finds a signal
+
+ 
+
+Three time series with a highlighted 200 millisecond interval around a torque drop, a current dip and a change of state
+
+ 
+
+Illustrative signals. The shaded interval is the part of the recording under investigation.
+
+ 
+
+- Open the catalog.  A channel has a name and can carry a unit and a list of numeric codes with text labels. A value of 2 might mean “Current limit”. The numeric code remains available for calculations.
+ 
+- Locate the time interval.  The end of a completed file points to a list of time segments. The reader searches the segment boundaries and looks up the group containing the requested signal.
+ 
+- Read the matching pages.  Each page index gives time bounds and separate byte ranges for timestamps and values. The reader decodes the overlapping pages and trims them to the requested interval.
+
+ 
+
+The unit of transfer is a page. A query for a single sample can therefore read several neighbouring samples. A chart can reuse those samples from its cache when you pan a short distance.
+
+ 
+
+## What is inside the file?
+
+ 
+
+PLTX file layout showing a catalog, two committed segments, a root index and a footer. Arrows trace the lookup from the footer to a selected page.
+
+ 
+
+A page holds up to 2,048 samples. Two channels sampled on the same clock can share a timestamp page within a segment. Each value page remains independent. A constant state can be stored once with a repeat count. A changing integer signal can use only the bits needed for its range. Other pages can use Zstandard compression or retain the original bytes.
+
+ 
+
+A  commit  marks a completed segment. A reader following a recording can work from the last complete boundary while the recorder collects more samples. An interruption can still cost the samples waiting in memory. A completed recording adds a root index so the reader can jump directly to earlier segments.
+
+ 
+
+For remote storage, an HTTP server supporting byte ranges can return just the requested regions. Requests still cost a network round trip. A local copy may be faster for an analysis that scans every channel.
+
+ 
+
+## What happens to a short peak?
+
+ 
+
+An optional overview divides time into bins. Each bin keeps the first, minimum, maximum and last sample in their original order. If a single current spike is the highest sample in its bin, it survives the reduction. A second, smaller spike in the same bin can disappear. Use the original samples to measure pulse width, count threshold crossings or establish event order.
+
+ 
+
+In a local browser experiment with 1,048,576 synthetic samples, the first chart used 18,773 bytes with an overview and 6,368,282 bytes without one. Zooming into a narrow interval then took 83 ms with the overview and 24 ms with the full trace already cached. Those timings depend on the data, network and cache state.
+
+ 
+
+## When should you use PLTX, MF4, BLF or CSV?
+
+ 
+
+- PLTX  suits repeated investigation in Plotune, especially when you open a few signals at a time or move between long recordings and short events. Open a `.pltx` recording in [Plotune Bridge Web](https://bridge.plotune.net/), select a signal in Variables and plot it in the Oscilloscope.
+ 
+- ASAM MDF (MF4)  is a good interchange choice when other measurement tools need the original acquisition metadata, conversion rules or attachments. Keep the original MF4 when producing a smaller analysis copy.
+ 
+- BLF or ASC  is useful for exchanging bus traces with CAN tools. Retain the trace and its matching database if you may need to decode the frames again. See [how to decode a CAN log with a DBC file](https://www.plotune.net/research/articles/decode-can-log-with-dbc).
+ 
+- CSV  works well for a short, flat selection you want to inspect in a spreadsheet. Document the units and clock origin alongside the data.
+
+ 
+
+PLTX can also hold raw CAN and CAN FD data frames. A physical signal alone cannot reconstruct every byte of its source frame. Check which tracks the recorder actually captured before using a file for protocol analysis. Keep the original bus log when error frames or remote requests matter.
+
+Source: https://www.plotune.net/research/articles/pltx-file-format
+
+---
+
 # Requirements management in Jira: what works, and where hardware teams hit the limit
 
 Requirements guides
@@ -6943,6 +7035,8 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) A tool to open, read, edit and save a DBC file: the message tree and search, messages, signals, the bit layout, errors and saving.
 
+- [Recording files](https://www.plotune.net/docs/workspace/recording-files) A tool to split a recording or a log set into pieces, or save one time range of it, as PLTX or in the format it came in.
+
 - [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer) A tool to read ODX and PDX diagnostic databases: variants and inheritance, search, services with their byte layout and decoding, DIDs, DTCs, jobs, export to Diagnostics, Compare and Checker.
 
 ## Calculations
@@ -7125,7 +7219,7 @@ A workspace has one or more canvases. Each canvas has its own panels and its own
 
  
 
-- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor) and [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer): a tool fills the new canvas with one panel.
+- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor), [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer) and [Recording files](https://www.plotune.net/docs/workspace/recording-files): a tool fills the new canvas with one panel.
  
 - Switch canvas:  click its tab, or press `Alt+1` to `Alt+9`.
  
@@ -10302,6 +10396,136 @@ In a narrower window, the tree becomes a picker above the message. It shows the 
 The research guide [DBC viewer and editor, online and free](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online) opens a sample DBC, searches it, adds a message with an Intel and a Motorola signal, and fixes an overlap step by step.
 
 Source: https://www.plotune.net/docs/workspace/dbc-editor
+
+---
+
+# Recording files
+
+A tool to split a recording or a log set into pieces, or save one time range of it, as PLTX or in the format it came in.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Tools
+
+## What it is for
+
+ 
+
+Recording files cuts opened recordings into smaller files, or saves one time range of them as new files. It shows every opened file on its own lane, so you can see where each file sits in time and move a file that started at the wrong time. It is a  tool : a canvas that holds one full-size Recording files panel.
+
+ 
+
+## Opening Recording files
+
+ 
+
+- New canvas  (the  +  after the canvas tabs, or `Alt+N`), then  Recording files  under  Tools .
+ 
+- Or in the command palette (`Ctrl+K`):  New tool: Recording files .
+
+ 
+
+With nothing open, the panel is one large  + : click it to open files. The  +  in the panel bar opens more files later. Every format that opens as a source works: MF4, BLF, ASC, candump `.log`, CSV, MCAP and PLTX, and log sets ([Sources, files and decoders](https://www.plotune.net/docs/workspace/sources)).
+
+ 
+
+## Lanes
+
+ 
+
+Recording files with two CSV files on two lanes, the second shifted by 645.5 seconds, Vehicle speed drawn in each lane, and the range 733.7 s to 1,516.2 s framed across both lanes; From and To fields, PLTX and CSV, and Save.
+
+ 
+
+- One lane per file , with its number and colour from Sources. The bar is where the file's data lies in time.
+ 
+- Offset  at the right end of a lane: how far the file is moved from where it was placed.
+ 
+- Drag a bar  sideways to move that file in time. The move is the same as the file's offset in its configuration window, so every panel shows the file at its new place.
+ 
+- Snap:  when a dragged file comes within a few pixels of another file, its start snaps to that file's end (or its end to that file's start), so the two join end to end with no gap.
+ 
+- Drag a bar onto another lane  to put both files on one lane, for example the parts of one long recording. Files on one lane never overlap: a file dropped on top of another moves to that file's nearest end. Drag a file below the last lane to give it a lane of its own again. This works the same for the files of a log set.
+ 
+- The ruler  above the lanes shows clock time when the files state one, otherwise seconds.
+
+ 
+
+## Time
+
+ 
+
+The  Time  button shows how the lanes are placed:
+
+ 
+
+- File start:  each file at the clock time its file states (the default when files state one).
+ 
+- From 0:  every file starts at 0.
+ 
+- Manual:  shown once a file is moved by hand.
+ 
+- Clock signal:  shown when a log set is placed by a clock signal in its window; move or re-place it there.
+
+ 
+
+Choose  File start  or  From 0  from the button to place all lanes again.
+
+ 
+
+## Signal
+
+ 
+
+The  Signal  button under the lane names draws a reference signal in every lane, to line the files up by it and to see where to cut. It lists only the signals that every open file has, with the same name and unit (signals already in a panel come first); you can also drag such a signal from  Variables  onto the lanes. Each lane draws its own file's values on one shared scale, so dragging a lane moves its drawing with it: drag until the shapes line up. In a narrow window the button sits next to  Time . It changes nothing in the files.
+
+ 
+
+## Range
+
+ 
+
+Drag anywhere under or between the bars to choose a range; a press on a bar moves the file instead. Or type it in  From  and  To : a clock time (`14:02:30`, `14:02:30.5`) or seconds (`95.5`). The fields take the value on `Enter` or when you leave them.
+
+ 
+
+## Split
+
+ 
+
+Split with Every set to 10 min: cut lines through both lanes and their Vehicle speed drawings.
+
+ 
+
+- Click  under or between the bars to add a cut. Click a cut again to remove it.
+ 
+- Every  cuts the whole time line into pieces of that many minutes.
+
+ 
+
+## Output format
+
+ 
+
+- PLTX  (the default) writes one file per piece with the signals of every lane, at the lanes' places in time, with their value names (such as 0 Off, 1 On). A CAN log needs a DBC for its signals: a log with none shows  Add DBC  on its lane.
+ 
+- The input's own format  (the second option, named after it, or  Original  when the files differ) cuts each file as it is, record by record: nothing is decoded or rounded, and a CAN log needs no DBC. A piece that covers several files gives one file per lane, each in its own format. The cut file's start time is moved to its first kept record, so it opens at the right clock time.
+
+ 
+
+A file name is the file's name and the piece's first and last time, for example `drive 09-12-00 to 09-19-30.mf4`.
+
+ 
+
+## Saving
+
+ 
+
+Save…  writes the files. While they are written, the progress shows next to  Cancel , which stops it; files already written stay. In the desktop application the files go where you choose in the save dialog; in a web browser they are downloads.
+
+Source: https://www.plotune.net/docs/workspace/recording-files
 
 ---
 
