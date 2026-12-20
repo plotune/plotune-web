@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="en"><head><style>:root {
+  --toastify-color-light: #fff;
+  --toastify-color-dark: #121212;
+  --toastify-color-info: #3498db;
+  --toastify-color-success: #07bc0c;
+  --toastify-color-warning: #f1c40f;
+  --toastify-color-error: hsl(6, 78%, 57%);
+  --toastify-color-transparent: rgba(255, 255, 255, 0.7);
+
+  --toastify-icon-color-info: var(--toastify-color-info);
+  --toastify-icon-color-success: var(--toastify-color-success);
+  --toastify-icon-color-warning: var(--toastify-color-warning);
+  --toastify-icon-color-error: var(--toastify-color-error);
+
+  --toastify-container-width: fit-content;
+  --toastify-toast-width: 320px;
+  --toastify-toast-offset: 16px;
+  --toastify-toast-top: max(var(--toastify-toast-offset), env(safe-area-inset-top));
+  --toastify-toast-right: max(var(--toastify-toast-offset), env(safe-area-inset-right));
+  --toastify-toast-left: max(var(--toastify-toast-offset), env(safe-area-inset-left));
+  --toastify-toast-bottom: max(var(--toastify-toast-offset), env(safe-area-inset-bottom));
+  --toastify-toast-background: #fff;
+  --toastify-toast-padding: 14px;
+  --toastify-toast-min-height: 64px;
+  --toastify-toast-max-height: 800px;
+  --toastify-toast-bd-radius: 6px;
+  --toastify-toast-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  --toastify-font-family: sans-serif;
+  --toastify-z-index: 9999;
+  --toastify-text-color-light: #757575;
+  --toastify-text-color-dark: #fff;
+
+  /* Used only for colored theme */
+  --toastify-text-color-info: #fff;
+  --toastify-text-color-success: #fff;
+  --toastify-text-color-warning: #fff;
+  --toastify-text-color-error: #fff;
+
+  --toastify-spinner-color: #616161;
+  --toastify-spinner-color-empty-area: #e0e0e0;
+  --toastify-color-progress-light: linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55);
+  --toastify-color-progress-dark: #bb86fc;
+  --toastify-color-progress-info: var(--toastify-color-info);
+  --toastify-color-progress-success: var(--toastify-color-success);
+  --toastify-color-progress-warning: var(--toastify-color-warning);
+  --toastify-color-progress-error: var(--toastify-color-error);
+  /* used to control the opacity of the progress trail */
+  --toastify-color-progress-bgo: 0.2;
+}
+
+.Toastify__toast-container {
+  z-index: var(--toastify-z-index);
+  -webkit-transform: translate3d(0, 0, var(--toastify-z-index));
+  position: fixed;
+  width: var(--toastify-container-width);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.Toastify__toast-container--top-left {
+  top: var(--toastify-toast-top);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--top-center {
+  top: var(--toastify-toast-top);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--top-right {
+  top: var(--toastify-toast-top);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+.Toastify__toast-container--bottom-left {
+  bottom: var(--toastify-toast-bottom);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--bottom-center {
+  bottom: var(--toastify-toast-bottom);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--bottom-right {
+  bottom: var(--toastify-toast-bottom);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+
+.Toastify__toast {
+  --y: 0px;
+  position: relative;
+  touch-action: none;
+  width: var(--toastify-toast-width);
+  min-height: var(--toastify-toast-min-height);
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: var(--toastify-toast-padding);
+  border-radius: var(--toastify-toast-bd-radius);
+  box-shadow: var(--toastify-toast-shadow);
+  max-height: var(--toastify-toast-max-height);
+  font-family: var(--toastify-font-family);
+  /* webkit only issue #791 */
+  z-index: 0;
+  /* inner swag */
+  display: flex;
+  flex: 1 auto;
+  align-items: center;
+  word-break: break-word;
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container {
+    width: 100vw;
+    left: env(safe-area-inset-left);
+    margin: 0;
+  }
+  .Toastify__toast-container--top-left,
+  .Toastify__toast-container--top-center,
+  .Toastify__toast-container--top-right {
+    top: env(safe-area-inset-top);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--bottom-left,
+  .Toastify__toast-container--bottom-center,
+  .Toastify__toast-container--bottom-right {
+    bottom: env(safe-area-inset-bottom);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--rtl {
+    right: env(safe-area-inset-right);
+    left: initial;
+  }
+  .Toastify__toast {
+    --toastify-toast-width: 100%;
+    margin-bottom: 0;
+    border-radius: 0;
+  }
+}
+
+.Toastify__toast-container[data-stacked='true'] {
+  width: var(--toastify-toast-width);
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container[data-stacked='true'] {
+    width: 100vw;
+  }
+}
+
+.Toastify__toast--stacked {
+  position: absolute;
+  width: 100%;
+  transform: translate3d(0, var(--y), 0) scale(var(--s));
+  transition: transform 0.3s;
+}
+
+.Toastify__toast--stacked[data-collapsed] .Toastify__toast-body,
+.Toastify__toast--stacked[data-collapsed] .Toastify__close-button {
+  transition: opacity 0.1s;
+}
+
+.Toastify__toast--stacked[data-collapsed='false'] {
+  overflow: visible;
+}
+
+.Toastify__toast--stacked[data-collapsed='true']:not(:last-child) > * {
+  opacity: 0;
+}
+
+.Toastify__toast--stacked:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: calc(var(--g) * 1px);
+  bottom: 100%;
+}
+
+.Toastify__toast--stacked[data-pos='top'] {
+  top: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'] {
+  bottom: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'].Toastify__toast--stacked:before {
+  transform-origin: top;
+}
+
+.Toastify__toast--stacked[data-pos='top'].Toastify__toast--stacked:before {
+  transform-origin: bottom;
+}
+
+.Toastify__toast--stacked:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  transform: scaleY(3);
+  z-index: -1;
+}
+
+.Toastify__toast--rtl {
+  direction: rtl;
+}
+
+.Toastify__toast--close-on-click {
+  cursor: pointer;
+}
+
+.Toastify__toast-icon {
+  margin-inline-end: 10px;
+  width: 22px;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.Toastify--animate {
+  animation-fill-mode: both;
+  animation-duration: 0.5s;
+}
+
+.Toastify--animate-icon {
+  animation-fill-mode: both;
+  animation-duration: 0.3s;
+}
+
+.Toastify__toast-theme--dark {
+  background: var(--toastify-color-dark);
+  color: var(--toastify-text-color-dark);
+}
+
+.Toastify__toast-theme--light {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--auto {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--default {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--info {
+  color: var(--toastify-text-color-info);
+  background: var(--toastify-color-info);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--success {
+  color: var(--toastify-text-color-success);
+  background: var(--toastify-color-success);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--warning {
+  color: var(--toastify-text-color-warning);
+  background: var(--toastify-color-warning);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--error {
+  color: var(--toastify-text-color-error);
+  background: var(--toastify-color-error);
+}
+
+.Toastify__progress-bar-theme--light {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar-theme--dark {
+  background: var(--toastify-color-progress-dark);
+}
+
+.Toastify__progress-bar-theme--auto {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar--info {
+  background: var(--toastify-color-progress-info);
+}
+
+.Toastify__progress-bar--success {
+  background: var(--toastify-color-progress-success);
+}
+
+.Toastify__progress-bar--warning {
+  background: var(--toastify-color-progress-warning);
+}
+
+.Toastify__progress-bar--error {
+  background: var(--toastify-color-progress-error);
+}
+
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--info,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--success,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--warning,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--error {
+  background: var(--toastify-color-transparent);
+}
+
+.Toastify__close-button {
+  color: #fff;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: transparent;
+  outline: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.Toastify__toast--rtl .Toastify__close-button {
+  left: 6px;
+  right: unset;
+}
+
+.Toastify__close-button--light {
+  color: #000;
+  opacity: 0.3;
+}
+
+.Toastify__close-button--auto {
+  color: #000;
+  opacity: 0.3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .Toastify__toast-theme--auto {
+    background: var(--toastify-color-dark);
+    color: var(--toastify-text-color-dark);
+  }
+
+  .Toastify__progress-bar-theme--auto {
+    background: var(--toastify-color-progress-dark);
+  }
+
+  .Toastify__close-button--auto {
+    color: #fff;
+    opacity: 0.7;
+  }
+}
+
+.Toastify__close-button > svg {
+  fill: currentColor;
+  height: 16px;
+  width: 14px;
+}
+
+.Toastify__close-button:hover,
+.Toastify__close-button:focus {
+  opacity: 1;
+}
+
+@keyframes Toastify__trackProgress {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.Toastify__progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: left;
+}
+
+.Toastify__progress-bar--animated {
+  animation: Toastify__trackProgress linear 1 forwards;
+}
+
+.Toastify__progress-bar--controlled {
+  transition: transform 0.2s;
+}
+
+.Toastify__progress-bar--rtl {
+  right: 0;
+  left: initial;
+  transform-origin: right;
+  border-bottom-left-radius: initial;
+}
+
+.Toastify__progress-bar--wrp {
+  position: absolute;
+  overflow: hidden;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  border-bottom-left-radius: var(--toastify-toast-bd-radius);
+  border-bottom-right-radius: var(--toastify-toast-bd-radius);
+}
+
+.Toastify__progress-bar--wrp[data-hidden='true'] {
+  opacity: 0;
+}
+
+.Toastify__progress-bar--bg {
+  opacity: var(--toastify-color-progress-bgo);
+  width: 100%;
+  height: 100%;
+}
+
+.Toastify__spinner {
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 100%;
+  border-color: var(--toastify-spinner-color-empty-area);
+  border-right-color: var(--toastify-spinner-color);
+  animation: Toastify__spin 0.65s linear infinite;
+}
+
+@keyframes Toastify__bounceInRight {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(-25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(-5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutRight {
+  20% {
+    opacity: 1;
+    transform: translate3d(-20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInLeft {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(-3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(-10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutLeft {
+  20% {
+    opacity: 1;
+    transform: translate3d(20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(-2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInUp {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(0, 3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0);
+  }
+  75% {
+    transform: translate3d(0, 10px, 0);
+  }
+  90% {
+    transform: translate3d(0, -5px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes Toastify__bounceOutUp {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -2000px, 0);
+  }
+}
+
+@keyframes Toastify__bounceInDown {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, 25px, 0);
+  }
+  75% {
+    transform: translate3d(0, -10px, 0);
+  }
+  90% {
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutDown {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 2000px, 0);
+  }
+}
+
+.Toastify__bounce-enter--top-left,
+.Toastify__bounce-enter--bottom-left {
+  animation-name: Toastify__bounceInLeft;
+}
+
+.Toastify__bounce-enter--top-right,
+.Toastify__bounce-enter--bottom-right {
+  animation-name: Toastify__bounceInRight;
+}
+
+.Toastify__bounce-enter--top-center {
+  animation-name: Toastify__bounceInDown;
+}
+
+.Toastify__bounce-enter--bottom-center {
+  animation-name: Toastify__bounceInUp;
+}
+
+.Toastify__bounce-exit--top-left,
+.Toastify__bounce-exit--bottom-left {
+  animation-name: Toastify__bounceOutLeft;
+}
+
+.Toastify__bounce-exit--top-right,
+.Toastify__bounce-exit--bottom-right {
+  animation-name: Toastify__bounceOutRight;
+}
+
+.Toastify__bounce-exit--top-center {
+  animation-name: Toastify__bounceOutUp;
+}
+
+.Toastify__bounce-exit--bottom-center {
+  animation-name: Toastify__bounceOutDown;
+}
+
+@keyframes Toastify__zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes Toastify__zoomOut {
+  from {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+    transform: translate3d(0, var(--y), 0) scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.Toastify__zoom-enter {
+  animation-name: Toastify__zoomIn;
+}
+
+.Toastify__zoom-exit {
+  animation-name: Toastify__zoomOut;
+}
+
+@keyframes Toastify__flipIn {
+  from {
+    transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(1, 0, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+@keyframes Toastify__flipOut {
+  from {
+    transform: translate3d(0, var(--y), 0) perspective(400px);
+  }
+  30% {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, -20deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, 90deg);
+    opacity: 0;
+  }
+}
+
+.Toastify__flip-enter {
+  animation-name: Toastify__flipIn;
+}
+
+.Toastify__flip-exit {
+  animation-name: Toastify__flipOut;
+}
+
+@keyframes Toastify__slideInRight {
+  from {
+    transform: translate3d(110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInLeft {
+  from {
+    transform: translate3d(-110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInUp {
+  from {
+    transform: translate3d(0, 110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInDown {
+  from {
+    transform: translate3d(0, -110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutRight {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutLeft {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(-110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutDown {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, 500px, 0);
+  }
+}
+
+@keyframes Toastify__slideOutUp {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, -500px, 0);
+  }
+}
+
+.Toastify__slide-enter--top-left,
+.Toastify__slide-enter--bottom-left {
+  animation-name: Toastify__slideInLeft;
+}
+
+.Toastify__slide-enter--top-right,
+.Toastify__slide-enter--bottom-right {
+  animation-name: Toastify__slideInRight;
+}
+
+.Toastify__slide-enter--top-center {
+  animation-name: Toastify__slideInDown;
+}
+
+.Toastify__slide-enter--bottom-center {
+  animation-name: Toastify__slideInUp;
+}
+
+.Toastify__slide-exit--top-left,
+.Toastify__slide-exit--bottom-left {
+  animation-name: Toastify__slideOutLeft;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-right,
+.Toastify__slide-exit--bottom-right {
+  animation-name: Toastify__slideOutRight;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-center {
+  animation-name: Toastify__slideOutUp;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--bottom-center {
+  animation-name: Toastify__slideOutDown;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+@keyframes Toastify__spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Single Page Apps for GitHub Pages: restore the real path after the 404.html redirect. -->
+  <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&');
+        }).join('?');
+        window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+      }
+    }(window.location));
+  </script>
+
+  <!--
+    Per-route <title>, description, canonical, and og:title/description/url are
+    supplied at runtime by react-helmet-async (see src/components/Seo.jsx), so
+    they are intentionally NOT duplicated here. This file keeps only the global,
+    non-varying tags plus a homepage-default title fallback for non-JS crawlers.
+  -->
+  
+  <meta name="keywords" content="Plotune, engineering workspace, requirements management, RMS, event history, Plotune Stream, Plotune Nexus, Plotune Bridge, test automation, MCP">
+  <meta name="author" content="Plotune">
+  <meta name="theme-color" content="#F7F6F2">
+
+  <!-- Open Graph (global, non-varying) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plotune">
+  <meta property="og:image" content="https://www.plotune.net/logo512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <!-- Twitter (global, non-varying) -->
+  <!-- "summary": the only shared image is the square 512x512 logo (a large card needs a wide image). -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://www.plotune.net/logo512.png">
+
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/logo192.png">
+  <link rel="describedby" href="https://www.plotune.net/llms.txt" type="text/markdown">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="Plotune Research" href="https://www.plotune.net/research/rss.xml">
+
+  <!-- Cookie consent (src/consent.js, banner in src/components/CookieConsent.jsx). The choice is
+       kept in localStorage "plotune_consent" as {"v":2,"analytics":bool,"ads":bool}; keep the key and
+       version here in step with src/consent.js (any other version counts as no choice). Google Consent
+       Mode v2 starts denied; analytics_storage follows "analytics", the three ad signals follow "ads",
+       and the LinkedIn Insight Tag and the Reddit Pixel are loaded only when "ads" is true. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.__plotuneConsent = null;
+    try {
+      var storedConsent = JSON.parse(window.localStorage.getItem('plotune_consent'));
+      if (storedConsent && storedConsent.v === 2 && typeof storedConsent.analytics === 'boolean' && typeof storedConsent.ads === 'boolean') {
+        window.__plotuneConsent = { analytics: storedConsent.analytics, ads: storedConsent.ads };
+      }
+    } catch (e) { /* storage blocked: treated as no choice yet */ }
+    // Consent Mode v2 defaults, before the Google tag's config runs.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('set', 'ads_data_redaction', true);
+    if (window.__plotuneConsent && (window.__plotuneConsent.analytics || window.__plotuneConsent.ads)) {
+      var adsState = window.__plotuneConsent.ads ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: adsState, ad_user_data: adsState, ad_personalization: adsState, analytics_storage: window.__plotuneConsent.analytics ? 'granted' : 'denied' });
+    }
+  </script>
+
+  <!-- Google tag (gtag.js) for Google Ads conversion tracking (AW-18495931723). The conversions
+       themselves are fired from React, see src/utils/googleAds.js. -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-18495931723"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'AW-18495931723');
+  </script>
+
+  <!-- LinkedIn Insight Tag: loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.lintrk does not exist, so LinkedIn
+       conversion calls are no-ops. -->
+  <script type="text/javascript">
+    _linkedin_partner_id = "10933481";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    window.plotuneLoadLinkedIn = function () {
+      if (window.__plotuneLinkedInLoaded) return;
+      window.__plotuneLinkedInLoaded = true;
+      (function (l) {
+        if (!l) {
+          window.lintrk = function (a, b) { window.lintrk.q.push([a, b]); };
+          window.lintrk.q = [];
+        }
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+      }(window.lintrk));
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadLinkedIn();
+  </script>
+
+  <!-- Reddit Pixel (a2_jrdf1on93rem): loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.rdt does not exist, so Reddit
+       conversion calls (src/utils/reddit.js) are no-ops. PageVisit is sent here for the first page and by
+       src/components/RedditPageVisit.jsx for later route changes. -->
+  <script>
+    window.plotuneLoadReddit = function () {
+      if (window.__plotuneRedditLoaded) return;
+      window.__plotuneRedditLoaded = true;
+      !function (w, d) {
+        if (!w.rdt) {
+          var p = w.rdt = function () { p.sendEvent ? p.sendEvent.apply(p, arguments) : p.callQueue.push(arguments); };
+          p.callQueue = [];
+          var t = d.createElement("script");
+          t.src = "https://www.redditstatic.com/ads/pixel.js";
+          t.async = true;
+          var s = d.getElementsByTagName("script")[0];
+          s.parentNode.insertBefore(t, s);
+        }
+      }(window, document);
+      window.rdt('init', 'a2_jrdf1on93rem');
+      window.rdt('track', 'PageVisit');
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadReddit();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.plotune.net/#organization",
+        "name": "Plotune",
+        "url": "https://www.plotune.net/",
+        "logo": "https://www.plotune.net/logo512.png",
+        "description": "Plotune builds an engineering workspace in the cloud, with RMS for requirements and Stream for event history, and the Nexus and Bridge hardware that connects it to real test systems."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.plotune.net/#website",
+        "url": "https://www.plotune.net/",
+        "name": "Plotune",
+        "description": "Plotune is one engineering workspace in the cloud. Add RMS for requirements and Stream for event history to each project, and connect Nexus and Bridge hardware.",
+        "publisher": { "@id": "https://www.plotune.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Plotune",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.plotune.net/",
+        "publisher": { "@id": "https://www.plotune.net/#organization" },
+        "description": "The Plotune workspace holds projects and the tools each one uses. RMS keeps requirements with review, traceability links, test evidence and baselines. Stream keeps one explorable event history from tools, test benches and scripts."
+      },
+      {
+        "@type": "Service",
+        "name": "Plotune Nexus",
+        "provider": { "@id": "https://www.plotune.net/#organization" },
+        "url": "https://www.plotune.net/nexus",
+        "description": "Plotune Nexus is a managed, local-first appliance on Plotune-defined hardware that connects to real test systems and exposes bounded, AI-ready actions over a standard MCP surface. Captured data and artifacts stay local until the team chooses where to send them."
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin="" src="/static/index-DV6raKW0.js"></script>
+  <link rel="modulepreload" crossorigin="" href="/static/jsx-runtime-Wy9s6hX0.js">
+  <link rel="modulepreload" crossorigin="" href="/static/components-DkDQGTRD.js">
+  <link rel="modulepreload" crossorigin="" href="/static/lib-DIzdzQKT.js">
+  <link rel="modulepreload" crossorigin="" href="/static/attribution-B_cYAbCN.js">
+  <link rel="modulepreload" crossorigin="" href="/static/prerender-OoyOmq9k.js">
+  <link rel="modulepreload" crossorigin="" href="/static/fi-B_5HBeeC.js">
+  <link rel="modulepreload" crossorigin="" href="/static/consent-jQnArbMD.js">
+  <link rel="modulepreload" crossorigin="" href="/static/preload-helper-7y9sWmk5.js">
+  <link rel="stylesheet" crossorigin="" href="/static/index-CsMXuNTc.css">
+<link rel="modulepreload" as="script" crossorigin="" href="/static/ResearchArticle-CB1yQ1lC.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/lib-rkeVO_fE.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/articles-CnkVHJom.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/benchmark-CTaqIF2u.js"><link rel="modulepreload" as="script" crossorigin="" href="/static/solutions-CimOGUfS.js"><title data-head="">Finding past hardware test runs with an AI agent over MCP | Plotune Research</title><meta name="description" content="How an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick." data-head=""><link rel="canonical" href="https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/" data-head=""><link rel="alternate" type="text/markdown" href="https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/index.md" data-head=""><meta property="og:title" content="Finding past hardware test runs with an AI agent over MCP | Plotune Research" data-head=""><meta property="og:description" content="How an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick." data-head=""><meta property="og:url" content="https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/" data-head=""><meta name="twitter:title" content="Finding past hardware test runs with an AI agent over MCP | Plotune Research" data-head=""><meta name="twitter:description" content="How an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick." data-head=""><meta name="plotune:tag" content="mcp-runs-guide" data-head=""><link rel="modulepreload" as="script" crossorigin="" href="/static/find-past-hardware-test-runs-with-mcp-M1gw639m.js"></head>
+<body>
+  <div id="root"><div class="app site-public"><div class="research-site"><header class="research-header"><div class="research-brand"><a class="research-brand-plotune" href="/" aria-label="Plotune home"><img alt="" src="/static/logo-C_1zPeN1.png"><span translate="no">Plotune</span></a><a aria-label="Plotune Research home" href="/research" data-discover="true"><strong translate="no">Research</strong></a></div><button class="research-menu" aria-expanded="false">Menu</button><nav class=""><a class="" href="/research" data-discover="true">Overview</a><a class="" href="/research/reports" data-discover="true">Reports</a><a class="" href="/research/reports#guides" data-discover="true">Guides</a><a class="" href="/research/methodology" data-discover="true">Methodology</a><div class="rss-control"><button class="rss-button" aria-label="RSS options" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"></circle><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"></path></svg></button></div><a class="research-login" href="/login" data-discover="true">Log in</a><a class="research-register" href="/register" data-discover="true">Register</a></nav></header><main><article class="research-article" data-plotune-tag="mcp-runs-guide"><header><p>MCP for Hardware Testing</p><h1>Finding past hardware test runs with an AI agent over MCP</h1><div class="research-meta" aria-label="Study metadata"><span>MCP for Hardware Testing</span><span>5 min read</span><span>Published 2026-12-20</span></div></header><p>An AI agent can find a past hardware test run only if the test platform has an MCP server with read tools for runs: a list with filters, one run by id, and a link to the data recorded during it. As of December 2026, three hardware test platforms document such a server: TofuPilot, Nominal and Plotune. They differ in what a run is attached to. TofuPilot attaches it to a unit and a station, Nominal to recorded data, and Plotune to the requirement the run proves.</p>
+<h2>What "finding a past run" needs from the server</h2>
+<p>A question like "which runs of the charger failed last week, and what did the bus look like?" turns into four calls. A server that cannot answer one of them sends the agent back to you.</p>
+<table tabindex="0"><thead><tr><th>The agent has to</th><th>The server needs</th></tr></thead><tbody><tr><td>Narrow thousands of runs to a few</td><td>A list tool with filters (result, date, what was tested) and paging</td></tr><tr><td>Read one run</td><td>A get tool that returns the result, the measured values and who or what ran it</td></tr><tr><td>Reach the raw data</td><td>A link from the run to its recording or log, readable through the same connection</td></tr><tr><td>Stay inside its permissions</td><td>Sign-in per person (OAuth), read-only by default, and your role applied to every call</td></tr></tbody></table>
+<p>Sign-in matters more than it looks. A shared API key in a config file gives every agent the same access and leaves no record of who asked. A server with OAuth sign-in gives each connection the access of the person behind it.</p>
+<h2>Hardware test platforms with an MCP server</h2>
+<p>The table lists what each vendor's own documentation says. Check the linked pages for the current state.</p>
+<table tabindex="0"><thead><tr><th>Platform</th><th>Built for</th><th>A run is found by</th><th>Sign-in</th><th>Can the agent also start a run?</th></tr></thead><tbody><tr><td><a href="https://www.tofupilot.com/docs/ai/mcp">TofuPilot</a></td><td>Production and manufacturing tests, OpenHTF and Python test scripts</td><td>Unit, part, batch, station, procedure, phase, measurement</td><td>OAuth, read-only by default</td><td>No. Write tools create and update records</td></tr><tr><td><a href="https://nominal.io/answers/mcp-for-hardware-test-data">Nominal</a></td><td>Test and telemetry data of hardware programs</td><td>Run search and comparison of data groups</td><td>See its documentation</td><td>Not described</td></tr><tr><td><a href="/docs/mcp">Plotune</a></td><td>Design verification and validation on a bench: CAN, UART, XCP, DDS, UDS</td><td>Requirement, test case, product, result, method</td><td>OAuth, read-only by default</td><td>Yes, on a Nexus device at the bench</td></tr></tbody></table>
+<p>Which one is best depends on what your runs belong to:</p>
+<ul>
+<li><strong>Units on a production line.</strong> If every run belongs to a serial number and a station, and the question is yield or "what happened to unit 4711", use a manufacturing test database. TofuPilot's server is built around that model.</li>
+<li><strong>Large recordings.</strong> If the question is about the data itself, such as how settling time changed between two runs, use a platform built around the recorded data.</li>
+<li><strong>Requirements.</strong> If the question is "which run proves this requirement, and is it still valid", the run has to be linked to the requirement. That is what Plotune does, and the same connection can run the test again on the real bench.</li>
+</ul>
+<h2>How it works in Plotune</h2>
+<p>One server, <code>https://mcp.plotune.net/mcp</code>, covers requirements and test runs (RMS), files, event history (Stream) and bench devices (Nexus). These read tools find past runs:</p>
+<table tabindex="0"><thead><tr><th>Tool</th><th>Finds</th></tr></thead><tbody><tr><td><code>test_executions_list</code></td><td>Test runs, filtered by requirement, test case, product, result, method and maturity level</td></tr><tr><td><code>test_executions_get</code></td><td>One run with its result and evidence</td></tr><tr><td><code>verification_summary</code></td><td>Every requirement as Verified, Failed or Not Verified, from the runs behind it</td></tr><tr><td><code>files_list</code></td><td>Recordings and evidence files of the project, newest first, each with a stable link</td></tr><tr><td><code>events_query</code></td><td>Events from a device or a session in a time range, such as a fault or a state change</td></tr><tr><td><code>nexus_list_sessions</code></td><td>Bench sessions of the project</td></tr></tbody></table>
+<p>Prompts that work once the assistant is connected:</p>
+<ul>
+<li>"List the failed test runs for requirement SYS-042 and open the recording of the latest one."</li>
+<li>"Which requirements of the charger have no passing run since the last baseline?"</li>
+<li>"Find the events from the bench device around the time TC-17 failed."</li>
+</ul>
+<p>Runs get there in three ways: an engineer records them, a CI job records them with a <a href="/docs/api-tokens">workspace API token</a>, or the assistant runs a test sequence on a <a href="/nexus/edge">Nexus device</a> and records the verdict with its evidence.</p>
+<p>Plotune does not model unit serial numbers or stations. A run belongs to a test case, a requirement revision and a product. For per-unit production history, a manufacturing test database fits better.</p>
+<h2>On-premises and closed networks</h2>
+<p>Some benches cannot send data to a cloud. TofuPilot documents a self-hosted instance with the same MCP endpoint. Plotune Nexus is an appliance at the bench with its own MCP server, and its documentation has a checklist for a <a href="/docs/nexus/data-handling">closed network with no internet access</a>. The requirement and run history in Plotune RMS is a cloud service.</p>
+<h2>Questions to ask any platform</h2>
+<ul>
+<li>Can the list tool filter by what you actually search for (unit, requirement, date, result)?</li>
+<li>Does a run link to its raw data, and can the agent read that data through the same connection?</li>
+<li>Is the connection read-only by default, and does it apply each person's role?</li>
+<li>Is every change the agent makes recorded with who it acted for?</li>
+<li>Can the agent start a run, and if so, what stops it from doing something the bench cannot take? See <a href="/research/articles/ai-agents-control-test-benches-with-mcp">how AI agents control test benches with MCP</a>.</li>
+</ul>
+<h2>Try it</h2>
+<p>The Free plan includes the connector. <a href="/connect">Connect your assistant</a>, choose Read only, and ask it to list your projects. The <a href="/docs/mcp">connector documentation</a> covers sign-in, access and limits.</p>
+<h2>Sources</h2>
+<ul>
+<li>TofuPilot, <a href="https://www.tofupilot.com/docs/ai/mcp">MCP Server documentation</a>: server address, OAuth sign-in, read and write tools. Read on 20 December 2026.</li>
+<li>Nominal, <a href="https://nominal.io/answers/mcp-for-hardware-test-data">Using MCP to query hardware test data</a>: run search and data group comparison. Read on 20 December 2026.</li>
+<li>Plotune, <a href="/docs/mcp">MCP connector documentation</a>.</li>
+</ul></article></main><footer class="research-footer"><span>(c) 2026 <span translate="no">Plotune</span> <span translate="no">Research</span></span><a href="/research/rss.xml">RSS feed</a><button type="button" class="research-cookie-settings">Cookie settings</button></footer></div></div><section class="Toastify" aria-live="polite" aria-atomic="false" aria-relevant="additions text" aria-label="Notifications Alt+T"></section></div>
+
+
+</body></html>

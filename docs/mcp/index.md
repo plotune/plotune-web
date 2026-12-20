@@ -26,7 +26,7 @@ You only see the tools of products that are turned on in your projects.
 
 ### Claude
 
-Add a custom connector with the URL above, or add Plotune from the connector directory once it is listed there.
+Add Plotune from the [connector directory](https://claude.ai/directory/plotune), or add a custom connector with the URL above.
 
 ### Claude Code
 
@@ -59,6 +59,19 @@ Any client that supports remote MCP servers over HTTP with OAuth sign-in can use
 Start with `plotune_projects_list`. It lists your workspaces, projects, your role and the products of each project.
 
 Every other tool takes `project_id`. You may leave it out only when exactly one of your projects has that product; with several, it is required for reads and changes alike.
+
+## Finding past test runs
+
+| Tool | Finds |
+| --- | --- |
+| test_executions_list | Test runs, filtered by requirement, test case, product, result, method and maturity level. |
+| test_executions_get | One run with its result and evidence. |
+| verification_summary | Each requirement as Verified, Failed or Not Verified. |
+| files_list | Recordings and evidence files of the project, newest first. |
+| events_query | Events of a device or session in a time range. |
+| nexus_list_sessions | Bench sessions of the project. |
+
+A worked example is in [Finding past hardware test runs with an AI agent over MCP](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp).
 
 ## Calling tools from code
 

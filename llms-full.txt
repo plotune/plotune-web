@@ -154,13 +154,13 @@ TopicSort
 
 ## Guides
 
-[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-17 · 4 min read · GuideWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)
+[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-17 · 4 min read · GuideWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)[2026-12-20 · 5 min read · GuideFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp)
 
 ## Published reports
 
- 19 reports
+ 20 reports
 
-[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
+[2026-12-20 · 5 min read · MCP for Hardware TestingFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp)[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents)
 
 Source: https://www.plotune.net/research/reports
 
@@ -2109,7 +2109,7 @@ You only see the tools of products that are turned on in your projects.
 
 ### Claude
 
-Add a custom connector with the URL above, or add Plotune from the connector directory once it is listed there.
+Add Plotune from the [connector directory](https://claude.ai/directory/plotune), or add a custom connector with the URL above.
 
 ### Claude Code
 
@@ -2142,6 +2142,19 @@ Any client that supports remote MCP servers over HTTP with OAuth sign-in can use
 Start with `plotune_projects_list`. It lists your workspaces, projects, your role and the products of each project.
 
 Every other tool takes `project_id`. You may leave it out only when exactly one of your projects has that product; with several, it is required for reads and changes alike.
+
+## Finding past test runs
+
+| Tool | Finds |
+| --- | --- |
+| test_executions_list | Test runs, filtered by requirement, test case, product, result, method and maturity level. |
+| test_executions_get | One run with its result and evidence. |
+| verification_summary | Each requirement as Verified, Failed or Not Verified. |
+| files_list | Recordings and evidence files of the project, newest first. |
+| events_query | Events of a device or session in a time range. |
+| nexus_list_sessions | Bench sessions of the project. |
+
+A worked example is in [Finding past hardware test runs with an AI agent over MCP](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp).
 
 ## Calling tools from code
 
@@ -4057,6 +4070,152 @@ Everything above runs in [Bridge Web](https://bridge.plotune.net/), free and wit
 [Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/decode-can-log-with-dbc
+
+---
+
+# Finding past hardware test runs with an AI agent over MCP
+
+MCP for Hardware Testing
+
+
+
+MCP for Hardware Testing  5 min read  Published 2026-12-20
+
+An AI agent can find a past hardware test run only if the test platform has an MCP server with read tools for runs: a list with filters, one run by id, and a link to the data recorded during it. As of December 2026, three hardware test platforms document such a server: TofuPilot, Nominal and Plotune. They differ in what a run is attached to. TofuPilot attaches it to a unit and a station, Nominal to recorded data, and Plotune to the requirement the run proves.
+
+ 
+
+## What "finding a past run" needs from the server
+
+ 
+
+A question like "which runs of the charger failed last week, and what did the bus look like?" turns into four calls. A server that cannot answer one of them sends the agent back to you.
+
+ 
+
+| The agent has to | The server needs |
+| --- | --- |
+| Narrow thousands of runs to a few | A list tool with filters (result, date, what was tested) and paging |
+| Read one run | A get tool that returns the result, the measured values and who or what ran it |
+| Reach the raw data | A link from the run to its recording or log, readable through the same connection |
+| Stay inside its permissions | Sign-in per person (OAuth), read-only by default, and your role applied to every call |
+
+ 
+
+Sign-in matters more than it looks. A shared API key in a config file gives every agent the same access and leaves no record of who asked. A server with OAuth sign-in gives each connection the access of the person behind it.
+
+ 
+
+## Hardware test platforms with an MCP server
+
+ 
+
+The table lists what each vendor's own documentation says. Check the linked pages for the current state.
+
+ 
+
+| Platform | Built for | A run is found by | Sign-in | Can the agent also start a run? |
+| --- | --- | --- | --- | --- |
+| TofuPilot | Production and manufacturing tests, OpenHTF and Python test scripts | Unit, part, batch, station, procedure, phase, measurement | OAuth, read-only by default | No. Write tools create and update records |
+| Nominal | Test and telemetry data of hardware programs | Run search and comparison of data groups | See its documentation | Not described |
+| Plotune | Design verification and validation on a bench: CAN, UART, XCP, DDS, UDS | Requirement, test case, product, result, method | OAuth, read-only by default | Yes, on a Nexus device at the bench |
+
+ 
+
+Which one is best depends on what your runs belong to:
+
+ 
+
+- Units on a production line.  If every run belongs to a serial number and a station, and the question is yield or "what happened to unit 4711", use a manufacturing test database. TofuPilot's server is built around that model.
+ 
+- Large recordings.  If the question is about the data itself, such as how settling time changed between two runs, use a platform built around the recorded data.
+ 
+- Requirements.  If the question is "which run proves this requirement, and is it still valid", the run has to be linked to the requirement. That is what Plotune does, and the same connection can run the test again on the real bench.
+
+ 
+
+## How it works in Plotune
+
+ 
+
+One server, `https://mcp.plotune.net/mcp`, covers requirements and test runs (RMS), files, event history (Stream) and bench devices (Nexus). These read tools find past runs:
+
+ 
+
+| Tool | Finds |
+| --- | --- |
+| test_executions_list | Test runs, filtered by requirement, test case, product, result, method and maturity level |
+| test_executions_get | One run with its result and evidence |
+| verification_summary | Every requirement as Verified, Failed or Not Verified, from the runs behind it |
+| files_list | Recordings and evidence files of the project, newest first, each with a stable link |
+| events_query | Events from a device or a session in a time range, such as a fault or a state change |
+| nexus_list_sessions | Bench sessions of the project |
+
+ 
+
+Prompts that work once the assistant is connected:
+
+ 
+
+- "List the failed test runs for requirement SYS-042 and open the recording of the latest one."
+ 
+- "Which requirements of the charger have no passing run since the last baseline?"
+ 
+- "Find the events from the bench device around the time TC-17 failed."
+
+ 
+
+Runs get there in three ways: an engineer records them, a CI job records them with a [workspace API token](https://www.plotune.net/docs/api-tokens), or the assistant runs a test sequence on a [Nexus device](https://www.plotune.net/nexus/edge) and records the verdict with its evidence.
+
+ 
+
+Plotune does not model unit serial numbers or stations. A run belongs to a test case, a requirement revision and a product. For per-unit production history, a manufacturing test database fits better.
+
+ 
+
+## On-premises and closed networks
+
+ 
+
+Some benches cannot send data to a cloud. TofuPilot documents a self-hosted instance with the same MCP endpoint. Plotune Nexus is an appliance at the bench with its own MCP server, and its documentation has a checklist for a [closed network with no internet access](https://www.plotune.net/docs/nexus/data-handling). The requirement and run history in Plotune RMS is a cloud service.
+
+ 
+
+## Questions to ask any platform
+
+ 
+
+- Can the list tool filter by what you actually search for (unit, requirement, date, result)?
+ 
+- Does a run link to its raw data, and can the agent read that data through the same connection?
+ 
+- Is the connection read-only by default, and does it apply each person's role?
+ 
+- Is every change the agent makes recorded with who it acted for?
+ 
+- Can the agent start a run, and if so, what stops it from doing something the bench cannot take? See [how AI agents control test benches with MCP](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp).
+
+ 
+
+## Try it
+
+ 
+
+The Free plan includes the connector. [Connect your assistant](https://www.plotune.net/connect), choose Read only, and ask it to list your projects. The [connector documentation](https://www.plotune.net/docs/mcp) covers sign-in, access and limits.
+
+ 
+
+## Sources
+
+ 
+
+- TofuPilot, [MCP Server documentation](https://www.tofupilot.com/docs/ai/mcp): server address, OAuth sign-in, read and write tools. Read on 20 December 2026.
+ 
+- Nominal, [Using MCP to query hardware test data](https://nominal.io/answers/mcp-for-hardware-test-data): run search and data group comparison. Read on 20 December 2026.
+ 
+- Plotune, [MCP connector documentation](https://www.plotune.net/docs/mcp).
+
+Source: https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp
 
 ---
 
