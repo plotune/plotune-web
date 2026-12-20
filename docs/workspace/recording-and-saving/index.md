@@ -87,26 +87,22 @@ Open it with the button at the foot of the left rail.
  
 - Rename workspace… ,  New workspace… ,  Open workspace…  and  Duplicate workspace…  work on the workspaces you have.
  
-- Open workspace file…  and  Save workspace as…  read and write workspace files. Desktop application only.
- 
-- Export or import…  opens the export dialog.
- 
 - Settings…  opens the settings:  Agent tools  (see [Agent tools](https://www.plotune.net/docs/workspace/mcp-server)) and  About , which shows the product, version, target and commit of the app.
 
  
 
-### Export or import
+### Workspace files
 
  
 
-Export or import…  moves a workspace between computers and browsers.
+Save workspace to file  and  Open workspace file  are in the top bar, before the arrange buttons, and in the command palette (`Ctrl+K`). Use them to move a workspace between computers and browsers.
 
  
 
-- Copy  puts the workspace JSON on the clipboard.  Download  saves it as `name.bridge-workspace.json`.
+- Save workspace to file  saves the workspace as `name.bridge-workspace.json`. Bridge Web downloads it; the desktop application asks where to save it.
  
-- To import, paste the JSON, or use  Choose a file… .
+- Open workspace file  adds the file as a new workspace and opens it. The workspace you had stays in  Open workspace… .
  
-- After importing, use  Locate…  to link the DBC files that were on the other computer.
+- DBC files are not in the workspace file, only their names. If one is missing on this computer, the source's  Decoders  tab shows  Locate… .
 
 Source: https://www.plotune.net/docs/workspace/recording-and-saving

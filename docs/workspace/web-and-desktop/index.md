@@ -58,7 +58,6 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 
 | Feature | What it means |
 | --- | --- |
-| Workspace files | Open workspace file… and Save workspace as… in the workspace menu. Workspaces are kept in files on your computer. |
 | Native file dialogs and Recent | Files are opened by path, and the add-source menu lists recent files. A workspace reopens its files from their paths. |
 | Large logs | Logs of several gigabytes open in windows, without the frame limit that the browser has. |
 | PLTX recordings | .pltx files open only in the desktop application. |
@@ -82,7 +81,7 @@ On Windows, the desktop application does not have these yet: serial ports and SL
 | Feature | What it means |
 | --- | --- |
 | No installation | Open the address and start. Updates arrive with the page. |
-| Saved in this browser | Workspaces are kept in the browser's storage. The workspace menu says Saved in this browser. Use Export or import… to move a workspace to another computer. |
+| Saved in this browser | Workspaces are kept in the browser's storage. The workspace menu says Saved in this browser. Use Save workspace to file in the top bar to move a workspace to another computer. |
 | Local network permission | The first time Bridge Web connects to a Bridge on the local network, it explains the browser's permission prompt for local network access. |
 | Reopening videos | A video file is reopened from the browser's remembered file handle, where the browser supports it. |
 | Upload to Plotune | The Recorder can upload each saved file to a project's files in Plotune. See Recorder. |

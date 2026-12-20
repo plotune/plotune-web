@@ -32,11 +32,11 @@ The workspace with a docked Oscilloscope showing vehicle speed and engine speed,
  
 - Source chips.  One chip per source, with its number and colour. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
-- Workspace menu.  Rename, open, duplicate, export and import workspaces.
+- Workspace menu.  Rename, create, open and duplicate workspaces.
 
  
 
-At the right end of the top bar is  Sign in , or your account once you are signed in. While anything sends (a Generator item, tester present, a Route), the top bar also shows  ↑ n sending . To record, add a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel.
+Before the arrange buttons,  Save workspace to file  and  Open workspace file  save the workspace as a file and open one. At the right end of the top bar is  Sign in , or your account once you are signed in. While anything sends (a Generator item, tester present, a Route), the top bar also shows  ↑ n sending . To record, add a [Recorder](https://www.plotune.net/docs/workspace/recorder) panel.
 
  
 
@@ -209,6 +209,7 @@ Press `Ctrl+K`, or click  Search  in the top bar. Type part of a command and pre
 | Add panel: panel name |  |
 | Add panel: extension › panel (when an extension offers panels) |  |
 | Float all panels / Dock all panels |  |
+| Save workspace to file / Open workspace file… |  |
 | Next window / Previous window | Alt+] / Alt+[ |
 | Expand all windows |  |
 | Show or hide sources | Ctrl+B |
