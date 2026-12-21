@@ -90,7 +90,7 @@ Opening a file does not add its signals to any panel. Choose them in the Variabl
 | candump log | .log | SocketCAN candump -l format. Decode with a DBC. |
 | MCAP | .mcap | JSON, ROS 1 and ROS 2 messages. |
 | MDF 4 | .mf4, .mdf | Measurement data files. |
-| PLTX | .pltx | Plotune recordings. Desktop application only. |
+| PLTX | .pltx | Plotune recordings. |
 | Video | .mp4, .m4v, .webm, .mov, .mkv | For the Video panel. The browser must be able to play the codec. |
 
  

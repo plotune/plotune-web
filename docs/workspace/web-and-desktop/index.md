@@ -60,7 +60,6 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 | --- | --- |
 | Native file dialogs and Recent | Files are opened by path, and the add-source menu lists recent files. A workspace reopens its files from their paths. |
 | Large logs | Logs of several gigabytes open in windows, without the frame limit that the browser has. |
-| PLTX recordings | .pltx files open only in the desktop application. |
 | Local CAN interfaces | CAN interface… in the add-source menu also lists SocketCAN interfaces and Vector VN16xx devices. Linux only. |
 | TCP, UDP and DDS | Network → TCP…, UDP… and DDS… in the add-source menu. Linux only. |
 | Extensions from a folder | Extension… → Folder… starts an extension program from its folder. See Extensions and extension panels. |
