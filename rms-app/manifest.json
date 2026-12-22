@@ -66,7 +66,7 @@
     "name": "ui"
   },
   "src/embed.tsx": {
-    "file": "assets/rms-embed-CJfp5Mn-.js",
+    "file": "assets/rms-embed-RaFe0IkQ.js",
     "name": "embed",
     "src": "src/embed.tsx",
     "isEntry": true,
@@ -125,7 +125,7 @@
     ]
   },
   "src/views/Exchange.tsx": {
-    "file": "assets/Exchange-DtE2qWn0.js",
+    "file": "assets/Exchange-B5yt_jy7.js",
     "name": "Exchange",
     "src": "src/views/Exchange.tsx",
     "isDynamicEntry": true,
