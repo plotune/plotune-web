@@ -7468,7 +7468,7 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 
 - Open log files and look at them in panels. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
-- Connect Bridge CAN and Bridge Serial devices on the local network, or through Plotune cloud. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).
+- Connect Bridge CAN and Bridge Serial devices on the local network, or through Plotune cloud, and Bridge I/O devices on the local network. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).
  
 - Read Nexus Edge CAN devices of your Plotune projects, MQTT brokers and WebSocket servers. See [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources).
  
@@ -7960,6 +7960,7 @@ The tabs depend on the kind of source:
 | Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Nexus Edge device | General, Channels, Decoders, Info |
 | Bridge Serial device, serial port | General, Port, Decoder, Info |
+| Bridge I/O device | General, Channels, Info |
 | MQTT | General, Topics, Info |
 | DDS | General, Topics, Decoders, Info |
 | WebSocket | General, Info |
@@ -8311,7 +8312,7 @@ Getting started
 
  
 
-A Bridge device is a source like a file, with its own number and colour. Its channels feed the Trace, the Oscilloscope, the Terminal, Diagnostics and Calibration while a capture runs.
+A Bridge device is a source like a file, with its own number and colour. Its channels feed the Trace, the Oscilloscope, the Terminal, Diagnostics and Calibration while a capture runs. The inputs and outputs of a Bridge I/O are signals in the Variables drawer.
 
  
 
@@ -8330,6 +8331,8 @@ Open  Add source → Bridge device  in the left rail. It offers:
 - CAN device…  for a Bridge CAN.
  
 - Serial device…  for a Bridge Serial.
+ 
+- I/O device…  for a Bridge I/O, on the local network.
  
 - Cloud device…  for a device paired to your Plotune account.
 
@@ -8411,6 +8414,7 @@ Select the device and press `Enter`, or choose  Configure… .
 | --- | --- |
 | Bridge CAN | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Bridge Serial | General, Port, Decoder, Info |
+| Bridge I/O | General, Channels, Info |
 
  
 
@@ -8427,6 +8431,34 @@ Select the device and press `Enter`, or choose  Configure… .
 - Port  (Serial): the serial port settings.
  
 - Decoder  (Serial): the serial decoder that turns bytes into signals.
+ 
+- Channels  (I/O): the live inputs with their settings, and the outputs.  Save on device  keeps the settings when the device restarts.
+
+ 
+
+## Switching the outputs of a Bridge I/O
+
+ 
+
+The outputs are off until you arm them.
+
+ 
+
+- Open the device's configuration window and choose  Channels .
+ 
+- Press  Arm .
+ 
+- Switch a digital output, or enter the value of an analog output and press `Enter`.
+ 
+- Press  Disarm  to switch every output off.
+
+ 
+
+Closing the window does not disarm the outputs. The device's row in Sources shows  Armed  as long as they are. The device switches all outputs off by itself when the page or the connection stops, or when it finds a fault on an output. The reason then stands above the outputs. The workspace never arms the outputs again by itself.
+
+ 
+
+The range of an analog output can only be changed while the outputs are disarmed.
 
  
 
@@ -8478,7 +8510,7 @@ The Add source menu of the left rail: CAN interface, Serial port, Bridge device,
 | --- | --- | --- |
 | CAN interface… | A CAN interface of the computer | Both; SocketCAN and Vector only in the desktop application |
 | Serial port… | A serial port of the computer | Both |
-| Bridge device | A Bridge CAN, Bridge Serial or cloud device | Both |
+| Bridge device | A Bridge CAN, Bridge Serial, Bridge I/O or cloud device | Both |
 | Nexus Edge… | A CAN device of a Nexus Edge, read only | Both |
 | Network → MQTT… | Messages of an MQTT broker | Both |
 | Network → WebSocket… | Messages of a WebSocket server | Both |

@@ -184,6 +184,7 @@ The tabs depend on the kind of source:
 | Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Nexus Edge device | General, Channels, Decoders, Info |
 | Bridge Serial device, serial port | General, Port, Decoder, Info |
+| Bridge I/O device | General, Channels, Info |
 | MQTT | General, Topics, Info |
 | DDS | General, Topics, Decoders, Info |
 | WebSocket | General, Info |

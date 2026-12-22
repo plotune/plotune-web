@@ -32,7 +32,7 @@ Both have the same canvases, panels, drawers, menus and shortcuts, and both open
 
 - Open log files and look at them in panels. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
-- Connect Bridge CAN and Bridge Serial devices on the local network, or through Plotune cloud. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).
+- Connect Bridge CAN and Bridge Serial devices on the local network, or through Plotune cloud, and Bridge I/O devices on the local network. See [Bridge devices](https://www.plotune.net/docs/workspace/bridge-devices).
  
 - Read Nexus Edge CAN devices of your Plotune projects, MQTT brokers and WebSocket servers. See [Interfaces and network sources](https://www.plotune.net/docs/workspace/live-sources).
  

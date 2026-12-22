@@ -28,7 +28,7 @@ The Add source menu of the left rail: CAN interface, Serial port, Bridge device,
 | --- | --- | --- |
 | CAN interface… | A CAN interface of the computer | Both; SocketCAN and Vector only in the desktop application |
 | Serial port… | A serial port of the computer | Both |
-| Bridge device | A Bridge CAN, Bridge Serial or cloud device | Both |
+| Bridge device | A Bridge CAN, Bridge Serial, Bridge I/O or cloud device | Both |
 | Nexus Edge… | A CAN device of a Nexus Edge, read only | Both |
 | Network → MQTT… | Messages of an MQTT broker | Both |
 | Network → WebSocket… | Messages of a WebSocket server | Both |

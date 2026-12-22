@@ -12,7 +12,7 @@ Getting started
 
  
 
-A Bridge device is a source like a file, with its own number and colour. Its channels feed the Trace, the Oscilloscope, the Terminal, Diagnostics and Calibration while a capture runs.
+A Bridge device is a source like a file, with its own number and colour. Its channels feed the Trace, the Oscilloscope, the Terminal, Diagnostics and Calibration while a capture runs. The inputs and outputs of a Bridge I/O are signals in the Variables drawer.
 
  
 
@@ -31,6 +31,8 @@ Open  Add source → Bridge device  in the left rail. It offers:
 - CAN device…  for a Bridge CAN.
  
 - Serial device…  for a Bridge Serial.
+ 
+- I/O device…  for a Bridge I/O, on the local network.
  
 - Cloud device…  for a device paired to your Plotune account.
 
@@ -112,6 +114,7 @@ Select the device and press `Enter`, or choose  Configure… .
 | --- | --- |
 | Bridge CAN | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Bridge Serial | General, Port, Decoder, Info |
+| Bridge I/O | General, Channels, Info |
 
  
 
@@ -128,6 +131,34 @@ Select the device and press `Enter`, or choose  Configure… .
 - Port  (Serial): the serial port settings.
  
 - Decoder  (Serial): the serial decoder that turns bytes into signals.
+ 
+- Channels  (I/O): the live inputs with their settings, and the outputs.  Save on device  keeps the settings when the device restarts.
+
+ 
+
+## Switching the outputs of a Bridge I/O
+
+ 
+
+The outputs are off until you arm them.
+
+ 
+
+- Open the device's configuration window and choose  Channels .
+ 
+- Press  Arm .
+ 
+- Switch a digital output, or enter the value of an analog output and press `Enter`.
+ 
+- Press  Disarm  to switch every output off.
+
+ 
+
+Closing the window does not disarm the outputs. The device's row in Sources shows  Armed  as long as they are. The device switches all outputs off by itself when the page or the connection stops, or when it finds a fault on an output. The reason then stands above the outputs. The workspace never arms the outputs again by itself.
+
+ 
+
+The range of an analog output can only be changed while the outputs are disarmed.
 
  
 
