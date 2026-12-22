@@ -152,7 +152,7 @@ Your role still applies with Full access. If you are a Viewer in all your worksp
 
  
 
-You choose the access when you connect. To change it later, go to  Connected apps  in your workspace on plotune.net.
+You choose the access when you connect. To change it later, open [Apps](https://www.plotune.net/docs/console#apps) in your workspace on plotune.net.
 
  
 

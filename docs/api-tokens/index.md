@@ -10,22 +10,22 @@ Access for scripts and CI jobs that belongs to the workspace, not to a person, w
 
 ## Create a token
 
-- Open a workspace and choose  API tokens . Only the owner creates and revokes tokens; admins see the list.
+- In your workspace, open  Tokens  and choose  New token . Only the owner creates and revokes tokens; admins see the list.
 
-- Name it, choose when it expires (30, 90 or 365 days), tick its permissions and choose all projects or only some.
+- Name it, then choose when it expires (30, 90 or 365 days), its  Projects  (all or only some) and what it  Can do .
 
-- The token is shown once. Store it in your CI secrets or a password manager, never in code.
+- The token is shown once. Copy it and store it in your CI secrets or a password manager, never in code.
 
 - A workspace has at most 10 active tokens.
 
 ## Permissions
 
-Nothing is ticked at first. Deleting is always a separate permission.
+Nothing is chosen at first. Deleting is always a separate permission. Workspace permissions always cover the whole workspace, also when you choose only some projects.
 
 | Permission | What it allows |
 | --- | --- |
 | Workspace: Read | Read the workspace and its projects. |
-| Workspace: Edit projects | Create and rename projects, turn products on and off. |
+| Workspace: Edit projects | Create and rename projects. |
 | Workspace: Delete projects | Delete projects. |
 | RMS: Read | Read requirements, tests, baselines and history. |
 | RMS: Edit requirements | Write requirements, actors, use cases, links, diagrams and baselines; submit for review. |
@@ -78,7 +78,7 @@ RMS records the token as the author of each run. People still review and approve
 
 ## Revoke
 
-In  API tokens , choose  Revoke . Jobs that use the token stop within moments, including product tokens already exchanged.
+In  Tokens , choose  Revoke  beside the token. Jobs that use the token stop within moments, including product tokens already exchanged.
 
 ## Troubleshooting
 
@@ -88,6 +88,5 @@ In  API tokens , choose  Revoke . Jobs that use the token stop within moments, i
 | token_not_allowed | That route is never open to a token, such as members or token management. |
 | permission_missing | The token lacks the permission for that call or project. Create a token that has it. |
 | agent_decision | Approving, rejecting and freezing in RMS stay with people. |
-| service_not_enabled | The product is not turned on for that project. |
 
 Source: https://www.plotune.net/docs/api-tokens

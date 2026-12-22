@@ -12,7 +12,7 @@ Technical documentation describes implementation status and limitations. Researc
 
 ## Requirements, tests and bench data, linked
 
-Two tools in the cloud. Switch them on for the projects that need them.
+Two tools in the cloud, ready in every project.
 
 Requirements and test evidence  · Plotune RMS
 
@@ -82,15 +82,21 @@ Wireless interfaces for CAN, serial, analog and digital I/O, managed from the br
 
 ### Projects2
 
-- ECU bench    RMS  on    Stream  on
+- RMS
 
-- Brake rig    RMS  on    Stream  off
+- Stream
+
+- Nexus
+
+- ECU bench
+
+- Brake rig
 
 - Create a workspace Invite the people you work with and give each a role.
 
 - Add a project One project per product, bench or program.
 
-- Switch on what it needs Requirements and test evidence (RMS), bench event history (Stream), cloud test sessions on your bench (Nexus).
+- Open the tool you need Requirements and test evidence (RMS), bench event history (Stream), cloud test sessions on your bench (Nexus). All are ready in every project.
 
 ## Engineering needs evidence.
 
@@ -100,7 +106,7 @@ Technical studies, benchmark data and the methods behind agentic test and valida
 
 ## Start with a workspace.
 
-Create one, add a project and switch on what it needs. Or tell us what you work on and we will help you begin.
+Create one, add a project and start working. Or tell us what you work on and we will help you begin.
 
 [Create a workspace](https://www.plotune.net/register)[Talk to us](https://www.plotune.net/contact?entry_source=direct)[Read the docs](https://www.plotune.net/docs)
 
@@ -250,19 +256,21 @@ Microsoft Copilot, ChatGPT and Claude. Microsoft Copilot connects through Copilo
 
 [Connect your assistant](https://www.plotune.net/connect)
 
-Open your workspace and choose Invite under People. Enter the person's email address and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
+Open your workspace and choose Invite under People. Enter one or more email addresses and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
 
-What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or revoke it under Connected apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
+[Read about people and roles](https://www.plotune.net/docs/console#people)
+
+What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or disconnect it under Apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
 
 [Read the privacy policy](https://www.plotune.net/privacy)
 
 ## About Plotune
 
-The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it, invite people with roles, and switch on the tools each project needs. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are switched on per project. The Nexus appliance and Bridge are hardware products of their own.
+The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it and invite people with roles. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are ready in every project. The Nexus appliance and Bridge are hardware products of their own.
 
 RMS is the requirements management software in a Plotune workspace. It keeps requirements with revisions, review and approval, traceability links, test cases with recorded evidence, and baselines, and it exchanges requirement sets as ReqIF. AI agents can work in it through MCP, with roles and an audit trail. RMS makes no claim of compliance with any standard.
 
-Open the project in your workspace and switch on the tool it needs: RMS, Stream or Nexus. The tool then appears inside that project, and only the people who have access to the project see it. Switching a tool off again removes it from the project view.
+RMS, Stream and Nexus are ready in every project from the start, so there is nothing to switch on. What a person can do in them follows their role in the workspace.
 
 Both give AI agents the same tools on your real test hardware; they differ in where the work runs. The Nexus appliance sits on your bench and processes and stores data locally. Nexus Edge is a much smaller device on your bench: it shares the USB devices plugged into it and, if you choose, the bench network, with a session that runs in the cloud. You pair the Edge and choose what it shares in your workspace; your AI assistant starts and stops the sessions. The choice is mostly whether you spend on the device or on cloud use.
 
@@ -332,23 +340,23 @@ Microsoft Copilot, ChatGPT and Claude. Microsoft Copilot connects through Copilo
 
 ## How do I add my team?
 
-Open your workspace and choose Invite under People. Enter the person's email address and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
+Open your workspace and choose Invite under People. Enter one or more email addresses and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
 
 ## Where is my data and who can see it?
 
-What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or revoke it under Connected apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
+What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or disconnect it under Apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
 
 ## What is the Plotune workspace?
 
-The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it, invite people with roles, and switch on the tools each project needs. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are switched on per project. The Nexus appliance and Bridge are hardware products of their own.
+The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it and invite people with roles. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are ready in every project. The Nexus appliance and Bridge are hardware products of their own.
 
 ## What is RMS?
 
 RMS is the requirements management software in a Plotune workspace. It keeps requirements with revisions, review and approval, traceability links, test cases with recorded evidence, and baselines, and it exchanges requirement sets as ReqIF. AI agents can work in it through MCP, with roles and an audit trail. RMS makes no claim of compliance with any standard.
 
-## How are tools added to a project?
+## Which tools does a project have?
 
-Open the project in your workspace and switch on the tool it needs: RMS, Stream or Nexus. The tool then appears inside that project, and only the people who have access to the project see it. Switching a tool off again removes it from the project view.
+RMS, Stream and Nexus are ready in every project from the start, so there is nothing to switch on. What a person can do in them follows their role in the workspace.
 
 ## What is the difference between the Nexus appliance and Nexus Edge?
 
@@ -478,13 +486,19 @@ Motor sample selected
 
 ## Part of your workspace.
 
-Stream is switched on per project, next to  RMS , which links requirements to their tests and evidence.  Turn on what the project needs.
+Stream is ready in every project, next to  RMS , which links requirements to their tests and evidence.
 
 [See requirements in RMS](https://www.plotune.net/rms)
 
-- ECU bench    RMS  on    Stream  on
+- RMS
 
-- Battery rig    RMS  off    Stream  on
+- Stream
+
+- Nexus
+
+- ECU bench
+
+- Battery rig
 
 ## See your own events.
 
@@ -722,7 +736,7 @@ A requirement is only as good as the test behind it. Nexus Edge runs that test o
 
 - Create a workspace Free, with no credit card.
 
-- Add a project and switch RMS on One project per product or program.
+- Add a project One project per product or program. RMS is included.
 
 - Write or import requirements In the browser, from a ReqIF file, or with your AI assistant.
 
@@ -744,7 +758,7 @@ Yes. Invite people to the workspace with a role, as many as you need. RMS checks
 
 ## Start with a workspace.
 
-Create one, add a project and switch RMS on for it.
+Create one, add a project and open RMS.
 
 [Create a workspace](https://www.plotune.net/register)[Read the docs](https://www.plotune.net/docs)[Talk to us](https://www.plotune.net/contact?entry_source=direct)
 
@@ -1880,7 +1894,7 @@ The banner asks about two kinds of optional storage, separately. Nothing optiona
 
 - Advertising, only with your consent.  The Google tag stores advertising cookies to measure whether a visit that started from an advertisement led to a message or a sign-up. The LinkedIn Insight Tag is loaded and does the same for LinkedIn campaigns; if you are a LinkedIn member, LinkedIn may link this to your account under its own privacy policy. The Reddit Pixel is loaded and does the same for Reddit campaigns: it sets a Reddit cookie and sends Reddit the page you are viewing, the referring page, your IP address, your browser type and which actions you complete (a page view, a sign-up, a message or a request sent to us), but never the text you enter in a form. If you are a Reddit user, Reddit may link this to your account under its own privacy policy.
 
-Without your consent,  we still count visits, and PostHog stores nothing on your device. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location; when you leave a page, how long you were on it; and whether you started or sent one of our forms, with the choices you made in it, such as the topic, products, country and sector, but never your email address or what you typed; and anonymous counts of how people get started, such as signing up or logging in, creating a workspace or project, switching on RMS and creating the first products, requirements and test cases there or importing a ReqIF file, sent as yes-or-no values and numbers without names, text or record identifiers. We also count how often a link to Bridge Web is followed on a guide or on the Plotune Desk page, with the name of that page. To group the pages of one visit, PostHog's servers compute a value from your IP address and browser that changes every day, so a visit cannot be followed from one day to the next and is not linked to you. Identifiers that an advertisement adds to the page address for its click, such as Google's `gclid`, are removed before anything is sent. Clicks, scrolling and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag and the Reddit Pixel are not loaded.
+Without your consent,  we still count visits, and PostHog stores nothing on your device. PostHog receives the page address, the referring page, your browser type and your IP address, from which it derives an approximate location; when you leave a page, how long you were on it; and whether you started or sent one of our forms, with the choices you made in it, such as the topic, products, country and sector, but never your email address or what you typed; and anonymous counts of how people get started, such as signing up or logging in, creating a workspace or project, and in RMS creating the first products, requirements and test cases or importing a ReqIF file, sent as yes-or-no values and numbers without names, text or record identifiers. We also count how often a link to Bridge Web is followed on a guide or on the Plotune Desk page, with the name of that page. To group the pages of one visit, PostHog's servers compute a value from your IP address and browser that changes every day, so a visit cannot be followed from one day to the next and is not linked to you. Identifiers that an advertisement adds to the page address for its click, such as Google's `gclid`, are removed before anything is sent. Clicks, scrolling and session replays are not recorded. The Google tag stays in its consent-denied mode, where it sets no cookies and sends Google only cookieless signals; the LinkedIn tag and the Reddit Pixel are not loaded.
 
 You can also block or delete cookies in your browser settings.
 
@@ -1919,7 +1933,7 @@ The AI app you connect, and the company that provides it, receive the results of
 
 - Read only or Full access  when you approve. Read only is preselected. Either way your workspace role limits every call.
 
-- Connected apps , on any of your workspace pages: revoke a connection, or make a connection to all your workspaces read-only and allow changes again. A revoked connection stops working within moments; switching to read-only takes effect within 15 minutes.
+- Apps , in the menu of any of your workspaces: disconnect an app, or make a connection to all your workspaces read-only and allow changes again. A disconnected app stops working within moments; switching to read-only takes effect within 15 minutes.
 
 - A workspace Owner or Admin who removes you from a workspace also ends every connection's access to it; deleting a workspace revokes the connections made for it.
 
@@ -2066,6 +2080,14 @@ Each module's page lists its channels, connectors and features, and you manage y
 
 [See what Bridge does](https://www.plotune.net/bridge)
 
+Your account  · Plotune workspace
+
+### Set up a workspace for your team
+
+Create projects, invite people and choose their role, keep files, and see where credits go.
+
+[Read the workspace guide](https://www.plotune.net/docs/console)
+
 Your AI assistant  · Plotune MCP connector
 
 ### Connect your AI assistant
@@ -2122,6 +2144,154 @@ Source: https://www.plotune.net/docs
 
 ---
 
+# Workspaces, projects and people
+
+[← Documentation](https://www.plotune.net/docs)
+
+Your account
+
+
+
+A workspace holds your team's projects, people, files and credits. This page follows its menu.
+
+## Start
+
+- Sign in, enter a name under  Name your workspace  and choose  Create .
+
+- Under  Start with , choose what you want to do first: write requirements (RMS), watch signals (Stream) or run on a bench (Nexus).
+
+- Name your project. It is created and the product opens in it.
+
+If you were invited, sign in or sign up with the invited address. The workspace is already there.
+
+## Workspaces and products
+
+The Workspaces page: the next thing to do at the top, then RMS, Stream and Nexus, the projects of the workspace and the other workspaces.
+
+- The top of the page shows the next thing that waits for you, such as requirements to review.  Later  shows the one after it.
+
+- RMS ,  Stream  and  Nexus  are in every project. Each opens the project you last used in it, in this browser; its name is on the button. To open another project, start from  Projects .
+
+- The Plotune logo at the top of the menu brings you back to this page. On every other page, the workspace's name below the logo opens a list to change workspace or add a  New workspace .
+
+- Search  in the menu finds workspaces and projects by name.
+
+## Projects
+
+Choose a project to see its products, latest files and credits this month. Owners and Admins can:
+
+- Add a project with the plus button beside  Projects . A workspace has up to 20.
+
+- Rename or delete it in the menu beside its name. Deleting cannot be undone.
+
+## People and roles
+
+A role applies to every project of the workspace.
+
+| Role | Can do |
+| --- | --- |
+| Owner | Everything an Admin can. Also creates and revokes tokens, transfers ownership and deletes the workspace. A workspace has one Owner. |
+| Admin | Everything a Member can. Also manages projects, people, spending limits and how long files are kept, renames the workspace and deletes any file. |
+| Member | Works in every project: adds and changes content, uploads files and deletes their own. |
+| Viewer | Reads every project and downloads files. Changes nothing. |
+
+### Invite people
+
+- Open  People  and choose  Invite .
+
+- Enter one or more email addresses, separated by commas or spaces, and one role for all of them.
+
+- Tell them: Plotune sends no invitation email. They join when they sign in, or sign up, with that address.
+
+An address that could not be added stays in the field with the reason. Until someone joins, the list shows  Invited .
+
+Change a role in the list.  Remove  and  Cancel invite  are in the row's menu. Only Owners and Admins do this and see email addresses.
+
+## Files
+
+The Files page: the projects at the left with the storage used, and the folders and files of one project, with two uploads running at the bottom right.
+
+- Choose a project, then  Upload , or drop files on the list. Drag files onto a folder to move them.
+
+- Uploads go on while you use other workspace pages. Keep the tab open: closing or reloading it, or opening another site, ends them.
+
+- If an upload fails, choose  Retry . A large file continues where it stopped.
+
+- Copy link  in a file's menu gives a link that only people of the workspace can open.
+
+- The  Nexus  folder is filled by Nexus sessions. You cannot add files to it or move files out of it.
+
+- A new folder is kept once a file is in it.
+
+The storage used and the plan's limit are below the project list.
+
+### How long files are kept
+
+Files are kept until you delete them. An Owner or Admin can set a time per project: open the menu beside  Upload  and choose  Keep for . The time counts from the day a file was added; after it the file is deleted. RMS evidence and Nexus workspace files are always kept.
+
+## Usage and credits
+
+The Usage page: credits left, used and held, a bar of the credits by product, and the credits of each project with the largest one open.
+
+| You see | What it means |
+| --- | --- |
+| Credits left | What the workspace can still use: the credits of the plan and any added ones, without the held ones. |
+| Used, resets | How much of the plan’s monthly credits is used, and the day they start again. Unused ones do not carry over. |
+| Bought or added | Extra credits. They are used after the monthly ones and can have an end date. |
+| Held | Set aside for work that is running, such as a Nexus session. What the work does not use comes back when it ends. |
+
+- See where credits went by  Project ,  Product ,  Who  or  Location .  Show each use  lists every use. Months and days are in UTC.
+
+- Download log  saves the chosen month as a CSV file, with up to the newest 20,000 uses.
+
+- Rates  lists what each kind of use costs.
+
+- When credits run out, new work waits until the next month or until credits are added.  Buy credits  takes you to our contact form; there is no online payment.
+
+### Spending limits
+
+Owners and Admins can limit the credits a person or an app uses in a day or a month: choose  Add  beside  Spending limits , or a person's limit under  People . Work that would go over the limit does not start. Leave both fields empty to remove it.
+
+Owners and Admins also see a notice on this page when 80% and 95% of the monthly credits are used.
+
+## Apps
+
+Apps  lists the AI apps you connected yourself. Each person sees only their own.
+
+- Choose  Connect app  and copy the address.
+
+- Add it in your AI app and sign in to Plotune. The [connector guide](https://www.plotune.net/docs/mcp) has the steps for each app.
+
+For an app that reaches all your workspaces,  Access  switches between  Read only  and  Full access .  Disconnect  ends any connection; an app that reaches all your workspaces is then disconnected from all of them.
+
+## Tokens
+
+A token gives a script or CI job its own access. The Owner creates it with  New token ; Admins see the list. What a token can do is in [Workspace API tokens](https://www.plotune.net/docs/api-tokens).
+
+## Settings
+
+- Name:  Owners and Admins can change it.
+
+- Plan:   Change plan  takes your choice to our contact form, and we change it. Plans are on the [pricing page](https://www.plotune.net/pricing).
+
+- Owner:  the Owner can transfer the workspace to an Admin or Member and then becomes an Admin. Only the new Owner can undo this.
+
+- Delete workspace:  only the Owner, after deleting its projects.
+
+- Leave workspace:  everyone but the Owner.
+
+## Profile
+
+Open your profile from your initial at the bottom of the menu. You can change your full name, company and password. Your picture comes from Gravatar.
+
+## On a phone
+
+The bar at the bottom has  Projects ,  Files ,  Usage  and  More . The plus button adds files, folders, projects, people, apps and tokens, as far as your role allows. People, apps, tokens, settings and your profile are under  More .
+
+Source: https://www.plotune.net/docs/console
+
+---
+
 # Plotune MCP connector
 
 [← Documentation](https://www.plotune.net/docs)
@@ -2138,7 +2308,7 @@ One MCP server that gives your AI app the tools of Plotune RMS, Stream and Nexus
 https://mcp.plotune.net/mcp
 ```
 
-You only see the tools of products that are turned on in your projects.
+Every project has RMS, Stream and Nexus.
 
 | Product | Tools for |
 | --- | --- |
@@ -2180,7 +2350,7 @@ In ChatGPT and Claude, the connector can open Bridge Web inside the conversation
 
 - A connection lasts up to 90 days; then you sign in again.
 
-- To change or end it, open a workspace and go to  Connected apps : make it read-only, allow changes again, or revoke it.
+- To change or end it, open [Apps](https://www.plotune.net/docs/console#apps) in a workspace: choose  Read only  or  Full access , or  Disconnect .
 
 ## Projects
 
@@ -2237,7 +2407,7 @@ Every tool follows the same rules, so a script, such as one written by the code 
 | project_required | Several projects have that product. Pass one of the listed project_id values. |
 | project_not_found | The id is wrong or not yours. Call plotune_projects_list again. |
 | no_access | You lost access to that project or product. Ask a workspace Owner or Admin. |
-| A tool is missing | The product is not turned on in any of your projects, or the connection is read-only. |
+| A tool is missing | You have no project yet, or the connection is read-only. |
 | unavailable | That product is temporarily down. Retry later; the other products keep working. |
 | 429 | A rate limit was reached. Wait for the Retry-After seconds, then retry. |
 
@@ -2261,22 +2431,22 @@ Access for scripts and CI jobs that belongs to the workspace, not to a person, w
 
 ## Create a token
 
-- Open a workspace and choose  API tokens . Only the owner creates and revokes tokens; admins see the list.
+- In your workspace, open  Tokens  and choose  New token . Only the owner creates and revokes tokens; admins see the list.
 
-- Name it, choose when it expires (30, 90 or 365 days), tick its permissions and choose all projects or only some.
+- Name it, then choose when it expires (30, 90 or 365 days), its  Projects  (all or only some) and what it  Can do .
 
-- The token is shown once. Store it in your CI secrets or a password manager, never in code.
+- The token is shown once. Copy it and store it in your CI secrets or a password manager, never in code.
 
 - A workspace has at most 10 active tokens.
 
 ## Permissions
 
-Nothing is ticked at first. Deleting is always a separate permission.
+Nothing is chosen at first. Deleting is always a separate permission. Workspace permissions always cover the whole workspace, also when you choose only some projects.
 
 | Permission | What it allows |
 | --- | --- |
 | Workspace: Read | Read the workspace and its projects. |
-| Workspace: Edit projects | Create and rename projects, turn products on and off. |
+| Workspace: Edit projects | Create and rename projects. |
 | Workspace: Delete projects | Delete projects. |
 | RMS: Read | Read requirements, tests, baselines and history. |
 | RMS: Edit requirements | Write requirements, actors, use cases, links, diagrams and baselines; submit for review. |
@@ -2329,7 +2499,7 @@ RMS records the token as the author of each run. People still review and approve
 
 ## Revoke
 
-In  API tokens , choose  Revoke . Jobs that use the token stop within moments, including product tokens already exchanged.
+In  Tokens , choose  Revoke  beside the token. Jobs that use the token stop within moments, including product tokens already exchanged.
 
 ## Troubleshooting
 
@@ -2339,7 +2509,6 @@ In  API tokens , choose  Revoke . Jobs that use the token stop within moments, i
 | token_not_allowed | That route is never open to a token, such as members or token management. |
 | permission_missing | The token lacks the permission for that call or project. Create a token that has it. |
 | agent_decision | Approving, rejecting and freezing in RMS stay with people. |
-| service_not_enabled | The product is not turned on for that project. |
 
 Source: https://www.plotune.net/docs/api-tokens
 
@@ -9101,7 +9270,7 @@ Your role still applies with Full access. If you are a Viewer in all your worksp
 
  
 
-You choose the access when you connect. To change it later, go to  Connected apps  in your workspace on plotune.net.
+You choose the access when you connect. To change it later, open [Apps](https://www.plotune.net/docs/console#apps) in your workspace on plotune.net.
 
  
 

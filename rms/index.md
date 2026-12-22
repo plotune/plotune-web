@@ -222,7 +222,7 @@ A requirement is only as good as the test behind it. Nexus Edge runs that test o
 
 - Create a workspace Free, with no credit card.
 
-- Add a project and switch RMS on One project per product or program.
+- Add a project One project per product or program. RMS is included.
 
 - Write or import requirements In the browser, from a ReqIF file, or with your AI assistant.
 
@@ -244,7 +244,7 @@ Yes. Invite people to the workspace with a role, as many as you need. RMS checks
 
 ## Start with a workspace.
 
-Create one, add a project and switch RMS on for it.
+Create one, add a project and open RMS.
 
 [Create a workspace](https://www.plotune.net/register)[Read the docs](https://www.plotune.net/docs)[Talk to us](https://www.plotune.net/contact?entry_source=direct)
 

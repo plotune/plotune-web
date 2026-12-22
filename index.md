@@ -4,7 +4,7 @@
 
 ## Requirements, tests and bench data, linked
 
-Two tools in the cloud. Switch them on for the projects that need them.
+Two tools in the cloud, ready in every project.
 
 Requirements and test evidence  · Plotune RMS
 
@@ -74,15 +74,21 @@ Wireless interfaces for CAN, serial, analog and digital I/O, managed from the br
 
 ### Projects2
 
-- ECU bench    RMS  on    Stream  on
+- RMS
 
-- Brake rig    RMS  on    Stream  off
+- Stream
+
+- Nexus
+
+- ECU bench
+
+- Brake rig
 
 - Create a workspace Invite the people you work with and give each a role.
 
 - Add a project One project per product, bench or program.
 
-- Switch on what it needs Requirements and test evidence (RMS), bench event history (Stream), cloud test sessions on your bench (Nexus).
+- Open the tool you need Requirements and test evidence (RMS), bench event history (Stream), cloud test sessions on your bench (Nexus). All are ready in every project.
 
 ## Engineering needs evidence.
 
@@ -92,7 +98,7 @@ Technical studies, benchmark data and the methods behind agentic test and valida
 
 ## Start with a workspace.
 
-Create one, add a project and switch on what it needs. Or tell us what you work on and we will help you begin.
+Create one, add a project and start working. Or tell us what you work on and we will help you begin.
 
 [Create a workspace](https://www.plotune.net/register)[Talk to us](https://www.plotune.net/contact?entry_source=direct)[Read the docs](https://www.plotune.net/docs)
 

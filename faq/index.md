@@ -22,19 +22,21 @@ Microsoft Copilot, ChatGPT and Claude. Microsoft Copilot connects through Copilo
 
 [Connect your assistant](https://www.plotune.net/connect)
 
-Open your workspace and choose Invite under People. Enter the person's email address and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
+Open your workspace and choose Invite under People. Enter one or more email addresses and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
 
-What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or revoke it under Connected apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
+[Read about people and roles](https://www.plotune.net/docs/console#people)
+
+What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or disconnect it under Apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
 
 [Read the privacy policy](https://www.plotune.net/privacy)
 
 ## About Plotune
 
-The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it, invite people with roles, and switch on the tools each project needs. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are switched on per project. The Nexus appliance and Bridge are hardware products of their own.
+The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it and invite people with roles. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are ready in every project. The Nexus appliance and Bridge are hardware products of their own.
 
 RMS is the requirements management software in a Plotune workspace. It keeps requirements with revisions, review and approval, traceability links, test cases with recorded evidence, and baselines, and it exchanges requirement sets as ReqIF. AI agents can work in it through MCP, with roles and an audit trail. RMS makes no claim of compliance with any standard.
 
-Open the project in your workspace and switch on the tool it needs: RMS, Stream or Nexus. The tool then appears inside that project, and only the people who have access to the project see it. Switching a tool off again removes it from the project view.
+RMS, Stream and Nexus are ready in every project from the start, so there is nothing to switch on. What a person can do in them follows their role in the workspace.
 
 Both give AI agents the same tools on your real test hardware; they differ in where the work runs. The Nexus appliance sits on your bench and processes and stores data locally. Nexus Edge is a much smaller device on your bench: it shares the USB devices plugged into it and, if you choose, the bench network, with a session that runs in the cloud. You pair the Edge and choose what it shares in your workspace; your AI assistant starts and stops the sessions. The choice is mostly whether you spend on the device or on cloud use.
 
@@ -104,23 +106,23 @@ Microsoft Copilot, ChatGPT and Claude. Microsoft Copilot connects through Copilo
 
 ## How do I add my team?
 
-Open your workspace and choose Invite under People. Enter the person's email address and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
+Open your workspace and choose Invite under People. Enter one or more email addresses and a role: an Admin manages projects, tools and people, a Member works in the projects, and a Viewer can only read. Plotune does not send an invitation email, so tell them: they join as soon as they sign in, or sign up, with that address. The Owner role moves only by transferring ownership.
 
 ## Where is my data and who can see it?
 
-What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or revoke it under Connected apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
+What you and your team put into a workspace stays yours. People you add to the workspace work in its projects within their role. An AI assistant you connect works with your account and role, and you can make the connection read-only or disconnect it under Apps. On the Nexus appliance, captures stay on the device by default; in a Nexus Edge session they are kept in the cloud workspace of that session. What we store and who receives it is described in the privacy policy.
 
 ## What is the Plotune workspace?
 
-The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it, invite people with roles, and switch on the tools each project needs. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are switched on per project. The Nexus appliance and Bridge are hardware products of their own.
+The workspace is the place where an engineering team keeps its work in Plotune. You create a workspace, add projects to it and invite people with roles. RMS (requirements), Stream (event history) and Nexus (cloud test sessions through a Nexus Edge on your bench) are ready in every project. The Nexus appliance and Bridge are hardware products of their own.
 
 ## What is RMS?
 
 RMS is the requirements management software in a Plotune workspace. It keeps requirements with revisions, review and approval, traceability links, test cases with recorded evidence, and baselines, and it exchanges requirement sets as ReqIF. AI agents can work in it through MCP, with roles and an audit trail. RMS makes no claim of compliance with any standard.
 
-## How are tools added to a project?
+## Which tools does a project have?
 
-Open the project in your workspace and switch on the tool it needs: RMS, Stream or Nexus. The tool then appears inside that project, and only the people who have access to the project see it. Switching a tool off again removes it from the project view.
+RMS, Stream and Nexus are ready in every project from the start, so there is nothing to switch on. What a person can do in them follows their role in the workspace.
 
 ## What is the difference between the Nexus appliance and Nexus Edge?
 

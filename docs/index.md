@@ -62,6 +62,14 @@ Each module's page lists its channels, connectors and features, and you manage y
 
 [See what Bridge does](https://www.plotune.net/bridge)
 
+Your account  · Plotune workspace
+
+### Set up a workspace for your team
+
+Create projects, invite people and choose their role, keep files, and see where credits go.
+
+[Read the workspace guide](https://www.plotune.net/docs/console)
+
 Your AI assistant  · Plotune MCP connector
 
 ### Connect your AI assistant

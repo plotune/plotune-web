@@ -58,13 +58,19 @@ Motor sample selected
 
 ## Part of your workspace.
 
-Stream is switched on per project, next to  RMS , which links requirements to their tests and evidence.  Turn on what the project needs.
+Stream is ready in every project, next to  RMS , which links requirements to their tests and evidence.
 
 [See requirements in RMS](https://www.plotune.net/rms)
 
-- ECU bench    RMS  on    Stream  on
+- RMS
 
-- Battery rig    RMS  off    Stream  on
+- Stream
+
+- Nexus
+
+- ECU bench
+
+- Battery rig
 
 ## See your own events.
 

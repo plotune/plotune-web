@@ -14,7 +14,7 @@ One MCP server that gives your AI app the tools of Plotune RMS, Stream and Nexus
 https://mcp.plotune.net/mcp
 ```
 
-You only see the tools of products that are turned on in your projects.
+Every project has RMS, Stream and Nexus.
 
 | Product | Tools for |
 | --- | --- |
@@ -56,7 +56,7 @@ In ChatGPT and Claude, the connector can open Bridge Web inside the conversation
 
 - A connection lasts up to 90 days; then you sign in again.
 
-- To change or end it, open a workspace and go to  Connected apps : make it read-only, allow changes again, or revoke it.
+- To change or end it, open [Apps](https://www.plotune.net/docs/console#apps) in a workspace: choose  Read only  or  Full access , or  Disconnect .
 
 ## Projects
 
@@ -113,7 +113,7 @@ Every tool follows the same rules, so a script, such as one written by the code 
 | project_required | Several projects have that product. Pass one of the listed project_id values. |
 | project_not_found | The id is wrong or not yours. Call plotune_projects_list again. |
 | no_access | You lost access to that project or product. Ask a workspace Owner or Admin. |
-| A tool is missing | The product is not turned on in any of your projects, or the connection is read-only. |
+| A tool is missing | You have no project yet, or the connection is read-only. |
 | unavailable | That product is temporarily down. Retry later; the other products keep working. |
 | 429 | A rate limit was reached. Wait for the Retry-After seconds, then retry. |
 
