@@ -117,6 +117,10 @@ An assistant reaches the tools through the browser:
 | oscilloscope_set_running | Freezes a live Oscilloscope, or lets it follow again |
 | recorder_start, recorder_stop | Presses Record or Stop on a Recorder |
 | recorder_last_file | Tells the name and path of a Recorder's last file |
+| list_extension_panels | Lists the extension panels: whether each is open, connected and locked |
+| read_extension_panel | Reads an extension panel: its fields with their limits, displays, buttons and signal zones |
+| set_extension_field | Sets one field of an unlocked extension panel and gives the value now in effect |
+| run_extension_action | Presses one button of an unlocked extension panel |
 | calculation_reference | Gives the calculation language reference |
 | calculation_list, calculation_get | Lists the calculations, or reads one with its code and state |
 | calculation_check | Checks calculation code without saving it |
@@ -125,6 +129,10 @@ An assistant reaches the tools through the browser:
 
  
 
-An assistant works on the workspace as it is open: what it changes, you see at once, and you can undo it as if you had done it. It cannot open files, connect devices, send CAN frames or change calibration.
+An assistant works on the workspace as it is open: what it changes, you see at once, and you can undo it as if you had done it. On an extension panel it has the same limits as a click: a  Locked  panel refuses, and only you can unlock it. A field or button that needs a confirmation asks you in a dialog, and nothing is sent until you answer. An extension's button can move real hardware, so there is no undo for it.
+
+ 
+
+It cannot open files, connect devices, send CAN frames or change calibration.
 
 Source: https://www.plotune.net/docs/workspace/mcp-server

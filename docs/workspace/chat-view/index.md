@@ -125,7 +125,7 @@ The assistant cannot add files from your computer or DBC files, connect devices,
 
  
 
-The tools are the ones in [Agent tools](https://www.plotune.net/docs/workspace/mcp-server), with `view_` before each name. They are always on in the chat; there is no switch to turn on.
+The tools are the ones in [Agent tools](https://www.plotune.net/docs/workspace/mcp-server), with `view_` before each name, except the ones for extension panels. They are always on in the chat; there is no switch to turn on.
 
  
 
