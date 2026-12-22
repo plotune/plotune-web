@@ -6839,6 +6839,22 @@ Async execution is a deliberate choice, not an implementation detail: DAQ operat
 
  
 
+## Files in a cloud session
+
+ 
+
+A cloud session keeps the files in `/workspace` for the next session that uses the same workspace. They are saved every five minutes and when the session stops.
+
+ 
+
+- A workspace can hold up to 64 MB compressed and 512 MB uncompressed.  Move larger recordings out with a download link or a file copy before the session stops.
+ 
+- Links that point outside `/workspace` are not saved.  The rest of the workspace is.
+ 
+- The session tells you when files are not being saved.  A running or stopped session then shows one of these reasons: `workspace_too_large`, `workspace_partly_saved` with the path that was left out, or `workspace_save_failed`.
+
+ 
+
 ## Data classes
 
  
