@@ -75,10 +75,10 @@
     },
     {
       "path": "/desk",
-      "title": "The answer is already in the recording.",
-      "description": "Plotune Desk opens recorded signals in a browser tab with nothing to install: plot them, measure them, calculate on them and add your own panels. Free, also as a desktop application for Windows and Linux.",
+      "title": "Record a bench test. Investigate it later.",
+      "description": "Capture live signals or open test logs in Plotune Desk. Align recordings, calculate new signals and save your analysis setup for the next run.",
       "canonical": "https://www.plotune.net/desk/",
-      "markdown": "# The answer is already in the recording.\n\n[](https://bridge.plotune.net/?demo=e-drive)\n\n- See\n\nPut any signal on a time axis, zoom to the moment and measure it with two cursors.\n\n[Read the docs](https://www.plotune.net/docs/workspace/oscilloscope/)\n\n- Ask\n\nWrite a calculation on top of the recording and get a new signal next to the measured ones.\n\n[Read the docs](https://www.plotune.net/docs/workspace/calculations/)\n\n- Extend\n\nAdd your own panels and sources as extensions when the standard ones are not enough.\n\n[Read the docs](https://www.plotune.net/docs/workspace/extensions/)\n\n## One 80 ms dropout is hidden in the demo.\n\n[Open the demo in your browser](https://bridge.plotune.net/?demo=e-drive)[Download for Windows and Linux](https://www.plotune.net/download)",
+      "markdown": "# Record a bench test. Investigate it later.\n\n- \n\n- \n\n- \n\n-\n\nAn illustration with sample data, not a recording.\n\n## Set it up once. Open the next run.\n\n```\nError = TorqueCommand - Torque\n```\n\n| Signal | Min | Max |\n| --- | --- | --- |\n| TorqueCommand Nm | -104 | 91 |\n| Torque Nm | -104 | 91 |\n| Error Nm | 0.0 | 76.7 |\n\n## Browser or desktop\n\n|  | In the browser | Desktop application |\n| --- | --- | --- |\n| Install | Nothing | Windows and Linux |\n| While recording | Kept in memory, up to a limit | Written to disk as it records |\n| When you stop | Downloads the file | The file is in your recordings folder |\n| Large logs | As much as the browser can hold | Several gigabytes |\n\n## Find the 80 ms yourself.\n\n[Open the demo](https://bridge.plotune.net/?demo=e-drive)[Download for Windows and Linux](https://www.plotune.net/download)",
       "url": "https://www.plotune.net/desk",
       "markdownUrl": "https://www.plotune.net/desk/index.md"
     },

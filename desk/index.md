@@ -1,27 +1,38 @@
-# The answer is already in the recording.
+# Record a bench test. Investigate it later.
 
-[](https://bridge.plotune.net/?demo=e-drive)
+- 
 
-- See
+- 
 
-Put any signal on a time axis, zoom to the moment and measure it with two cursors.
+- 
 
-[Read the docs](https://www.plotune.net/docs/workspace/oscilloscope/)
+-
 
-- Ask
+An illustration with sample data, not a recording.
 
-Write a calculation on top of the recording and get a new signal next to the measured ones.
+## Set it up once. Open the next run.
 
-[Read the docs](https://www.plotune.net/docs/workspace/calculations/)
+```
+Error = TorqueCommand - Torque
+```
 
-- Extend
+| Signal | Min | Max |
+| --- | --- | --- |
+| TorqueCommand Nm | -104 | 91 |
+| Torque Nm | -104 | 91 |
+| Error Nm | 0.0 | 76.7 |
 
-Add your own panels and sources as extensions when the standard ones are not enough.
+## Browser or desktop
 
-[Read the docs](https://www.plotune.net/docs/workspace/extensions/)
+|  | In the browser | Desktop application |
+| --- | --- | --- |
+| Install | Nothing | Windows and Linux |
+| While recording | Kept in memory, up to a limit | Written to disk as it records |
+| When you stop | Downloads the file | The file is in your recordings folder |
+| Large logs | As much as the browser can hold | Several gigabytes |
 
-## One 80 ms dropout is hidden in the demo.
+## Find the 80 ms yourself.
 
-[Open the demo in your browser](https://bridge.plotune.net/?demo=e-drive)[Download for Windows and Linux](https://www.plotune.net/download)
+[Open the demo](https://bridge.plotune.net/?demo=e-drive)[Download for Windows and Linux](https://www.plotune.net/download)
 
 Source: https://www.plotune.net/desk
