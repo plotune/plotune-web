@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-Wy9s6hX0.js";import{S as n}from"./usage-BQU3peg9.js";import{t as r}from"./ConnectedApps-UFALMxoo.js";e();var i=t();function a(){return(0,i.jsx)(n,{section:`apps`,title:`Apps`,children:({workspace:e})=>(0,i.jsx)(r,{workspace:e})})}export{a as default};

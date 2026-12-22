@@ -129,7 +129,7 @@ The right-click menu has more items when they apply:
 
 - Show variables , on an expanded row, opens the Variables drawer at this source.
  
-- Locate… , on a file that is not open, picks the file again.
+- Reopen , on a file that is not open, asks the browser to read the remembered file again.  Locate…  picks the file again.
  
 - Connect  or  Disconnect  ( Start  or  Stop  for an extension the desktop application started), on a device or a live source.
  

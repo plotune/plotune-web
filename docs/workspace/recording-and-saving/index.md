@@ -71,7 +71,7 @@ A workspace holds your canvases, panels and their settings, the list of sources 
 
  
 
-The data itself is not in the workspace. A file source keeps the file's name, and the file must be opened again after a restart. Right-click a closed file in Sources and choose  Locate…  to point to it. In the desktop application, files are reopened from their paths.
+The data itself is not in the workspace. A file source keeps the file's name. In Chrome and Edge, Bridge Web remembers the recordings you opened and opens them again after a reload. After the browser was closed, press  Reopen  on the file in Sources and allow the browser to read it. Other browsers, and Brave unless its File System Access setting is turned on, cannot remember files: right-click a closed file in Sources and choose  Locate…  to point to it. In the desktop application, files are reopened from their paths.
 
  
 
