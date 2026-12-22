@@ -212,7 +212,7 @@ The  Layout  shows one multiplexer value at a time, such as  Page = 1 . Choose a
 
  
 
-Sources decode simple multiplexing (`M` and `mNN`). They do not apply `SG_MUL_VAL_` conditions yet.
+Sources follow the same conditions: a signal has a value only in the frames where its switches match.
 
  
 
