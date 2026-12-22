@@ -161,7 +161,7 @@ Save  (`Ctrl+S`) writes the file to your downloads under its name;  More › Sav
 
  
 
-The editor keeps everything it does not edit: comments, attributes and their definitions, value tables, signal groups, environment variables, and any line it does not understand are written back as they were. A file you open and save without changes says the same thing as before.
+The editor keeps everything it does not edit: value tables, signal groups, environment variables, and any line it does not understand are written back as they were. A file you open and save without changes says the same thing as before.
 
  
 
@@ -173,13 +173,7 @@ The working copy also stays in the browser: reload the page or come back later a
 
  
 
-Be aware of two limits before editing a large production DBC:
-
- 
-
-- Multiplexed signals  (`M` and `mNN`) are shown, with a  Mux  column in the signals table, but their multiplexing cannot be edited yet.
- 
-- Attributes  such as `GenMsgCycleTime` are kept and saved, but not edited.
+Environment variables ,  signal groups  and  relation attributes  (`BA_DEF_REL_`) are kept and saved, but not edited.
 
  
 

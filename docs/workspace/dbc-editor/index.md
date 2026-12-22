@@ -62,7 +62,7 @@ The panel bar shows:
  
 - No errors , or the number of errors (see Errors below).
  
-- Undo  (`Ctrl+Z`),  Open  (`Ctrl+O`),  Save  (`Ctrl+S`) and  More  ( File properties ,  Save as… ). Redo is `Ctrl+Y` or `Ctrl+Shift+Z`.
+- Undo  (`Ctrl+Z`),  Open  (`Ctrl+O`),  Save  (`Ctrl+S`) and  More  ( File properties ,  Attribute definitions ,  Save as… ). Redo is `Ctrl+Y` or `Ctrl+Shift+Z`.
 
  
 
@@ -178,12 +178,72 @@ The right column edits the selected signal:
 | Type | Unsigned, Signed, Float (32 bit) or Double (64 bit). |
 | Factor and Offset | Physical value = raw value × factor + offset. |
 | Min, Max and Unit | The physical range and unit. |
+| + Multiplexing | Makes the signal a switch or a multiplexed signal (see Multiplexed signals below). |
 | Receivers | The nodes that receive the signal. Pick them from the file's nodes; × removes one. |
 | Values | Value descriptions (VAL_), such as 0 Released. + Value adds one; edit its number or text in place, × removes it. |
 
  
 
 A text field keeps its change when you press `Enter` or leave it. A value it cannot take (for example a name with a space) is marked and not kept.
+
+ 
+
+## Multiplexed signals
+
+ 
+
+In a multiplexed message, one signal is the  switch  and its value says which of the other signals are in the frame. Signals for different values can share the same bits.
+
+ 
+
+- Select the signal that carries the value and press  + Multiplexing . The first one in a message becomes the  Switch  (`M`).
+ 
+- Select each signal that is present only for some values and press  + Multiplexing . It becomes  Multiplexed .
+ 
+- Enter its  Mux value : one value (`3`), or ranges and lists (`0-3, 8`).
+
+ 
+
+Multiplexing  changes the kind afterwards, and  None  takes it off. A signal can be both:  Multiplexed switch  (`m3M`). When a message has more than one switch,  Switch  chooses the one the signal depends on. Ranges, nested switches and several switches are saved as `SG_MUL_VAL_`; a simple switch needs only the `M` and `mNN` markers.
+
+ 
+
+The  Layout  shows one multiplexer value at a time, such as  Page = 1 . Choose another in the list beside it, or select a signal to see its value. A signal drawn on bits that are free only for the shown value gets that value.
+
+ 
+
+Sources decode simple multiplexing (`M` and `mNN`). They do not apply `SG_MUL_VAL_` conditions yet.
+
+ 
+
+## Attributes
+
+ 
+
+Attributes hold extra facts, such as the cycle time of a message (`GenMsgCycleTime`). A file first defines an attribute, then sets its value where it differs from the default.
+
+ 
+
+More › Attribute definitions  lists the file's definitions.  + Attribute  adds one.
+
+ 
+
+| Field | What it holds |
+| --- | --- |
+| Name | A DBC name, used once in the file. |
+| Object | What has the attribute: the File, a Node, a Message, a Signal or an Environment variable. It cannot change while values are set. |
+| Type | Integer, Hex, Float, Text or Enum. A type that cannot hold the values already set is not offered. |
+| Min and Max | The range of a number. 0 and 0 is no range. |
+| Values | The choices of an Enum. A choice in use cannot be removed. |
+| Default | The value of every object that does not set its own. |
+
+ 
+
+Delete  removes a definition and every value set for it.
+
+ 
+
+The values are under  Attributes : on a message below its signals, on a signal in the right column, on a node's page, and for the file in  More › File properties . A value in grey is the default.  ×  on a row goes back to the default.
 
  
 
@@ -198,6 +258,8 @@ The editor checks the file after every change:
 - signals that overlap in a message;
  
 - signals that run past the message's DLC;
+ 
+- multiplexed signals without a switch;
  
 - IDs used by more than one message;
  
@@ -223,15 +285,11 @@ The panel bar shows the number of errors. Click it to go to the next error: it s
 
  
 
-Save  (`Ctrl+S`) writes the file under its name. In Bridge Web the file goes to your downloads; the desktop application asks where to save it.  More › Save as…  saves under a new name.  More › File properties  edits the file's version string and its overall comment.
+Save  (`Ctrl+S`) writes the file under its name. In Bridge Web the file goes to your downloads; the desktop application asks where to save it.  More › Save as…  saves under a new name.  More › File properties  edits the file's version string, its overall comment and its attributes.
 
  
 
-Saving keeps what the editor does not edit: comments, attributes and attribute definitions, value tables, signal groups, environment variables and any line it does not understand are written back unchanged.
-
- 
-
-Not editable yet: multiplexing (the `M` and `mNN` markers) and attributes (such as `GenMsgCycleTime`). Both are kept when you save.
+Saving keeps what the editor does not edit: value tables, signal groups, environment variables and their attributes, relation attributes (`BA_DEF_REL_`) and any line it does not understand are written back unchanged.
 
  
 
