@@ -20,7 +20,7 @@ Both are off until you turn them on in  Settings → Agent tools . Open  Setting
 
  
 
-They are different from the Plotune MCP server at `mcp.plotune.net`, which reaches your Plotune projects in the cloud. See [Plotune MCP connector](https://www.plotune.net/docs/mcp) for that one.
+They are different from the Plotune MCP server at `mcp.plotune.net`, which reaches your Plotune projects in the cloud. See [Plotune MCP connector](https://www.plotune.net/docs/mcp) for that one. That connector can also open Bridge Web inside a chat, with the same tools: see [Plotune in ChatGPT and Claude](https://www.plotune.net/docs/workspace/chat-view).
 
  
 

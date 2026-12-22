@@ -45,6 +45,7 @@ Technical documentation describes implementation status and limitations. Researc
 - [Serial decoders](https://www.plotune.net/docs/workspace/serial-decoders/index.md): Turning serial, TCP and UDP bytes into signals: line text, fixed binary frames, NMEA, Modbus RTU, SCPI and JSON.
 - [Extensions and extension panels](https://www.plotune.net/docs/workspace/extensions/index.md): Connecting an extension, its settings, and the panels it shows: lock and trust, signal zones, links and warnings.
 - [Agent tools](https://www.plotune.net/docs/workspace/mcp-server/index.md): Letting an AI assistant work in the workspace: the local MCP server of the desktop application, WebMCP in Bridge Web, and the tools.
+- [Plotune in ChatGPT and Claude](https://www.plotune.net/docs/workspace/chat-view/index.md): Opening Bridge Web inside a chat: how to connect, what the assistant does in the view and what you do, Read only and Full access, saving and limits.
 - [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope/index.md): Signals over time in strips, with cursors, notes, zoom and a value column.
 - [Values](https://www.plotune.net/docs/workspace/values/index.md): Latest value, minimum, maximum, mean and standard deviation of chosen signals.
 - [Recorder](https://www.plotune.net/docs/workspace/recorder/index.md): Live signals or CAN frames recorded to PLTX, CSV, ASC, BLF or candump, saved as a download or to disk, and uploaded to Plotune.

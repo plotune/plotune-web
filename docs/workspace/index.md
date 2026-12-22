@@ -32,6 +32,8 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [Agent tools](https://www.plotune.net/docs/workspace/mcp-server) Letting an AI assistant work in the workspace: the local MCP server of the desktop application, WebMCP in Bridge Web, and the tools.
 
+- [Plotune in ChatGPT and Claude](https://www.plotune.net/docs/workspace/chat-view) Opening Bridge Web inside a chat: how to connect, what the assistant does in the view and what you do, Read only and Full access, saving and limits.
+
 ## Components
 
 - [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope) Signals over time in strips, with cursors, notes, zoom and a value column.

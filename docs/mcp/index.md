@@ -36,11 +36,15 @@ claude mcp add --transport http plotune https://mcp.plotune.net/mcp
 
 ### ChatGPT
 
-In developer mode, add a connector with the URL above.
+Open [Plugins](https://chatgpt.com/plugins) and search for Plotune, or choose the plus button, then  Add custom MCP server , and enter the URL above.
 
 ### Other MCP clients
 
 Any client that supports remote MCP servers over HTTP with OAuth sign-in can use the same URL.
+
+## Work with recordings in the chat
+
+In ChatGPT and Claude, the connector can open Bridge Web inside the conversation, where you and the assistant plot signals, read values and make calculations together. See [Plotune in ChatGPT and Claude](https://www.plotune.net/docs/workspace/chat-view).
 
 ## Sign in and access
 
@@ -91,7 +95,7 @@ Every tool follows the same rules, so a script, such as one written by the code 
 
 - Every tool is marked as read-only, changing data, or destructive. Tools that change data or control test hardware carry those marks, so your AI app can ask you before it runs them.
 
-- A read-only connection is not offered any tool that changes data, and the products refuse changes from it.
+- A read-only connection is not offered any tool that changes data in Plotune, and the products refuse changes from it.
 
 - In RMS, every change made through the connector is recorded in the audit trail as an agent action on your behalf, with the connection that made it.
 
