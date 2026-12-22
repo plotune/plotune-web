@@ -7010,11 +7010,11 @@ A cloud session keeps the files in `/workspace` for the next session that uses t
 
  
 
-- A workspace can hold up to 64 MB compressed and 512 MB uncompressed.  Move larger recordings out with a download link or a file copy before the session stops.
+- A workspace can hold up to 5 GB, within the storage your plan has left.  Move larger recordings out with a download link or a file copy before the session stops.
  
 - Links that point outside `/workspace` are not saved.  The rest of the workspace is.
  
-- The session tells you when files are not being saved.  A running or stopped session then shows one of these reasons: `workspace_too_large`, `workspace_partly_saved` with the path that was left out, or `workspace_save_failed`.
+- The session tells you when files are not being saved.  A running or stopped session then shows one of these reasons: `workspace_too_large`, `workspace_storage_full` when the project has no storage left, `workspace_partly_saved` with the path that was left out, or `workspace_save_failed`.
 
  
 
@@ -7960,7 +7960,8 @@ The tabs depend on the kind of source:
 | Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Nexus Edge device | General, Channels, Decoders, Info |
 | Bridge Serial device, serial port | General, Port, Decoder, Info |
-| MQTT, DDS | General, Topics, Info |
+| MQTT | General, Topics, Info |
+| DDS | General, Topics, Decoders, Info |
 | WebSocket | General, Info |
 | TCP, UDP | General, Decoder, Info |
 | Extension | General, Settings, Info |
@@ -8633,7 +8634,9 @@ DDS…  joins a DDS domain as a reader. Desktop application on Linux.
 
 - On  General , set the  Domain  number.  Interface  is  Automatic  unless the computer has several networks. Add  Peers  when discovery has to reach other hosts directly. Press  Connect .
  
-- On  Topics , the topics the domain advertises are listed with their  Type  and the number of  Writers . Tick  Subscribe  for the topics you want.  Filter topics  narrows the list.
+- On  Topics , the topics the domain advertises are listed with their  Type  and the number of  Writers . Tick  Subscribe  for the topics you want.  Filter topics  narrows the list. ROS 2 topics and types have their ROS 2 names.
+ 
+- A topic marked  No type  comes from a writer that does not send its type, such as ROS 2 Humble. On  Decoders , add the `.msg` or `.idl` files that describe it, together with the files those use. Then tick the topic.
 
  
 
@@ -10523,7 +10526,7 @@ Below it, the status strip shows  Session  and  Security  as this panel requeste
 
  
 
-From a transcript line,  Show in Trace  opens the Trace's ISO-TP view at that message.
+From a transcript line,  Show in Trace  opens the Trace's ISO-TP view at that message. With several Traces on the canvas you choose one; with none, you can add one for that channel.
 
  
 

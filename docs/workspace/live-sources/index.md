@@ -184,7 +184,9 @@ DDS…  joins a DDS domain as a reader. Desktop application on Linux.
 
 - On  General , set the  Domain  number.  Interface  is  Automatic  unless the computer has several networks. Add  Peers  when discovery has to reach other hosts directly. Press  Connect .
  
-- On  Topics , the topics the domain advertises are listed with their  Type  and the number of  Writers . Tick  Subscribe  for the topics you want.  Filter topics  narrows the list.
+- On  Topics , the topics the domain advertises are listed with their  Type  and the number of  Writers . Tick  Subscribe  for the topics you want.  Filter topics  narrows the list. ROS 2 topics and types have their ROS 2 names.
+ 
+- A topic marked  No type  comes from a writer that does not send its type, such as ROS 2 Humble. On  Decoders , add the `.msg` or `.idl` files that describe it, together with the files those use. Then tick the topic.
 
  
 

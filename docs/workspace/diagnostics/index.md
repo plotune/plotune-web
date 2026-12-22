@@ -72,7 +72,7 @@ Below it, the status strip shows  Session  and  Security  as this panel requeste
 
  
 
-From a transcript line,  Show in Trace  opens the Trace's ISO-TP view at that message.
+From a transcript line,  Show in Trace  opens the Trace's ISO-TP view at that message. With several Traces on the canvas you choose one; with none, you can add one for that channel.
 
  
 

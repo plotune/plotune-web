@@ -56,11 +56,11 @@ A cloud session keeps the files in `/workspace` for the next session that uses t
 
  
 
-- A workspace can hold up to 64 MB compressed and 512 MB uncompressed.  Move larger recordings out with a download link or a file copy before the session stops.
+- A workspace can hold up to 5 GB, within the storage your plan has left.  Move larger recordings out with a download link or a file copy before the session stops.
  
 - Links that point outside `/workspace` are not saved.  The rest of the workspace is.
  
-- The session tells you when files are not being saved.  A running or stopped session then shows one of these reasons: `workspace_too_large`, `workspace_partly_saved` with the path that was left out, or `workspace_save_failed`.
+- The session tells you when files are not being saved.  A running or stopped session then shows one of these reasons: `workspace_too_large`, `workspace_storage_full` when the project has no storage left, `workspace_partly_saved` with the path that was left out, or `workspace_save_failed`.
 
  
 
