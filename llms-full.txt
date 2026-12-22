@@ -9702,6 +9702,8 @@ A new Trace shows nothing until you choose what it shows:
 
 - Drag  a CAN log, a device or one of their CAN channels from the Sources drawer onto the Trace.
  
+- Or press the  +  row in the empty Trace and pick a channel, or  All .
+ 
 - Or press  Filter  (`Ctrl+F`) and turn on the channel chips you want. A chip is named after its source and channel, for example `[2] CAN1`.
 
  
@@ -9710,14 +9712,16 @@ A log gives a static Trace: it has no Follow or Pause. Live channels of connecte
 
  
 
-What an empty Trace says:
+While no source has a CAN channel, the  +  row adds one instead.
+
+ 
+
+What an empty Trace says once a channel is on:
 
  
 
 | Message | Meaning |
 | --- | --- |
-| No CAN channels | No open source has a CAN channel. Open a CAN log or add a device. |
-| No channel chosen | There are CAN channels, but none is turned on in this Trace. |
 | No matches | The filter hides every frame. |
 | No frames | The chosen channels have no frames yet. |
 
