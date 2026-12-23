@@ -50,7 +50,9 @@ In ChatGPT and Claude, the connector can open Bridge Web inside the conversation
 
 - The first connection opens a Plotune sign-in. You sign in with your Plotune account; no API key is needed.
 
-- You choose  Read only  (preselected) or  Full access . The choice applies to all your workspaces, including ones you join later.
+- You choose  Read only  (preselected) or  Full access  (preselected when your account has no workspace yet). The choice applies to all your workspaces, including ones you join later.
+
+- If your account has no workspace yet, allowing the connection creates  My workspace  with a  First project .
 
 - Your role in each workspace still limits every call. A Viewer can only read, even with Full access.
 

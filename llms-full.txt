@@ -1888,7 +1888,7 @@ Where we rely on consent you can withdraw it at any time; this does not affect w
 
 The banner asks about two kinds of optional storage, separately. Nothing optional is stored before you choose, your choice is remembered (if you refuse everything, we ask once more after six months), and you can change it at any time: .
 
-- Necessary, always on.  A sign-in cookie (`auth_token`) while you are logged in, your cookie choice, and interface preferences such as the selected workspace, kept in your browser's storage. During a visit we also keep which link or advertisement brought you, in session storage that is cleared when you close the tab.
+- Necessary, always on.  A sign-in cookie (`auth_token`) while you are logged in, your cookie choice, and interface preferences such as the selected workspace, kept in your browser's storage. During a visit we also keep which link or advertisement brought you, in session storage that is cleared when you close the tab. If you create an account while connecting an app such as ChatGPT or Claude, your browser keeps that connection request until you sign in, so that you can return to it after you verify your email address. We do not use it after a day.
 
 - Analytics, only with your consent.  PostHog stores an identifier on your device so that visits can be told apart, records clicks and scrolling, and records session replays: a reconstruction of what happened on the page, in which the fields you type into are masked.
 
@@ -2010,7 +2010,7 @@ Plotune, Aydınlı Mah., 34485 Tuzla/İstanbul, Türkiye. Email: contact@plotune
 
 When we change this notice we publish the new version here with its date. If a change affects how we use data you already gave us, we tell you by email or in the service.
 
-Last updated:  December 3, 2026
+Last updated:  December 23, 2026
 
 Source: https://www.plotune.net/privacy
 
@@ -2344,7 +2344,9 @@ In ChatGPT and Claude, the connector can open Bridge Web inside the conversation
 
 - The first connection opens a Plotune sign-in. You sign in with your Plotune account; no API key is needed.
 
-- You choose  Read only  (preselected) or  Full access . The choice applies to all your workspaces, including ones you join later.
+- You choose  Read only  (preselected) or  Full access  (preselected when your account has no workspace yet). The choice applies to all your workspaces, including ones you join later.
+
+- If your account has no workspace yet, allowing the connection creates  My workspace  with a  First project .
 
 - Your role in each workspace still limits every call. A Viewer can only read, even with Full access.
 
