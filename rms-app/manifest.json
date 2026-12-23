@@ -66,7 +66,7 @@
     "name": "ui"
   },
   "src/embed.tsx": {
-    "file": "assets/rms-embed-Br9TM6Jh.js",
+    "file": "assets/rms-embed-vF1rJHZr.js",
     "name": "embed",
     "src": "src/embed.tsx",
     "isEntry": true,
@@ -169,7 +169,7 @@
     ]
   },
   "style.css": {
-    "file": "assets/rms-embed-B8tv5ymE.css",
+    "file": "assets/rms-embed-k9P6DdOI.css",
     "src": "style.css"
   }
 }
