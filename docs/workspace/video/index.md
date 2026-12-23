@@ -86,6 +86,10 @@ You can also set it from the video's right-click menu in Sources ( Time offset )
 
  
 
+Once they are lined up, link the panels ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)) and the video, plots and map show the same moment.
+
+ 
+
 ## The values overlay
 
  

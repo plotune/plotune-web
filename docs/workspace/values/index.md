@@ -38,6 +38,10 @@ In a narrow panel, each signal takes two lines: the latest value on the first, t
 
  
 
+To read the values at a cursor instead of the latest ones, link the panel to an Oscilloscope, Map or Video ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)). The column is then called  At cursor .
+
+ 
+
 ## Adding signals
 
  

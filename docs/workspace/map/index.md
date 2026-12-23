@@ -66,6 +66,8 @@ The first press on  Map tiles  asks first. You choose  OpenStreetMap  or a  Cust
 
 - Click the track to place the track cursor on the nearest sample, or use  More → Place track cursor . Drag it along the track.
  
+- To move the track cursor together with other panels, link the panels ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)).
+ 
 - Hovering shows the nearest sample: time, latitude, longitude and the colour value.
 
  

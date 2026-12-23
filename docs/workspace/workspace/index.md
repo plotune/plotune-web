@@ -164,6 +164,28 @@ To move between windows, use  Next window  (`Alt+]`) and  Previous window  (`Alt
 
  
 
+## One cursor for several panels
+
+ 
+
+The Oscilloscope, Video, Map and Values panels have a link button ( Shared cursor ) in their title bar. Press it on each panel that should show the same moment.
+
+ 
+
+- Move the cursor in any linked panel, or play the video, and the other linked panels follow. Each source's time offset is used.
+ 
+- The first panel you link brings its time. The next ones take it.
+ 
+- With live data the shared cursor stays at the newest values. Pick an earlier moment and a linked Oscilloscope freezes there. Its  Live  button brings all linked panels back to now.
+ 
+- Press the button again to unlink a panel. The links and the time are saved with the workspace.
+
+ 
+
+Each canvas has its own shared cursor. Panels that you don't link keep their own time.
+
+ 
+
 ## The left rail and its drawers
 
  

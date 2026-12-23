@@ -125,6 +125,10 @@ Right-click a strip for  Axes by unit ,  Each its own axis ,  Split strip by uni
 
  
 
+To move one cursor together with a Map, Video or Values panel, link the panels ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)). The shared cursor has a link sign on its flag.
+
+ 
+
 ## Cursors and zoom with the mouse
 
  
