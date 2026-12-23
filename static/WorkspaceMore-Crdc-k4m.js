@@ -1,1 +1,0 @@
-import{n as e,t}from"./jsx-runtime-Wy9s6hX0.js";import{t as n,v as r}from"./components-CWKC0_2I.js";import{a as i,i as a}from"./ConsoleShell-DHLbt0Xq.js";e();var o=t();function s(){return(0,o.jsx)(n,{to:i(r().workspaceId),state:a(`more`),replace:!0})}export{s as default};
