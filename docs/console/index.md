@@ -1,4 +1,4 @@
-# Workspaces, projects and people
+# Workspace guide
 
 [← Documentation](https://www.plotune.net/docs)
 
@@ -10,11 +10,23 @@ A workspace holds your team's projects, people, files and credits. This page fol
 
 ## Start
 
-- Sign in, enter a name under  Name your workspace  and choose  Create .
+- Sign in, name your  Project  and your  Workspace  and choose  Continue .
 
-- Under  Start with , choose what you want to do first: write requirements (RMS), watch signals (Stream) or run on a bench (Nexus).
+- Choose what you want to do first: write requirements (RMS), watch signals (Stream) or run on a bench (Nexus).
 
-- Name your project. It is created and the product opens in it.
+- The product opens with its first three steps, one at a time.  Later  leaves them, and  Continue  on the Workspaces page brings you back.
+
+What do you want to do first? Three choices: write requirements in RMS, watch signals in Stream or run on a bench in Nexus.
+
+The three steps are:
+
+- RMS : write a requirement, write its test case, send the requirement to review.
+
+- Stream : create a key, send the first event, make a chart of it.
+
+- Nexus : add an Edge, wait until it is online, start the first session with an assistant.
+
+The first step in RMS: a field for the requirement, with Test case and Review as the next steps at the top.
 
 If you were invited, sign in or sign up with the invited address. The workspace is already there.
 
@@ -24,11 +36,25 @@ The Workspaces page: the next thing to do at the top, then RMS, Stream and Nexus
 
 - The top of the page shows the next thing that waits for you, such as requirements to review.  Later  shows the one after it.
 
-- RMS ,  Stream  and  Nexus  are in every project. Each opens the project you last used in it, in this browser; its name is on the button. To open another project, start from  Projects .
+- RMS ,  Stream  and  Nexus  are in every project. Each opens the project you last used in it, in this browser; its name is on the button.
 
-- The Plotune logo at the top of the menu brings you back to this page. On every other page, the workspace's name below the logo opens a list to change workspace or add a  New workspace .
+- The Plotune logo at the top of the menu brings you back to this page.
 
-- Search  in the menu finds workspaces and projects by name.
+## Menu and search
+
+The search window over RMS: the next actions, such as reviewing 3 requirements, then new records and the products of the project.
+
+- In a product, its pages are at the top of the menu, then the other two products. They open in the same project.
+
+- More  holds the rest:  Tokens ,  Settings  and, in a product, its own settings,  Projects ,  People ,  Usage  and  Apps .
+
+- Search , or Ctrl+K (⌘K on a Mac), opens one window for everything: what you can do on this page, its records, other pages, projects and workspaces.
+
+- To change project, open Search and choose  Change project . The same page opens in the other project.
+
+- To change workspace or add a  New workspace , choose the workspace's name below the logo.
+
+- In a list, choose a row to open it beside the list. Its address can be shared with people of the workspace.
 
 ## Projects
 
@@ -37,6 +63,71 @@ Choose a project to see its products, latest files and credits this month. Owner
 - Add a project with the plus button beside  Projects . A workspace has up to 20.
 
 - Rename or delete it in the menu beside its name. Deleting cannot be undone.
+
+## RMS
+
+RMS Home: 24 requirements written, 19 approved, 13 tested and 9 verified, with the work that waits below each step.
+
+| Page | What is there |
+| --- | --- |
+| Home | How many requirements are written, approved, tested and verified, and the work that waits at each step. |
+| Requirements | The list, with quick filters on top. Trace, Flow and Lineage show how requirements connect. |
+| Verification | Test cases, their last result and Record run. |
+| Baselines | Fixed sets of requirements for a release: freeze, compare and export them. |
+| Library | Actors, use cases, documents, elements and diagrams. |
+| More, Settings | Agent connections, ReqIF import and export, the data model and governance. |
+
+- Review  on Home opens the requirements in review one after the other. After  Approve  or  Reject  the next one opens. Owners and Admins approve and freeze.
+
+- To change many at once, choose  More filters  on Requirements, then  Select rows .
+
+- To see one product of the project, open Search and choose it under  Show only .
+
+- Linked  on a requirement or test case shows the session, event or file that a run gave as evidence.
+
+## Stream
+
+Stream Home: the events of the last 24 hours as bars, and the last events, devices, dashboards and webhooks below.
+
+| Page | What is there |
+| --- | --- |
+| Home | The last 24 hours, and the devices, dashboards and webhooks that need a look. |
+| Events | Every event, with search, filters, saved filters and export. |
+| Dashboards | Tiles with charts, notes and saved insights. Choose the dashboard in the title. |
+| Devices | When each device last sent something. Check finds out why one is quiet. |
+| Webhooks | Send chosen events to another address, and see the last deliveries. Viewers do not see this page. |
+| More, Catalog | Descriptions of events and properties, actions and path rules. |
+| More, Settings | The capture key and the events used today and this month. |
+
+### Send events
+
+- In Stream, open  More ,  Settings  and choose  Create key  beside  Capture key . Owners and Admins do this on a computer. The key is shown once.
+
+- Open  Apps , choose  Connect app , then  Stream API . It has the address and examples to copy for curl, Python, C/C++, MATLAB and more.
+
+Replace  makes a new key; devices that still use the old one are refused from then on.
+
+## Nexus
+
+Nexus Home: a map that links each Edge to its devices, the running session and its containers.
+
+| Page | What is there |
+| --- | --- |
+| Home | A map of your Edges, their devices and what runs on them, and what needs a look. |
+| Sessions | Running and ended sessions, named by their start time. |
+| Edges | Each Edge with its interfaces, statistics and configuration. |
+| Containers | What runs now, with its CPU, memory and log. |
+| Images | The container images of the project. |
+
+### Add an Edge
+
+- On the same network as the Edge, open `http://nexus-edge.local` or its network address. The page shows a code.
+
+- In Nexus, choose  Add Edge  and enter the code. Owners and Admins do this.
+
+- The Edge is  Connecting  in the list until it answers.
+
+Your AI assistant starts sessions and containers, see the [connector guide](https://www.plotune.net/docs/mcp) and [Containers in a session](https://www.plotune.net/docs/nexus/containers). Members, Admins and Owners can stop them here. What an Edge shares is under its  Configuration ; Owners and Admins change it.
 
 ## People and roles
 
@@ -63,7 +154,7 @@ Change a role in the list.  Remove  and  Cancel invite  are in the row's menu. O
 
 ## Files
 
-The Files page: the projects at the left with the storage used, and the folders and files of one project, with two uploads running at the bottom right.
+The Files page: the projects at the left with the storage used, and the folders and files of one project.
 
 - Choose a project, then  Upload , or drop files on the list. Drag files onto a folder to move them.
 
@@ -77,7 +168,7 @@ The Files page: the projects at the left with the storage used, and the folders 
 
 - A new folder is kept once a file is in it.
 
-The storage used and the plan's limit are below the project list.
+Recordings are here too, beside the other files of their project. The storage used and the plan's limit are below the project list.
 
 ### How long files are kept
 
@@ -120,7 +211,7 @@ For an app that reaches all your workspaces,  Access  switches between  Read onl
 
 ## Tokens
 
-A token gives a script or CI job its own access. The Owner creates it with  New token ; Admins see the list. What a token can do is in [Workspace API tokens](https://www.plotune.net/docs/api-tokens).
+A token gives a script or CI job its own access. The Owner creates it with  New token , on a computer; Admins see the list. What a token can do is in [Workspace API tokens](https://www.plotune.net/docs/api-tokens).
 
 ## Settings
 
@@ -140,6 +231,24 @@ Open your profile from your initial at the bottom of the menu. You can change yo
 
 ## On a phone
 
-The bar at the bottom has  Projects ,  Files ,  Usage  and  More . The plus button adds files, folders, projects, people, apps and tokens, as far as your role allows. People, apps, tokens, settings and your profile are under  More .
+RMS on a phone: Home with the bar at the bottom, and the plus button opened with the next actions and Search.
+
+- The bar at the bottom is on every page. In a product it has  Home , two of its pages and  More ; elsewhere  Projects ,  Files ,  Usage  and  More .
+
+- The plus button shows what you can do on the page you are on, and Search.
+
+- The product's name at the top changes product or project.
+
+- More  has the other pages, your settings and your profile. Log out is in your profile.
+
+- In a new project, RMS asks you to connect ChatGPT or Claude: it writes the first requirement and you review it.
+
+You can review, approve, record a test result, freeze a baseline, configure an Edge, stop a session and download files. These need a computer:
+
+- RMS: writing and editing requirements and test cases, new library records and releases, exports, Trace, Flow and settings.
+
+- Stream: editing dashboards and webhooks, export, the Catalog and the capture key.
+
+- Workspace: new tokens, new folders, selecting several files and the usage log.
 
 Source: https://www.plotune.net/docs/console

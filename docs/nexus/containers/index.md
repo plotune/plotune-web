@@ -14,7 +14,7 @@ Containers  5 min read  Updated 2026-12-23
 
  
 
-Run your own simulator, plant model or controller as a container in a Nexus session. An agent does the work through [Plotune's MCP server](https://www.plotune.net/docs/mcp), or your own code does it through the same tools. The  Containers  page of the Nexus workspace lists what is running and the images of the project, and can stop a container or remove an image.
+Run your own simulator, plant model or controller as a container in a Nexus session. An agent does the work through [Plotune's MCP server](https://www.plotune.net/docs/mcp), or your own code does it through the same tools. In your workspace, the  Containers  page of Nexus lists what is running and can stop a container, and the  Images  page lists the images of the project and can remove one.
 
  
 

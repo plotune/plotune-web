@@ -1,1 +1,0 @@
-import{t as e}from"./preload-helper-7y9sWmk5.js";var t=`https://rms.plotune.net`,n=`/rms-app/`,r=class extends Error{constructor(e){super(e),this.name=`EmbedLoadError`}},i=null;async function a(){try{i||=e(()=>import(`${n}rms-loader.js`),[]);let{loadRms:t}=await i;return await t(n)}catch(e){throw i=null,new r(`RMS module: ${e?.message||e}`)}}export{t as n,a as r,r as t};

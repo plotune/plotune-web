@@ -24,7 +24,7 @@ Technical documentation describes implementation status and limitations. Researc
 ## Technical documentation
 
 - [Plotune documentation](https://www.plotune.net/docs/index.md): Plotune documentation: connect your AI assistant to Plotune, send events to Stream, the Plotune Nexus reference, the Bridge modules, and the workspace documentation for Bridge Web and the Plotune Desktop Application.
-- [Workspaces, projects and people](https://www.plotune.net/docs/console/index.md): How to use a Plotune workspace: create projects, open RMS, Stream and Nexus, invite people and choose their role, keep files, follow credits, connect apps and change settings.
+- [Workspace guide](https://www.plotune.net/docs/console/index.md): How to use a Plotune workspace: find your way in RMS, Stream and Nexus, create projects, invite people and choose their role, keep files, follow credits, connect apps and work on a phone.
 - [Plotune MCP connector](https://www.plotune.net/docs/mcp/index.md): Connect Claude, ChatGPT or another MCP client to Plotune RMS, Stream and Nexus through one server, https://mcp.plotune.net/mcp: sign-in, access, projects, finding past test runs, safety, limits and troubleshooting.
 - [Workspace API tokens](https://www.plotune.net/docs/api-tokens/index.md): Give a script or CI job its own access to a Plotune workspace: create an API token with chosen permissions and projects, exchange it for RMS, Files or Nexus, and record CI test runs in RMS.
 - [Plotune Nexus Documentation](https://www.plotune.net/docs/nexus/index.md): Technical reference documentation for Plotune Nexus: security model, hardware and protocol compatibility, the MCP tool surface, system architecture, and deployment.

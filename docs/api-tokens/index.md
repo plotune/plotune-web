@@ -10,7 +10,7 @@ Access for scripts and CI jobs that belongs to the workspace, not to a person, w
 
 ## Create a token
 
-- In your workspace, open  Tokens  and choose  New token . Only the owner creates and revokes tokens; admins see the list.
+- In your workspace, open  More ,  Tokens  and choose  New token , on a computer. Only the owner creates and revokes tokens; admins see the list.
 
 - Name it, then choose when it expires (30, 90 or 365 days), its  Projects  (all or only some) and what it  Can do .
 

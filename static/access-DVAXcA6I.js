@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-Wy9s6hX0.js";var n=e(t(),1),r=e=>e===`Owner`||e===`Admin`,i=e=>[`Owner`,`Admin`,`Member`].includes(e),a=e=>e!==`Viewer`,o=(0,n.createContext)(!1);export{i,r as n,a as r,o as t};

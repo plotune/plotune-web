@@ -10,7 +10,9 @@ Requirements and test evidence  · Plotune RMS
 
 ### Write requirements and link them to their tests
 
-RMS runs in the browser and guides you as you go: you start by creating the product you are specifying, and requirements, tests and baselines all live under it. Its page shows each screen.
+RMS runs in the browser. A new project starts with three steps: write a requirement, write its test case and send the requirement to review.
+
+- [Find your way in RMS](https://www.plotune.net/docs/console#rms)
 
 - [Record CI test runs with an API token](https://www.plotune.net/docs/api-tokens)
 
@@ -20,11 +22,13 @@ Bench event history  · Plotune Stream
 
 ### Send events from your bench and search them
 
-Set-up steps are shown in the demo, under API setup: one event over HTTP, with examples for curl, Python, C/C++, MATLAB and more. Your own workspace shows the same steps with your capture key.
+Set-up steps are shown in the demo, under API setup: one event over HTTP, with examples for curl, Python, C/C++, MATLAB and more. Your own workspace has the same examples under Apps, Connect app, Stream API.
+
+- [Find your way in Stream](https://www.plotune.net/docs/console#stream)
 
 - [API setup in the demo](https://www.plotune.net/stream/demo?view=api)
 
-- [API setup in your workspace](https://www.plotune.net/stream/workspace?view=api)
+- [Stream API in your workspace](https://www.plotune.net/stream/workspace?view=api)
 
 [See what Stream does](https://www.plotune.net/stream)
 
@@ -32,7 +36,7 @@ AI access to your bench  · Plotune Nexus
 
 ### Let an AI agent run tests on your hardware
 
-Reference for the appliance: what it supports, how access is bounded, the tools an agent calls, and a quick start. For the smaller [Nexus Edge](https://www.plotune.net/nexus/edge), sessions are run through the connector guide below.
+Reference for the appliance: what it supports, how access is bounded, the tools an agent calls, and a quick start. For the smaller [Nexus Edge](https://www.plotune.net/nexus/edge), see [Nexus in your workspace](https://www.plotune.net/docs/console#nexus); sessions are run through the connector guide below.
 
 - [Quick Start](https://www.plotune.net/docs/nexus/quick-start)
 
@@ -66,7 +70,7 @@ Your account  · Plotune workspace
 
 ### Set up a workspace for your team
 
-Create projects, invite people and choose their role, keep files, and see where credits go.
+Find your way in RMS, Stream and Nexus, create projects, invite people and choose their role, keep files, and see where credits go.
 
 [Read the workspace guide](https://www.plotune.net/docs/console)
 
