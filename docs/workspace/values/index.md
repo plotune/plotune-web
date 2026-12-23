@@ -42,6 +42,10 @@ To read the values at a cursor instead of the latest ones, link the panel to an 
 
  
 
+When the files or live data of its signals have [notes](https://www.plotune.net/docs/workspace/oscilloscope), a  Notes  row on top shows the latest one at or before the cursor, or the last one without a cursor.
+
+ 
+
 ## Adding signals
 
  

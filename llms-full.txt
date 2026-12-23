@@ -8015,6 +8015,7 @@ The gallery offers these panels. Each has its own page:
 | Diagnostics | UDS requests to an ECU |
 | Calibration | XCP calibration with an A2L |
 | Values | Latest, minimum, maximum, mean and standard deviation |
+| Notes | The notes of open files and of live data |
 | Recorder | Recording live signals or CAN frames to a file |
 | Route | Sending live signals, or events, to an extension |
 | XY | One signal against others |
@@ -8068,7 +8069,7 @@ To move between windows, use  Next window  (`Alt+]`) and  Previous window  (`Alt
 
  
 
-The Oscilloscope, Video, Map and Values panels have a link button ( Shared cursor ) in their title bar. Press it on each panel that should show the same moment.
+The Oscilloscope, Video, Map, Values and Notes panels have a link button ( Shared cursor ) in their title bar. Press it on each panel that should show the same moment.
 
  
 
@@ -8194,7 +8195,7 @@ The number tells you where a signal comes from. Panels, the Variables drawer, th
  
 - Numbers, colours and offsets are saved with the workspace.
  
-- Reopening the same file (same name and size) gives it its old number back, so panels that used its signals find them again.
+- Reopening the same file gives it its old number back, so panels that used its signals find them again. Two files with the same name and size are two sources when their contents differ.
  
 - You can change a number on the  General  tab of the source's configuration window. Numbers go up to 999.
 
@@ -8282,6 +8283,8 @@ The right-click menu has more items when they apply:
 - Connect  or  Disconnect  ( Start  or  Stop  for an extension the desktop application started), on a device or a live source.
  
 - Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+ 
+- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. For a CAN log, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
  
 - Remove from set  and  Close , on a file of a log set.
 
@@ -8602,7 +8605,11 @@ Where the file goes:
 
  
 
-A saved recording opens like any other log file. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+Notes you send from the Recorder while it records are in the PLTX file itself. For the other formats, the workspace keeps them for the file. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+
+ 
+
+Open  beside the saved file's name opens the recording, and it opens later like any other log file. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
 
  
 
@@ -8612,7 +8619,8 @@ A saved recording opens like any other log file. See [Sources, files and decoder
 
 | Panel | Export |
 | --- | --- |
-| Oscilloscope | Copy image, and More → Download CSV of the view |
+| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file |
+| Oscilloscope | Copy image, More → Save view as PLTX, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |
 | Diagnostics | More → Copy transcript |
@@ -9793,6 +9801,7 @@ State bars  are thin rows below the strips for signals with two values, or with 
 
 | Group | Items |
 | --- | --- |
+| Top | Save view as PLTX |
 | View | Automatic range (R), Zoom tool (Z) or Pan tool (P), and Span while live with a live signal |
 | Cursors and notes | Sample-wise cursors, Remove all cursors |
 | Layout | Add strip, Equal heights, Legend, Value tags (each signal's value next to the active cursor), B−A column |
@@ -9809,6 +9818,56 @@ Span while live  sets how much time a live view shows: 10 s, 30 s, 1 min or 5 mi
  
 
 Below the plot, the  overview  shows the whole time range with the visible part highlighted. With two or more sources, it has one thin lane per source in its colour, with its time offset written at the start.
+
+ 
+
+## Saving the view
+
+ 
+
+Save view as PLTX  in  More  writes a new file with what you see: the shown signals, calculated ones too, and the notes, over the visible time. It writes every sample in that time, not the drawn line. Hidden signals stay out. Files you opened do not change.
+
+ 
+
+- With more files on the plot, their signals go into one file and keep their time offsets.
+ 
+- With live data, the file holds what is visible when you choose the item. Live goes on.
+ 
+- If samples of the visible time are missing, for example because the page no longer holds them, the signals are listed under  Incomplete  before you save.
+ 
+- A log in BLF, ASC or candump format is saved this way, with the signals its DBC decodes.
+
+ 
+
+## Notes
+
+ 
+
+Add note  (`T`) puts a note at the active cursor. Without a cursor it goes to the mouse, or to now with live data. On a phone,  Add note  is in  More .
+
+ 
+
+Notes are diamonds in the  Notes  lane under the plot, in the colour of their file. The lane is there only while there are notes to show. Point at a diamond, or tap near it, to read the note, edit it or delete it; click to keep the box open. Notes too close together share one diamond with their number beside it: zoom in to separate them.
+
+ 
+
+- A note belongs to the file of the selected signal, or of the first signal when none is selected. With more files on the plot you can choose another in  Source . On a log set, it belongs to the file at that time. It shows in every Oscilloscope that shows this file, and moves with the file when you change its time offset.
+ 
+- With live data, the note belongs to the live data and keeps its clock time.
+ 
+- Notes are saved with the workspace, also while the file is not open. The file itself does not change. To get a file with the notes in it, use  Save as PLTX  ([Sources](https://www.plotune.net/docs/workspace/sources)) or  Save view as PLTX .
+ 
+- A PLTX file can hold notes: they appear when you open it. Notes you edit or delete stay so when you open the file again.
+ 
+- A file takes up to 200 notes of 500 characters each, and so does the live data.
+
+ 
+
+### The Notes panel
+
+ 
+
+The  Notes  panel lists the notes of every open file, and the live ones apart. Click a note to move the shared cursor to its time ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)). To add one, choose the file, write the time and the note, and press `Enter`. A live note gets the time you send it.
 
  
 
@@ -9946,6 +10005,10 @@ To read the values at a cursor instead of the latest ones, link the panel to an 
 
  
 
+When the files or live data of its signals have [notes](https://www.plotune.net/docs/workspace/oscilloscope), a  Notes  row on top shows the latest one at or before the cursor, or the last one without a cursor.
+
+ 
+
 ## Adding signals
 
  
@@ -10006,9 +10069,9 @@ A Recorder panel recording three live signals of the extension Lab bench (speed,
  
 - Add signals  opens the Variables drawer.
  
-- More  has  Remove all signals .
+- More  has  Remove all signals , and  Add Notes  when the Notes row was removed.
  
-- The rows:  one per signal, with its source, its latest value and its unit; or one per CAN channel.
+- The rows:  one per signal, with its source, its latest value and its unit; or one per CAN channel. The last row is  Notes .
 
  
 
@@ -10027,6 +10090,24 @@ While a recording runs, the list of signals and  Configure  are locked.
  
 
 To remove a row, select it and press `Delete`, or right-click it.
+
+ 
+
+## Notes while recording
+
+ 
+
+Type into the  Notes  row and press `Enter`, or the send button. The note gets the time you sent it, and up to 500 characters. It is a live note of the workspace, so you can also send one when nothing records, and it does not matter which Recorder you use:
+
+ 
+
+- PLTX:  every PLTX recording that is running writes the note into its file as you send it, unless its Recorder has no Notes row. Editing or deleting the live note later does not change the file.
+ 
+- CSV, ASC, BLF and candump  files have no place for notes. At  Stop , the workspace keeps the notes you sent during the recording for that file, and shows them when you open it in this workspace. In another workspace, or on another computer, they are not there.
+
+ 
+
+A workspace holds up to 200 live notes. To remove the row, select it and press `Delete`, or right-click it.
 
  
 
@@ -10064,7 +10145,7 @@ BLF is offered only where the browser can compress; otherwise the Recorder write
 
  
 
-After  Stop , the title row shows the file's name; point at it for its size and frame or sample count. If saving failed,  Retry  saves it again. Nothing is opened or plotted by itself: open the file like any log. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+After  Stop , the title row shows the file's name; point at it for its size and frame or sample count.  Open  opens it as a source, with its notes. If saving failed,  Retry  saves it again. Nothing is opened or plotted by itself, and you can open the file later like any log. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
 
  
 
@@ -11576,7 +11657,7 @@ Split with Every set to 10 min: cut lines through both lanes and their Vehicle s
 
  
 
-- PLTX  (the default) writes one file per piece with the signals of every lane, at the lanes' places in time, with their value names (such as 0 Off, 1 On). A CAN log needs a DBC for its signals: a log with none shows  Add DBC  on its lane.
+- PLTX  (the default) writes one file per piece with the signals of every lane, at the lanes' places in time, with their value names (such as 0 Off, 1 On) and the notes in that range. A CAN log needs a DBC for its signals: a log with none shows  Add DBC  on its lane.
  
 - The input's own format  (the second option, named after it, or  Original  when the files differ) cuts each file as it is, record by record: nothing is decoded or rounded, and a CAN log needs no DBC. A piece that covers several files gives one file per lane, each in its own format. The cut file's start time is moved to its first kept record, so it opens at the right clock time.
 

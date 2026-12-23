@@ -115,6 +115,7 @@ The gallery offers these panels. Each has its own page:
 | Diagnostics | UDS requests to an ECU |
 | Calibration | XCP calibration with an A2L |
 | Values | Latest, minimum, maximum, mean and standard deviation |
+| Notes | The notes of open files and of live data |
 | Recorder | Recording live signals or CAN frames to a file |
 | Route | Sending live signals, or events, to an extension |
 | XY | One signal against others |
@@ -168,7 +169,7 @@ To move between windows, use  Next window  (`Alt+]`) and  Previous window  (`Alt
 
  
 
-The Oscilloscope, Video, Map and Values panels have a link button ( Shared cursor ) in their title bar. Press it on each panel that should show the same moment.
+The Oscilloscope, Video, Map, Values and Notes panels have a link button ( Shared cursor ) in their title bar. Press it on each panel that should show the same moment.
 
  
 

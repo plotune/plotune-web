@@ -41,7 +41,11 @@ Where the file goes:
 
  
 
-A saved recording opens like any other log file. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+Notes you send from the Recorder while it records are in the PLTX file itself. For the other formats, the workspace keeps them for the file. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+
+ 
+
+Open  beside the saved file's name opens the recording, and it opens later like any other log file. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
 
  
 
@@ -51,7 +55,8 @@ A saved recording opens like any other log file. See [Sources, files and decoder
 
 | Panel | Export |
 | --- | --- |
-| Oscilloscope | Copy image, and More → Download CSV of the view |
+| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file |
+| Oscilloscope | Copy image, More → Save view as PLTX, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |
 | Diagnostics | More → Copy transcript |

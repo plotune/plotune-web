@@ -70,6 +70,7 @@ State bars  are thin rows below the strips for signals with two values, or with 
 
 | Group | Items |
 | --- | --- |
+| Top | Save view as PLTX |
 | View | Automatic range (R), Zoom tool (Z) or Pan tool (P), and Span while live with a live signal |
 | Cursors and notes | Sample-wise cursors, Remove all cursors |
 | Layout | Add strip, Equal heights, Legend, Value tags (each signal's value next to the active cursor), B−A column |
@@ -86,6 +87,56 @@ Span while live  sets how much time a live view shows: 10 s, 30 s, 1 min or 5 mi
  
 
 Below the plot, the  overview  shows the whole time range with the visible part highlighted. With two or more sources, it has one thin lane per source in its colour, with its time offset written at the start.
+
+ 
+
+## Saving the view
+
+ 
+
+Save view as PLTX  in  More  writes a new file with what you see: the shown signals, calculated ones too, and the notes, over the visible time. It writes every sample in that time, not the drawn line. Hidden signals stay out. Files you opened do not change.
+
+ 
+
+- With more files on the plot, their signals go into one file and keep their time offsets.
+ 
+- With live data, the file holds what is visible when you choose the item. Live goes on.
+ 
+- If samples of the visible time are missing, for example because the page no longer holds them, the signals are listed under  Incomplete  before you save.
+ 
+- A log in BLF, ASC or candump format is saved this way, with the signals its DBC decodes.
+
+ 
+
+## Notes
+
+ 
+
+Add note  (`T`) puts a note at the active cursor. Without a cursor it goes to the mouse, or to now with live data. On a phone,  Add note  is in  More .
+
+ 
+
+Notes are diamonds in the  Notes  lane under the plot, in the colour of their file. The lane is there only while there are notes to show. Point at a diamond, or tap near it, to read the note, edit it or delete it; click to keep the box open. Notes too close together share one diamond with their number beside it: zoom in to separate them.
+
+ 
+
+- A note belongs to the file of the selected signal, or of the first signal when none is selected. With more files on the plot you can choose another in  Source . On a log set, it belongs to the file at that time. It shows in every Oscilloscope that shows this file, and moves with the file when you change its time offset.
+ 
+- With live data, the note belongs to the live data and keeps its clock time.
+ 
+- Notes are saved with the workspace, also while the file is not open. The file itself does not change. To get a file with the notes in it, use  Save as PLTX  ([Sources](https://www.plotune.net/docs/workspace/sources)) or  Save view as PLTX .
+ 
+- A PLTX file can hold notes: they appear when you open it. Notes you edit or delete stay so when you open the file again.
+ 
+- A file takes up to 200 notes of 500 characters each, and so does the live data.
+
+ 
+
+### The Notes panel
+
+ 
+
+The  Notes  panel lists the notes of every open file, and the live ones apart. Click a note to move the shared cursor to its time ([One cursor for several panels](https://www.plotune.net/docs/workspace/workspace)). To add one, choose the file, write the time and the note, and press `Enter`. A live note gets the time you send it.
 
  
 

@@ -46,7 +46,7 @@ The number tells you where a signal comes from. Panels, the Variables drawer, th
  
 - Numbers, colours and offsets are saved with the workspace.
  
-- Reopening the same file (same name and size) gives it its old number back, so panels that used its signals find them again.
+- Reopening the same file gives it its old number back, so panels that used its signals find them again. Two files with the same name and size are two sources when their contents differ.
  
 - You can change a number on the  General  tab of the source's configuration window. Numbers go up to 999.
 
@@ -134,6 +134,8 @@ The right-click menu has more items when they apply:
 - Connect  or  Disconnect  ( Start  or  Stop  for an extension the desktop application started), on a device or a live source.
  
 - Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
+ 
+- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. For a CAN log, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
  
 - Remove from set  and  Close , on a file of a log set.
 

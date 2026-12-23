@@ -108,7 +108,7 @@ Split with Every set to 10 min: cut lines through both lanes and their Vehicle s
 
  
 
-- PLTX  (the default) writes one file per piece with the signals of every lane, at the lanes' places in time, with their value names (such as 0 Off, 1 On). A CAN log needs a DBC for its signals: a log with none shows  Add DBC  on its lane.
+- PLTX  (the default) writes one file per piece with the signals of every lane, at the lanes' places in time, with their value names (such as 0 Off, 1 On) and the notes in that range. A CAN log needs a DBC for its signals: a log with none shows  Add DBC  on its lane.
  
 - The input's own format  (the second option, named after it, or  Original  when the files differ) cuts each file as it is, record by record: nothing is decoded or rounded, and a CAN log needs no DBC. A piece that covers several files gives one file per lane, each in its own format. The cut file's start time is moved to its first kept record, so it opens at the right clock time.
 

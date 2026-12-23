@@ -28,9 +28,9 @@ A Recorder panel recording three live signals of the extension Lab bench (speed,
  
 - Add signals  opens the Variables drawer.
  
-- More  has  Remove all signals .
+- More  has  Remove all signals , and  Add Notes  when the Notes row was removed.
  
-- The rows:  one per signal, with its source, its latest value and its unit; or one per CAN channel.
+- The rows:  one per signal, with its source, its latest value and its unit; or one per CAN channel. The last row is  Notes .
 
  
 
@@ -49,6 +49,24 @@ While a recording runs, the list of signals and  Configure  are locked.
  
 
 To remove a row, select it and press `Delete`, or right-click it.
+
+ 
+
+## Notes while recording
+
+ 
+
+Type into the  Notes  row and press `Enter`, or the send button. The note gets the time you sent it, and up to 500 characters. It is a live note of the workspace, so you can also send one when nothing records, and it does not matter which Recorder you use:
+
+ 
+
+- PLTX:  every PLTX recording that is running writes the note into its file as you send it, unless its Recorder has no Notes row. Editing or deleting the live note later does not change the file.
+ 
+- CSV, ASC, BLF and candump  files have no place for notes. At  Stop , the workspace keeps the notes you sent during the recording for that file, and shows them when you open it in this workspace. In another workspace, or on another computer, they are not there.
+
+ 
+
+A workspace holds up to 200 live notes. To remove the row, select it and press `Delete`, or right-click it.
 
  
 
@@ -86,7 +104,7 @@ BLF is offered only where the browser can compress; otherwise the Recorder write
 
  
 
-After  Stop , the title row shows the file's name; point at it for its size and frame or sample count. If saving failed,  Retry  saves it again. Nothing is opened or plotted by itself: open the file like any log. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+After  Stop , the title row shows the file's name; point at it for its size and frame or sample count.  Open  opens it as a source, with its notes. If saving failed,  Retry  saves it again. Nothing is opened or plotted by itself, and you can open the file later like any log. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
 
  
 
