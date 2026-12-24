@@ -138,7 +138,9 @@ A watch reads one device of an Edge and records each time a condition is met, su
 
 - No contact  means that the Edge does not answer. It goes on watching while it has power, and what it saw appears when it answers again.
 
-- Rearm  is the condition that has to be met before the next occurrence counts.
+- Rearm  is the condition that has to be met before the next occurrence counts.  Hold time  is how long the condition has to be met before it counts, and  Cooldown , which takes the place of Rearm after the first occurrence, the shortest time from one occurrence to the next.
+
+- Not received yet  counts the occurrences that the Edge still has to send.
 
 - A watch and its history are kept for 30 days after its end.
 
