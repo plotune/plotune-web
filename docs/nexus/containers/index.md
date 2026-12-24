@@ -52,10 +52,6 @@ Containers on an Edge have been tested on one x86 machine with Ubuntu 24.04 and 
 
  
 
-A machine added as a target, as opposed to an Edge, runs no containers.
-
- 
-
 ## 1. Prepare the image
 
  
