@@ -2245,7 +2245,7 @@ Stream Home: the events of the last 24 hours as bars, and the last events, devic
 | Events | Every event, with search, filters, saved filters and export. |
 | Dashboards | Tiles with charts, notes and saved insights. Choose the dashboard in the title. |
 | Devices | When each device last sent something. Check finds out why one is quiet. |
-| Webhooks | Send chosen events to another address, and see the last deliveries. Viewers do not see this page. |
+| Webhooks | Send chosen events to another address, and see the last deliveries. Owners and Admins can send a test: it counts as 75 events, with 20 tests a day per project. Viewers do not see this page. |
 | More, Catalog | Descriptions of events and properties, actions and path rules. |
 | More, Settings | The capture key and the events used today and this month. |
 
