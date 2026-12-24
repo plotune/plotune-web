@@ -8235,7 +8235,7 @@ Opening a file does not add its signals to any panel. Choose them in the Variabl
 | candump log | .log | SocketCAN candump -l format. Decode with a DBC. |
 | MCAP | .mcap | JSON, ROS 1 and ROS 2 messages. |
 | MDF 4 | .mf4, .mdf | Measurement data files. |
-| PLTX | .pltx | Plotune recordings. |
+| PLTX | .pltx | Plotune recordings. A file with CAN frames and no signals opens as a CAN log. |
 | Video | .mp4, .m4v, .webm, .mov, .mkv | For the Video panel. The browser must be able to play the codec. |
 
  
@@ -8280,7 +8280,9 @@ The right-click menu has more items when they apply:
  
 - Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
  
-- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. For a CAN log, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
+- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first.
+ 
+- Save as PLTX , on an open BLF, ASC or candump log, writes every CAN and CAN FD data frame with its time, channel, identifier, direction, flags and bytes, and the file's notes. It needs no DBC. PLTX has no place for remote frames, error frames and other log entries:  Not saved  counts them first. The new file opens as a CAN log, with its date and time to better than a microsecond. For the decoded signals, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
  
 - Remove from set  and  Close , on a file of a log set.
 
@@ -8615,7 +8617,7 @@ Open  beside the saved file's name opens the recording, and it opens later like 
 
 | Panel | Export |
 | --- | --- |
-| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file |
+| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file. A CAN log keeps its data frames |
 | Oscilloscope | Copy image, More → Save view as PLTX, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |

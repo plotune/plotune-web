@@ -55,7 +55,7 @@ Open  beside the saved file's name opens the recording, and it opens later like 
 
 | Panel | Export |
 | --- | --- |
-| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file |
+| Sources | Save as PLTX in a file's menu: the whole file with its notes, as a new PLTX file. A CAN log keeps its data frames |
 | Oscilloscope | Copy image, More → Save view as PLTX, and More → Download CSV of the view |
 | Trace | More → Copy selected row |
 | Terminal | More → Copy selection and More → Export text |
