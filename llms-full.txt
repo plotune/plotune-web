@@ -2268,6 +2268,7 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 | Edges | Each Edge with its interfaces, statistics and configuration. |
 | Containers | What runs now, with its CPU, memory and log. |
 | Images | The container images of the project. |
+| More, Watches | The conditions your Edges watch for, and each time one was met. |
 
 ### Add an Edge
 
@@ -2278,6 +2279,18 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 - The Edge is  Connecting  in the list until it answers.
 
 Your AI assistant starts sessions and containers, see the [connector guide](https://www.plotune.net/docs/mcp) and [Containers in a session](https://www.plotune.net/docs/nexus/containers). Members, Admins and Owners can stop them here. What an Edge shares is under its  Configuration ; Owners and Admins change it.
+
+### Watches
+
+A watch reads one device of an Edge and records each time a condition is met, such as a CAN signal above 90 or a serial line that contains `PANIC`. It needs no session. Ask your AI assistant to start one, for example: “Watch the serial adapter on the bench Edge and record every line that contains PANIC.” Members, Admins and Owners can stop it here.
+
+- Up to 4 watches run on an Edge at once and up to 16 in a project. A watch keeps its device until it ends.
+
+- No contact  means that the Edge does not answer. It goes on watching while it has power, and what it saw appears when it answers again.
+
+- Rearm  is the condition that has to be met before the next occurrence counts.
+
+- A watch and its history are kept for 30 days after its end.
 
 ## People and roles
 
