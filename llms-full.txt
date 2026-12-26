@@ -78,6 +78,14 @@ Wireless interfaces for CAN, serial, analog and digital I/O, managed from the br
 
 [See Bridge](https://www.plotune.net/bridge?entry_source=direct)
 
+Plotune Grounded
+
+## AI agents design an engine. Train yours on how.
+
+Linked simulation records, with their raw data.
+
+[Explore the data](https://www.plotune.net/grounded)[Bring your lab](https://www.plotune.net/contact?product=grounded&item=lab)
+
 ## How it works
 
 ### Projects2
@@ -966,6 +974,386 @@ Error = TorqueCommand - Torque
 [Open the demo](https://bridge.plotune.net/?demo=e-drive)[Download for Windows and Linux](https://www.plotune.net/download)
 
 Source: https://www.plotune.net/desk
+
+---
+
+# Every engineering answer has roots. Train on them.
+
+## Single Cylinder Engine 200
+
+A 200 cc engine that AI agents design and check in simulation. It is still growing.
+
+feeds so far
+
+Nearly 3,000
+
+test results, 232 of them failed
+
+846
+
+of raw data
+
+About 200 GB
+
+As of 26 December 2026
+
+## Your lab could be next
+
+Your bench is free 128 hours a week. Let an AI agent work on it within your limits, and sell the data with us.
+
+[Talk about your lab](https://www.plotune.net/contact?product=grounded&item=lab)
+
+## Choose how deep you go
+
+- ### Linked records
+
+Every record as JSONL, as it stands on the day you buy: what was required, what went wrong, what was decided, what changed and how it was checked, with the links between them.
+
+[Ask for an offer for Linked records](https://www.plotune.net/grounded/packages?package=records)
+
+- ### Records and raw data
+
+The same records with the evidence behind them: simulation cases, CAD, firmware and time recordings from simulation.
+
+[Ask for an offer for Records and raw data](https://www.plotune.net/grounded/packages?package=raw)
+
+- ### Yearly subscription
+
+Records and raw data, plus what the agents add through the year, selected for you. Twice a month we meet, and you tell us what you need from it.
+
+[Ask for an offer for Yearly subscription](https://www.plotune.net/grounded/packages?package=yearly)
+
+## Test a model on the same record.
+
+The Grounded Benchmark hides what came next and scores the fix.
+
+[See the benchmark](https://www.plotune.net/grounded/benchmark)
+
+## Questions about the data
+
+Not yet. Our first data set, Single Cylinder Engine 200, comes from simulation; no physical engine has been built or measured. We are now looking for laboratories and customers to do the same on real benches.
+
+Its links. A record points to the requirement it came from, the finding that forced a change, the options that were rejected, and the later record that corrected it. You can follow one problem from the first requirement to the latest check.
+
+We help you use the data: how the records link, what is in the raw files and how to read them. Training the model stays with your team.
+
+## Tell us what your model should learn to do.
+
+We reply with the package that fits.
+
+[Ask for the data](https://www.plotune.net/grounded/packages)
+
+## Does the data come from real hardware?
+
+Not yet. Our first data set, Single Cylinder Engine 200, comes from simulation; no physical engine has been built or measured. We are now looking for laboratories and customers to do the same on real benches.
+
+## What makes a record different from a solved problem?
+
+Its links. A record points to the requirement it came from, the finding that forced a change, the options that were rejected, and the later record that corrected it. You can follow one problem from the first requirement to the latest check.
+
+## Do you help us train our model?
+
+We help you use the data: how the records link, what is in the raw files and how to read them. Training the model stays with your team.
+
+Source: https://www.plotune.net/grounded
+
+---
+
+# Single Cylinder Engine 200, down to its roots.
+
+## Under one cylinder head
+
+As it stood on 26 December 2026: one requirement and the seven records that followed it, newest first.
+
+- Change  Still open
+
+### Oil now flows through the head: 210 to 229 °C.
+
+These are the designer’s own figures, at 3,000 and 3,600 rpm. The independent check is still running.
+
+- Check
+
+### CalculiX repeats the hot head: 415 °C.
+
+The method was right. What went into it was wrong.
+
+- Finding, 26 December
+
+### The fan blades lean the wrong way.
+
+It shows while a 3D flow run is prepared. Later designs had copied the error.
+
+- Change  Rejected
+
+### Seven fins instead of three are not enough.
+
+The designer calculates 247 °C, the independent check 274 °C.
+
+- Correction
+
+### The second agent corrects itself: 414 °C.
+
+It had assumed too much air between the fins.
+
+- Finding, 25 December
+
+### A second agent adds up the heat: 342 °C.
+
+One balance for the whole engine puts about 1,290 W into the head.
+
+- Check, 15 December  Superseded
+
+### The first check says 160 °C. It passes.
+
+It assumes 500 W of heat. The cylinder has a check of its own that assumes 600 W. Nobody adds them up.
+
+- Requirement
+
+### The metal of the cylinder head stays below 230 °C.
+
+One of 49 requirements for the engine.
+
+The drawings are simplified. They do not show the real design.
+
+## Nearly 3,000 feeds so far, and the agents are still working. As of 26 December 2026
+
+- 100  Open.  The first feeds, all about the piston. Free for non-commercial use.  Soon on Hugging Face
+
+- 200  With your email.  The next feeds, once you leave a work email.  Soon on Hugging Face
+
+- The rest  By agreement.  Everything after that, licensed to train commercial models. [Ask for an offer](https://www.plotune.net/grounded/packages)
+
+## Choose how deep you go
+
+- ### Linked records
+
+Every record as JSONL, as it stands on the day you buy: what was required, what went wrong, what was decided, what changed and how it was checked, with the links between them.
+
+[Ask for an offer for Linked records](https://www.plotune.net/grounded/packages?package=records)
+
+- ### Records and raw data
+
+The same records with the evidence behind them: simulation cases, CAD, firmware and time recordings from simulation.
+
+[Ask for an offer for Records and raw data](https://www.plotune.net/grounded/packages?package=raw)
+
+- ### Yearly subscription
+
+Records and raw data, plus what the agents add through the year, selected for you. Twice a month we meet, and you tell us what you need from it.
+
+[Ask for an offer for Yearly subscription](https://www.plotune.net/grounded/packages?package=yearly)
+
+## Questions about Single Cylinder Engine 200
+
+No. No physical engine has been built or measured. The agents work in simulation: CalculiX for strength and heat, OpenFOAM for flow, Cantera for combustion, ngspice for circuits, and programs they wrote themselves. We are looking for laboratories and customers to do the same on real benches.
+
+One linked record of work on the engine, with what it came from and what followed. A feed can hold several steps, so the training file has more lines than there are feeds.
+
+No, and it is not meant to be. The agents always look for the next improvement, and what passes today can open again tomorrow. The earlier results stay in the record.
+
+No agent verifies its own design. A second agent checks it with its own model, or says that it used a copy. Most of the deciding numbers still come from programs the agents wrote, and only some of those have been compared with an established solver. Test results name their tools.
+
+No. The open records are for non-commercial use. Commercial training is part of an agreement: tell us which package fits and how you plan to use it.
+
+## Take Single Cylinder Engine 200 the way that fits.
+
+Records only, with raw data, or a yearly subscription.
+
+[Ask for the data](https://www.plotune.net/grounded/packages)
+
+## Was this measured on a real engine?
+
+No. No physical engine has been built or measured. The agents work in simulation: CalculiX for strength and heat, OpenFOAM for flow, Cantera for combustion, ngspice for circuits, and programs they wrote themselves. We are looking for laboratories and customers to do the same on real benches.
+
+## What is one feed?
+
+One linked record of work on the engine, with what it came from and what followed. A feed can hold several steps, so the training file has more lines than there are feeds.
+
+## Is the engine finished?
+
+No, and it is not meant to be. The agents always look for the next improvement, and what passes today can open again tomorrow. The earlier results stay in the record.
+
+## How are the results checked?
+
+No agent verifies its own design. A second agent checks it with its own model, or says that it used a copy. Most of the deciding numbers still come from programs the agents wrote, and only some of those have been compared with an established solver. Test results name their tools.
+
+## Can we train a commercial model on the open records?
+
+No. The open records are for non-commercial use. Commercial training is part of an agreement: tell us which package fits and how you plan to use it.
+
+Source: https://www.plotune.net/grounded/single-cylinder-engine-200
+
+---
+
+# Your model takes over. We know what came next.
+
+## Two tasks, then hidden checks
+
+- ### Find the fault
+
+The model gets the project as it stood that day. Something in it is wrong, and nobody says what.
+
+- ### Fix it
+
+It hands in working files, not a description. Depending on the case: STEP geometry, C code, A2L or HEX calibration, or PLTX recordings.
+
+- ### Then the hidden checks
+
+The code has to build, the files have to be valid, and the numbers have to hold in calculation and simulation. Where a case asks for reasons, another model may score the explanation.
+
+## Five steps, each one deeper
+
+A model has to reach the threshold of one step to start the next.
+
+- ### One fault
+
+A short, direct repair.
+
+- ### Across parts
+
+The cause and the fix can sit in different places: geometry, code or calibration.
+
+- ### A new version
+
+The design moves on. What worked before must still work.
+
+- ### Conflicting requirements
+
+Two demands cannot both hold. The model has to notice.
+
+- ### The long run
+
+80 cases are planned, as of 26 December 2026, to see whether its judgement holds over a larger set and later faults become fewer.
+
+## What the score rewards
+
+The future is taken out
+
+Cases are drawn from 163 faults that the record later corrected, as of 26 December 2026. Later versions, and every pointer to them, are taken out before the model starts.
+
+More than one fix counts
+
+A part that collides can get a new shape or a new control. Both are right if the rest of the engine still works.
+
+Obeying is not enough
+
+A tolerance that is too loose, or two limits that clash, should be questioned. That is scored too.
+
+## Results go to Plotune Research.
+
+There are none yet. The full report of each campaign will be there, with a summary here.
+
+[Open Plotune Research](https://www.plotune.net/research)
+
+## Questions about the benchmark
+
+No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
+
+From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements.
+
+The first cases come from records that have not been released. The next benchmark uses new records.
+
+Tell us which model it is and how it works with files and tools. We agree on the scope with you first.
+
+## See where your model stops.
+
+Run it on the benchmark, or train it on the data.
+
+[Ask to run your model](https://www.plotune.net/contact?product=grounded&item=benchmark)[See the data sets](https://www.plotune.net/grounded#data-sets)
+
+## Is this the benchmark that is on Plotune Research today?
+
+No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
+
+## Where do the right answers come from?
+
+From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements.
+
+## Can a model have seen the cases before?
+
+The first cases come from records that have not been released. The next benchmark uses new records.
+
+## Can we run our own model?
+
+Tell us which model it is and how it works with files and tools. We agree on the scope with you first.
+
+Source: https://www.plotune.net/grounded/benchmark
+
+---
+
+# License the data for your models.
+
+Package  Linked records 
+
+- Every record as JSONL
+
+- The links between the records
+
+- Help with using the data
+
+   Records and raw data 
+
+- Everything in Linked records
+
+- Simulation cases, CAD and firmware
+
+- Time recordings from simulation
+
+   Yearly subscription 
+
+- Everything in Records and raw data
+
+- New data through the year, selected for you
+
+- Two meetings a month
+
+   Not sure yet Tell us what you train, and we suggest a package. 
+
+## Ask for an offer
+
+No package chosen yet. We suggest one.
+
+Work emailWhat should your model learn to do?
+
+We reply within 1 business day and use your email only for that. [Privacy](https://www.plotune.net/privacy)
+
+## From request to offer
+
+- ### You send the request
+
+The package, and what your model should learn to do.
+
+- ### We agree on the scope
+
+Which records and raw data, and how you plan to use them.
+
+- ### You get an offer
+
+The price, the licence and how the data reaches you.
+
+## Before you ask
+
+Yes. All three packages are licensed for training commercial models. The terms are part of the offer.
+
+Simulated. No physical engine has been built or measured. The records name the tools behind the test results.
+
+We help you use the data: how the records link, what is in the raw files and how to read them. Training the model stays with your team.
+
+Something else? [Make data with your lab](https://www.plotune.net/contact?product=grounded&item=lab) or [run your model on the benchmark](https://www.plotune.net/contact?product=grounded&item=benchmark).
+
+## Can we train commercial models on it?
+
+Yes. All three packages are licensed for training commercial models. The terms are part of the offer.
+
+## Is the data real or simulated?
+
+Simulated. No physical engine has been built or measured. The records name the tools behind the test results.
+
+## What help do we get?
+
+We help you use the data: how the records link, what is in the raw files and how to read them. Training the model stays with your team.
+
+Source: https://www.plotune.net/grounded/packages
 
 ---
 

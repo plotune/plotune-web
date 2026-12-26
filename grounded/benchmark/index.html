@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="en"><head><style>:root {
+  --toastify-color-light: #fff;
+  --toastify-color-dark: #121212;
+  --toastify-color-info: #3498db;
+  --toastify-color-success: #07bc0c;
+  --toastify-color-warning: #f1c40f;
+  --toastify-color-error: hsl(6, 78%, 57%);
+  --toastify-color-transparent: rgba(255, 255, 255, 0.7);
+
+  --toastify-icon-color-info: var(--toastify-color-info);
+  --toastify-icon-color-success: var(--toastify-color-success);
+  --toastify-icon-color-warning: var(--toastify-color-warning);
+  --toastify-icon-color-error: var(--toastify-color-error);
+
+  --toastify-container-width: fit-content;
+  --toastify-toast-width: 320px;
+  --toastify-toast-offset: 16px;
+  --toastify-toast-top: max(var(--toastify-toast-offset), env(safe-area-inset-top));
+  --toastify-toast-right: max(var(--toastify-toast-offset), env(safe-area-inset-right));
+  --toastify-toast-left: max(var(--toastify-toast-offset), env(safe-area-inset-left));
+  --toastify-toast-bottom: max(var(--toastify-toast-offset), env(safe-area-inset-bottom));
+  --toastify-toast-background: #fff;
+  --toastify-toast-padding: 14px;
+  --toastify-toast-min-height: 64px;
+  --toastify-toast-max-height: 800px;
+  --toastify-toast-bd-radius: 6px;
+  --toastify-toast-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  --toastify-font-family: sans-serif;
+  --toastify-z-index: 9999;
+  --toastify-text-color-light: #757575;
+  --toastify-text-color-dark: #fff;
+
+  /* Used only for colored theme */
+  --toastify-text-color-info: #fff;
+  --toastify-text-color-success: #fff;
+  --toastify-text-color-warning: #fff;
+  --toastify-text-color-error: #fff;
+
+  --toastify-spinner-color: #616161;
+  --toastify-spinner-color-empty-area: #e0e0e0;
+  --toastify-color-progress-light: linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55);
+  --toastify-color-progress-dark: #bb86fc;
+  --toastify-color-progress-info: var(--toastify-color-info);
+  --toastify-color-progress-success: var(--toastify-color-success);
+  --toastify-color-progress-warning: var(--toastify-color-warning);
+  --toastify-color-progress-error: var(--toastify-color-error);
+  /* used to control the opacity of the progress trail */
+  --toastify-color-progress-bgo: 0.2;
+}
+
+.Toastify__toast-container {
+  z-index: var(--toastify-z-index);
+  -webkit-transform: translate3d(0, 0, var(--toastify-z-index));
+  position: fixed;
+  width: var(--toastify-container-width);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.Toastify__toast-container--top-left {
+  top: var(--toastify-toast-top);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--top-center {
+  top: var(--toastify-toast-top);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--top-right {
+  top: var(--toastify-toast-top);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+.Toastify__toast-container--bottom-left {
+  bottom: var(--toastify-toast-bottom);
+  left: var(--toastify-toast-left);
+}
+.Toastify__toast-container--bottom-center {
+  bottom: var(--toastify-toast-bottom);
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+.Toastify__toast-container--bottom-right {
+  bottom: var(--toastify-toast-bottom);
+  right: var(--toastify-toast-right);
+  align-items: end;
+}
+
+.Toastify__toast {
+  --y: 0px;
+  position: relative;
+  touch-action: none;
+  width: var(--toastify-toast-width);
+  min-height: var(--toastify-toast-min-height);
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: var(--toastify-toast-padding);
+  border-radius: var(--toastify-toast-bd-radius);
+  box-shadow: var(--toastify-toast-shadow);
+  max-height: var(--toastify-toast-max-height);
+  font-family: var(--toastify-font-family);
+  /* webkit only issue #791 */
+  z-index: 0;
+  /* inner swag */
+  display: flex;
+  flex: 1 auto;
+  align-items: center;
+  word-break: break-word;
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container {
+    width: 100vw;
+    left: env(safe-area-inset-left);
+    margin: 0;
+  }
+  .Toastify__toast-container--top-left,
+  .Toastify__toast-container--top-center,
+  .Toastify__toast-container--top-right {
+    top: env(safe-area-inset-top);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--bottom-left,
+  .Toastify__toast-container--bottom-center,
+  .Toastify__toast-container--bottom-right {
+    bottom: env(safe-area-inset-bottom);
+    transform: translateX(0);
+  }
+  .Toastify__toast-container--rtl {
+    right: env(safe-area-inset-right);
+    left: initial;
+  }
+  .Toastify__toast {
+    --toastify-toast-width: 100%;
+    margin-bottom: 0;
+    border-radius: 0;
+  }
+}
+
+.Toastify__toast-container[data-stacked='true'] {
+  width: var(--toastify-toast-width);
+}
+
+@media only screen and (max-width: 480px) {
+  .Toastify__toast-container[data-stacked='true'] {
+    width: 100vw;
+  }
+}
+
+.Toastify__toast--stacked {
+  position: absolute;
+  width: 100%;
+  transform: translate3d(0, var(--y), 0) scale(var(--s));
+  transition: transform 0.3s;
+}
+
+.Toastify__toast--stacked[data-collapsed] .Toastify__toast-body,
+.Toastify__toast--stacked[data-collapsed] .Toastify__close-button {
+  transition: opacity 0.1s;
+}
+
+.Toastify__toast--stacked[data-collapsed='false'] {
+  overflow: visible;
+}
+
+.Toastify__toast--stacked[data-collapsed='true']:not(:last-child) > * {
+  opacity: 0;
+}
+
+.Toastify__toast--stacked:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: calc(var(--g) * 1px);
+  bottom: 100%;
+}
+
+.Toastify__toast--stacked[data-pos='top'] {
+  top: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'] {
+  bottom: 0;
+}
+
+.Toastify__toast--stacked[data-pos='bot'].Toastify__toast--stacked:before {
+  transform-origin: top;
+}
+
+.Toastify__toast--stacked[data-pos='top'].Toastify__toast--stacked:before {
+  transform-origin: bottom;
+}
+
+.Toastify__toast--stacked:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  transform: scaleY(3);
+  z-index: -1;
+}
+
+.Toastify__toast--rtl {
+  direction: rtl;
+}
+
+.Toastify__toast--close-on-click {
+  cursor: pointer;
+}
+
+.Toastify__toast-icon {
+  margin-inline-end: 10px;
+  width: 22px;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.Toastify--animate {
+  animation-fill-mode: both;
+  animation-duration: 0.5s;
+}
+
+.Toastify--animate-icon {
+  animation-fill-mode: both;
+  animation-duration: 0.3s;
+}
+
+.Toastify__toast-theme--dark {
+  background: var(--toastify-color-dark);
+  color: var(--toastify-text-color-dark);
+}
+
+.Toastify__toast-theme--light {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--auto {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--default {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--info {
+  color: var(--toastify-text-color-info);
+  background: var(--toastify-color-info);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--success {
+  color: var(--toastify-text-color-success);
+  background: var(--toastify-color-success);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--warning {
+  color: var(--toastify-text-color-warning);
+  background: var(--toastify-color-warning);
+}
+
+.Toastify__toast-theme--colored.Toastify__toast--error {
+  color: var(--toastify-text-color-error);
+  background: var(--toastify-color-error);
+}
+
+.Toastify__progress-bar-theme--light {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar-theme--dark {
+  background: var(--toastify-color-progress-dark);
+}
+
+.Toastify__progress-bar-theme--auto {
+  background: var(--toastify-color-progress-light);
+}
+
+.Toastify__progress-bar--info {
+  background: var(--toastify-color-progress-info);
+}
+
+.Toastify__progress-bar--success {
+  background: var(--toastify-color-progress-success);
+}
+
+.Toastify__progress-bar--warning {
+  background: var(--toastify-color-progress-warning);
+}
+
+.Toastify__progress-bar--error {
+  background: var(--toastify-color-progress-error);
+}
+
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--info,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--success,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--warning,
+.Toastify__progress-bar-theme--colored.Toastify__progress-bar--error {
+  background: var(--toastify-color-transparent);
+}
+
+.Toastify__close-button {
+  color: #fff;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: transparent;
+  outline: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.Toastify__toast--rtl .Toastify__close-button {
+  left: 6px;
+  right: unset;
+}
+
+.Toastify__close-button--light {
+  color: #000;
+  opacity: 0.3;
+}
+
+.Toastify__close-button--auto {
+  color: #000;
+  opacity: 0.3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .Toastify__toast-theme--auto {
+    background: var(--toastify-color-dark);
+    color: var(--toastify-text-color-dark);
+  }
+
+  .Toastify__progress-bar-theme--auto {
+    background: var(--toastify-color-progress-dark);
+  }
+
+  .Toastify__close-button--auto {
+    color: #fff;
+    opacity: 0.7;
+  }
+}
+
+.Toastify__close-button > svg {
+  fill: currentColor;
+  height: 16px;
+  width: 14px;
+}
+
+.Toastify__close-button:hover,
+.Toastify__close-button:focus {
+  opacity: 1;
+}
+
+@keyframes Toastify__trackProgress {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.Toastify__progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: left;
+}
+
+.Toastify__progress-bar--animated {
+  animation: Toastify__trackProgress linear 1 forwards;
+}
+
+.Toastify__progress-bar--controlled {
+  transition: transform 0.2s;
+}
+
+.Toastify__progress-bar--rtl {
+  right: 0;
+  left: initial;
+  transform-origin: right;
+  border-bottom-left-radius: initial;
+}
+
+.Toastify__progress-bar--wrp {
+  position: absolute;
+  overflow: hidden;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  border-bottom-left-radius: var(--toastify-toast-bd-radius);
+  border-bottom-right-radius: var(--toastify-toast-bd-radius);
+}
+
+.Toastify__progress-bar--wrp[data-hidden='true'] {
+  opacity: 0;
+}
+
+.Toastify__progress-bar--bg {
+  opacity: var(--toastify-color-progress-bgo);
+  width: 100%;
+  height: 100%;
+}
+
+.Toastify__spinner {
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 100%;
+  border-color: var(--toastify-spinner-color-empty-area);
+  border-right-color: var(--toastify-spinner-color);
+  animation: Toastify__spin 0.65s linear infinite;
+}
+
+@keyframes Toastify__bounceInRight {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(-25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(-5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutRight {
+  20% {
+    opacity: 1;
+    transform: translate3d(-20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInLeft {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(-3000px, 0, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(25px, 0, 0);
+  }
+  75% {
+    transform: translate3d(-10px, 0, 0);
+  }
+  90% {
+    transform: translate3d(5px, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutLeft {
+  20% {
+    opacity: 1;
+    transform: translate3d(20px, var(--y), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(-2000px, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__bounceInUp {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(0, 3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0);
+  }
+  75% {
+    transform: translate3d(0, 10px, 0);
+  }
+  90% {
+    transform: translate3d(0, -5px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes Toastify__bounceOutUp {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -2000px, 0);
+  }
+}
+
+@keyframes Toastify__bounceInDown {
+  from,
+  60%,
+  75%,
+  90%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, 25px, 0);
+  }
+  75% {
+    transform: translate3d(0, -10px, 0);
+  }
+  90% {
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes Toastify__bounceOutDown {
+  20% {
+    transform: translate3d(0, calc(var(--y) - 10px), 0);
+  }
+  40%,
+  45% {
+    opacity: 1;
+    transform: translate3d(0, calc(var(--y) + 20px), 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 2000px, 0);
+  }
+}
+
+.Toastify__bounce-enter--top-left,
+.Toastify__bounce-enter--bottom-left {
+  animation-name: Toastify__bounceInLeft;
+}
+
+.Toastify__bounce-enter--top-right,
+.Toastify__bounce-enter--bottom-right {
+  animation-name: Toastify__bounceInRight;
+}
+
+.Toastify__bounce-enter--top-center {
+  animation-name: Toastify__bounceInDown;
+}
+
+.Toastify__bounce-enter--bottom-center {
+  animation-name: Toastify__bounceInUp;
+}
+
+.Toastify__bounce-exit--top-left,
+.Toastify__bounce-exit--bottom-left {
+  animation-name: Toastify__bounceOutLeft;
+}
+
+.Toastify__bounce-exit--top-right,
+.Toastify__bounce-exit--bottom-right {
+  animation-name: Toastify__bounceOutRight;
+}
+
+.Toastify__bounce-exit--top-center {
+  animation-name: Toastify__bounceOutUp;
+}
+
+.Toastify__bounce-exit--bottom-center {
+  animation-name: Toastify__bounceOutDown;
+}
+
+@keyframes Toastify__zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes Toastify__zoomOut {
+  from {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+    transform: translate3d(0, var(--y), 0) scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.Toastify__zoom-enter {
+  animation-name: Toastify__zoomIn;
+}
+
+.Toastify__zoom-exit {
+  animation-name: Toastify__zoomOut;
+}
+
+@keyframes Toastify__flipIn {
+  from {
+    transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(1, 0, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+@keyframes Toastify__flipOut {
+  from {
+    transform: translate3d(0, var(--y), 0) perspective(400px);
+  }
+  30% {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, -20deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0) perspective(400px) rotate3d(1, 0, 0, 90deg);
+    opacity: 0;
+  }
+}
+
+.Toastify__flip-enter {
+  animation-name: Toastify__flipIn;
+}
+
+.Toastify__flip-exit {
+  animation-name: Toastify__flipOut;
+}
+
+@keyframes Toastify__slideInRight {
+  from {
+    transform: translate3d(110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInLeft {
+  from {
+    transform: translate3d(-110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInUp {
+  from {
+    transform: translate3d(0, 110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideInDown {
+  from {
+    transform: translate3d(0, -110%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutRight {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutLeft {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(-110%, var(--y), 0);
+  }
+}
+
+@keyframes Toastify__slideOutDown {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, 500px, 0);
+  }
+}
+
+@keyframes Toastify__slideOutUp {
+  from {
+    transform: translate3d(0, var(--y), 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(0, -500px, 0);
+  }
+}
+
+.Toastify__slide-enter--top-left,
+.Toastify__slide-enter--bottom-left {
+  animation-name: Toastify__slideInLeft;
+}
+
+.Toastify__slide-enter--top-right,
+.Toastify__slide-enter--bottom-right {
+  animation-name: Toastify__slideInRight;
+}
+
+.Toastify__slide-enter--top-center {
+  animation-name: Toastify__slideInDown;
+}
+
+.Toastify__slide-enter--bottom-center {
+  animation-name: Toastify__slideInUp;
+}
+
+.Toastify__slide-exit--top-left,
+.Toastify__slide-exit--bottom-left {
+  animation-name: Toastify__slideOutLeft;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-right,
+.Toastify__slide-exit--bottom-right {
+  animation-name: Toastify__slideOutRight;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--top-center {
+  animation-name: Toastify__slideOutUp;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+.Toastify__slide-exit--bottom-center {
+  animation-name: Toastify__slideOutDown;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+@keyframes Toastify__spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Single Page Apps for GitHub Pages: restore the real path after the 404.html redirect. -->
+  <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&');
+        }).join('?');
+        window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+      }
+    }(window.location));
+  </script>
+
+  <!--
+    Per-route <title>, description, canonical, and og:title/description/url are
+    supplied at runtime by react-helmet-async (see src/components/Seo.jsx), so
+    they are intentionally NOT duplicated here. This file keeps only the global,
+    non-varying tags plus a homepage-default title fallback for non-JS crawlers.
+  -->
+  
+  <meta name="keywords" content="Plotune, engineering workspace, requirements management, RMS, event history, Plotune Stream, Plotune Nexus, Plotune Bridge, test automation, MCP">
+  <meta name="author" content="Plotune">
+  <meta name="theme-color" content="#F7F6F2">
+
+  <!-- Open Graph (global, non-varying) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plotune">
+  <meta property="og:image" content="https://www.plotune.net/logo512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <!-- Twitter (global, non-varying) -->
+  <!-- "summary": the only shared image is the square 512x512 logo (a large card needs a wide image). -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://www.plotune.net/logo512.png">
+
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/logo192.png">
+  <link rel="describedby" href="https://www.plotune.net/llms.txt" type="text/markdown">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="Plotune Research" href="https://www.plotune.net/research/rss.xml">
+
+  <!-- Cookie consent (src/consent.js, banner in src/components/CookieConsent.jsx). The choice is
+       kept in localStorage "plotune_consent" as {"v":2,"analytics":bool,"ads":bool}; keep the key and
+       version here in step with src/consent.js (any other version counts as no choice). Google Consent
+       Mode v2 starts denied; analytics_storage follows "analytics", the three ad signals follow "ads",
+       and the LinkedIn Insight Tag and the Reddit Pixel are loaded only when "ads" is true. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.__plotuneConsent = null;
+    try {
+      var storedConsent = JSON.parse(window.localStorage.getItem('plotune_consent'));
+      if (storedConsent && storedConsent.v === 2 && typeof storedConsent.analytics === 'boolean' && typeof storedConsent.ads === 'boolean') {
+        window.__plotuneConsent = { analytics: storedConsent.analytics, ads: storedConsent.ads };
+      }
+    } catch (e) { /* storage blocked: treated as no choice yet */ }
+    // Consent Mode v2 defaults, before the Google tag's config runs.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('set', 'ads_data_redaction', true);
+    if (window.__plotuneConsent && (window.__plotuneConsent.analytics || window.__plotuneConsent.ads)) {
+      var adsState = window.__plotuneConsent.ads ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: adsState, ad_user_data: adsState, ad_personalization: adsState, analytics_storage: window.__plotuneConsent.analytics ? 'granted' : 'denied' });
+    }
+  </script>
+
+  <!-- Google tag (gtag.js) for Google Ads conversion tracking (AW-18495931723). The conversions
+       themselves are fired from React, see src/utils/googleAds.js. -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-18495931723"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'AW-18495931723');
+  </script>
+
+  <!-- LinkedIn Insight Tag: loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.lintrk does not exist, so LinkedIn
+       conversion calls are no-ops. -->
+  <script type="text/javascript">
+    _linkedin_partner_id = "10933481";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    window.plotuneLoadLinkedIn = function () {
+      if (window.__plotuneLinkedInLoaded) return;
+      window.__plotuneLinkedInLoaded = true;
+      (function (l) {
+        if (!l) {
+          window.lintrk = function (a, b) { window.lintrk.q.push([a, b]); };
+          window.lintrk.q = [];
+        }
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+      }(window.lintrk));
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadLinkedIn();
+  </script>
+
+  <!-- Reddit Pixel (a2_jrdf1on93rem): loaded only after the visitor allows advertising cookies (now, from a
+       remembered choice, or later by src/consent.js). Until then window.rdt does not exist, so Reddit
+       conversion calls (src/utils/reddit.js) are no-ops. PageVisit is sent here for the first page and by
+       src/components/RedditPageVisit.jsx for later route changes. -->
+  <script>
+    window.plotuneLoadReddit = function () {
+      if (window.__plotuneRedditLoaded) return;
+      window.__plotuneRedditLoaded = true;
+      !function (w, d) {
+        if (!w.rdt) {
+          var p = w.rdt = function () { p.sendEvent ? p.sendEvent.apply(p, arguments) : p.callQueue.push(arguments); };
+          p.callQueue = [];
+          var t = d.createElement("script");
+          t.src = "https://www.redditstatic.com/ads/pixel.js";
+          t.async = true;
+          var s = d.getElementsByTagName("script")[0];
+          s.parentNode.insertBefore(t, s);
+        }
+      }(window, document);
+      window.rdt('init', 'a2_jrdf1on93rem');
+      window.rdt('track', 'PageVisit');
+    };
+    if (window.__plotuneConsent && window.__plotuneConsent.ads === true) window.plotuneLoadReddit();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.plotune.net/#organization",
+        "name": "Plotune",
+        "url": "https://www.plotune.net/",
+        "logo": "https://www.plotune.net/logo512.png",
+        "description": "Plotune builds an engineering workspace in the cloud, with RMS for requirements and Stream for event history, and the Nexus and Bridge hardware that connects it to real test systems."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.plotune.net/#website",
+        "url": "https://www.plotune.net/",
+        "name": "Plotune",
+        "description": "Plotune is one engineering workspace in the cloud. Add RMS for requirements and Stream for event history to each project, and connect Nexus and Bridge hardware.",
+        "publisher": { "@id": "https://www.plotune.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Plotune",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.plotune.net/",
+        "publisher": { "@id": "https://www.plotune.net/#organization" },
+        "description": "The Plotune workspace holds projects and the tools each one uses. RMS keeps requirements with review, traceability links, test evidence and baselines. Stream keeps one explorable event history from tools, test benches and scripts."
+      },
+      {
+        "@type": "Service",
+        "name": "Plotune Nexus",
+        "provider": { "@id": "https://www.plotune.net/#organization" },
+        "url": "https://www.plotune.net/nexus",
+        "description": "Plotune Nexus is a managed, local-first appliance on Plotune-defined hardware that connects to real test systems and exposes bounded, AI-ready actions over a standard MCP surface. Captured data and artifacts stay local until the team chooses where to send them."
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin="" src="/static/index-D6tAFQgo.js"></script>
+  <link rel="modulepreload" crossorigin="" href="/static/jsx-runtime-Wy9s6hX0.js">
+  <link rel="modulepreload" crossorigin="" href="/static/components-CWKC0_2I.js">
+  <link rel="modulepreload" crossorigin="" href="/static/lib-BV2l7vsU.js">
+  <link rel="modulepreload" crossorigin="" href="/static/Art-FGv9trM3.js">
+  <link rel="modulepreload" crossorigin="" href="/static/attribution-B_cYAbCN.js">
+  <link rel="modulepreload" crossorigin="" href="/static/prerender-OoyOmq9k.js">
+  <link rel="modulepreload" crossorigin="" href="/static/fi-BoYUi1yM.js">
+  <link rel="modulepreload" crossorigin="" href="/static/consent-jQnArbMD.js">
+  <link rel="modulepreload" crossorigin="" href="/static/preload-helper-7y9sWmk5.js">
+  <link rel="stylesheet" crossorigin="" href="/static/index-BrZzcBQ-.css">
+  <link rel="stylesheet" crossorigin="" href="/static/public-pages-CkVylBFk.css">
+<link rel="modulepreload" as="script" crossorigin="" href="/static/GroundedBenchmark-CRLVeoXk.js"><title data-head="">Grounded Benchmark: AI models on engineering faults | Plotune</title><meta name="description" content="The Grounded Benchmark puts an AI model at one moment of an engineering record, hides what came next, and scores its fix with hidden checks in calculation and simulation." data-head=""><link rel="canonical" href="https://www.plotune.net/grounded/benchmark/" data-head=""><link rel="alternate" type="text/markdown" href="https://www.plotune.net/grounded/benchmark/index.md" data-head=""><meta property="og:title" content="Grounded Benchmark: AI models on engineering faults | Plotune" data-head=""><meta property="og:description" content="The Grounded Benchmark puts an AI model at one moment of an engineering record, hides what came next, and scores its fix with hidden checks in calculation and simulation." data-head=""><meta property="og:url" content="https://www.plotune.net/grounded/benchmark/" data-head=""><meta name="twitter:title" content="Grounded Benchmark: AI models on engineering faults | Plotune" data-head=""><meta name="twitter:description" content="The Grounded Benchmark puts an AI model at one moment of an engineering record, hides what came next, and scores its fix with hidden checks in calculation and simulation." data-head=""><script type="application/ld+json" data-head="">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this the benchmark that is on Plotune Research today?","acceptedAnswer":{"@type":"Answer","text":"No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too."}},{"@type":"Question","name":"Where do the right answers come from?","acceptedAnswer":{"@type":"Answer","text":"From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements."}},{"@type":"Question","name":"Can a model have seen the cases before?","acceptedAnswer":{"@type":"Answer","text":"The first cases come from records that have not been released. The next benchmark uses new records."}},{"@type":"Question","name":"Can we run our own model?","acceptedAnswer":{"@type":"Answer","text":"Tell us which model it is and how it works with files and tools. We agree on the scope with you first."}}]}</script></head>
+<body>
+  <div id="root"><div class="app site-public"><header class="site-header fixed w-full top-0 z-50"><div class="site-header-in"><a class="site-brand rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary" href="/" data-discover="true"><img alt="Plotune Logo" class="h-6 w-auto" src="/static/logo-C_1zPeN1.png"><span class="site-wordmark" translate="no">Plotune</span></a><a class="site-wordmark site-subbrand rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary" translate="no" href="/grounded" data-discover="true">Grounded</a><nav class="flex items-center" aria-label="Main navigation"><ul id="main-navigation" class="xl:flex gap-1 hidden xl:flex"><li><div class="relative" data-nav-dropdown="true"><button type="button" class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  cursor-pointer" aria-controls="cloud-submenu" aria-expanded="false">Cloud<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform " height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="cloud-submenu" class="hidden xl:absolute xl:left-0 xl:top-full xl:mt-1 xl:min-w-64"><div class="site-menu"><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/rms" data-discover="true"><span class="site-menu-product"><span translate="no">RMS</span><small>Requirements and test evidence</small></span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/stream" data-discover="true"><span class="site-menu-product"><span translate="no">Stream</span><small>Bench event history</small></span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/pricing" data-discover="true">Cloud pricing</a></div></div></div></li><li><div class="relative" data-nav-dropdown="true"><button type="button" class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  cursor-pointer" aria-controls="hardware-submenu" aria-expanded="false">Hardware<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform " height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="hardware-submenu" class="hidden xl:absolute xl:left-0 xl:top-full xl:mt-1 xl:min-w-64"><div class="site-menu"><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/nexus" data-discover="true"><span class="site-menu-product"><span translate="no">Nexus</span><small>AI access to your bench</small></span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/nexus/edge" data-discover="true">Nexus Edge</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/nexus/connectivity" data-discover="true">Connectivity</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/nexus/stream" data-discover="true">Stream integration</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/nexus/use-cases" data-discover="true">Use Cases</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/ai-readiness" data-discover="true">AI Readiness</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/bridge" data-discover="true"><span class="site-menu-product"><span translate="no">Bridge</span><small>Wireless bench interfaces</small></span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/bridge/can" data-discover="true">Bridge CAN</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/bridge/serial" data-discover="true">Bridge Serial</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/bridge/daq" data-discover="true">Bridge DAQ</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/bridge/io" data-discover="true">Bridge I/O</a><a href="https://bridge.plotune.net" target="_blank" rel="noopener noreferrer" class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub  whitespace-nowrap">Bridge workspace<span aria-hidden="true" class="ml-2 text-xs">↗</span><span class="sr-only">(opens in a new tab)</span></a></div></div></div></li><li><div class="relative" data-nav-dropdown="true"><button type="button" class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-active cursor-pointer" aria-controls="grounded-submenu" aria-expanded="false"><span translate="no">Grounded</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform " height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="grounded-submenu" class="hidden xl:absolute xl:left-0 xl:top-full xl:mt-1 xl:min-w-64"><div class="site-menu"><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/grounded" data-discover="true"><span class="site-menu-product">About Grounded<small>Engineering data to train AI on</small></span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/grounded/single-cylinder-engine-200" data-discover="true"><span translate="no">Single Cylinder Engine 200</span></a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/grounded/packages" data-discover="true">Packages</a><a aria-current="page" class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub is-active" href="/grounded/benchmark" data-discover="true">Benchmark</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary is-sub " href="/contact?product=grounded&amp;item=lab" data-discover="true">For labs</a></div></div></div></li><li><a class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary " href="/research" data-discover="true"><span translate="no">Research</span></a></li><li><div class="relative" data-nav-dropdown="true"><button type="button" class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  cursor-pointer" aria-controls="docs-submenu" aria-expanded="false">Docs<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform " height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="docs-submenu" class="hidden xl:absolute xl:left-0 xl:top-full xl:mt-1 xl:min-w-64"><div class="site-menu"><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/docs" data-discover="true">Documentation</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/connect" data-discover="true">Connect your AI assistant</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/docs/nexus" data-discover="true">Nexus Documentation</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/docs/workspace" data-discover="true">Workspace documentation</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/download" data-discover="true">Desktop downloads</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/faq" data-discover="true">FAQ</a></div></div></div></li><li><div class="relative" data-nav-dropdown="true"><button type="button" class="site-nav-link flex min-h-[44px] items-center gap-2 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  cursor-pointer" aria-controls="company-submenu" aria-expanded="false">Company<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform " height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="company-submenu" class="hidden xl:absolute xl:left-0 xl:top-full xl:mt-1 xl:min-w-64"><div class="site-menu"><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/about" data-discover="true">About Plotune</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/careers" data-discover="true">Careers</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/partners" data-discover="true">Partnerships</a><a class="site-menu-link flex min-h-[44px] items-center rounded-lg px-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary  " href="/contact" data-discover="true">Contact</a></div></div></div></li></ul><div class="hidden xl:flex items-center gap-3 ml-6"><a class="site-nav-link flex min-h-[44px] items-center rounded-lg px-2 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary" href="/login" data-discover="true">Log in</a><a class="design-button site-cta" href="/register" data-discover="true">Create a workspace</a></div><button class="xl:hidden ml-2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-dark-text text-2xl hover:bg-primary/10 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary" aria-label="Open main navigation" aria-controls="main-navigation" aria-expanded="false"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button></nav></div></header><main class="home-design gr"><div class="design-container"><header class="gf-hero"><h1>Your model takes over. We know what came next.</h1><p class="gr-lead">The Grounded Benchmark puts an AI model at one moment of an engineering record, hides everything after it, and scores what the model does.</p><div class="lk-actions"><a class="design-button" href="/contact?product=grounded&amp;item=benchmark" data-discover="true">Ask to run your model</a><a class="design-button secondary" href="#steps">See the five steps</a></div></header></div><section class="gf-soil gn-cut" aria-label="One case"><div class="design-container"><div role="img" aria-label="A record cut at one moment. The model gets the requirement, the decision and the test result before it. What really came next is hidden. The model finds the fault, changes the design, and hidden checks score it."><svg class="cr cr-wide" viewBox="0 0 1080 330" aria-hidden="true"><path d="M520 130C600 130 620 70 700 70S900 74 1040 70" class="cr-later"></path><path d="M520 130C600 134 620 226 690 226S900 222 1010 226" class="cr-own"></path><path d="M70 -4C70 70 60 130 150 130S380 124 520 130" class="rt-main" stroke-width="11"></path><path d="M520 34V296" class="cr-cut"></path><text x="520" y="20" text-anchor="middle" class="cr-here">The model starts here</text><text x="290" y="84" text-anchor="middle" class="cr-note">What it gets</text><text x="840" y="36" text-anchor="middle" class="cr-note">What really came next: hidden</text><text x="860" y="296" text-anchor="middle" class="cr-note">What the model does</text><circle cx="720" cy="70" r="10" class="cr-ghost"></circle><circle cx="840" cy="72" r="10" class="cr-ghost"></circle><circle cx="960" cy="71" r="10" class="cr-ghost"></circle><g><circle cx="170" cy="130" r="12" class="gn gn-req"></circle><text x="170" y="164" text-anchor="middle">Requirement</text></g><g><circle cx="290" cy="128" r="12" class="gn gn-decide"></circle><text x="290" y="162" text-anchor="middle">Decision</text></g><g><circle cx="410" cy="127" r="12" class="gn gn-find"></circle><text x="410" y="161" text-anchor="middle">Test result</text></g><g><circle cx="710" cy="226" r="12" class="gn gn-correct"></circle><text x="710" y="260" text-anchor="middle">Finds the fault</text></g><g><circle cx="860" cy="224" r="12" class="gn gn-change"></circle><text x="860" y="258" text-anchor="middle">Changes the design</text></g><g><circle cx="1010" cy="226" r="12" class="gn gn-check"></circle><text x="1010" y="260" text-anchor="middle">Hidden checks</text></g></svg><svg class="cr cr-tall" viewBox="0 0 340 610" aria-hidden="true"><path d="M40 268C44 330 250 330 250 390S246 540 250 572" class="cr-later"></path><path d="M40 268C36 340 44 440 40 560" class="cr-own"></path><path d="M60 -4C60 60 40 90 40 130S44 220 40 268" class="rt-main" stroke-width="11"></path><path d="M8 268H332" class="cr-cut"></path><text x="332" y="258" text-anchor="end" class="cr-here">The model starts here</text><text x="334" y="602" text-anchor="end" class="cr-note">Hidden: what came next</text><circle cx="250" cy="410" r="10" class="cr-ghost"></circle><circle cx="248" cy="475" r="10" class="cr-ghost"></circle><circle cx="249" cy="540" r="10" class="cr-ghost"></circle><g><circle cx="46" cy="96" r="12" class="gn gn-req"></circle><text x="70" y="102" text-anchor="start">Requirement</text></g><g><circle cx="41" cy="152" r="12" class="gn gn-decide"></circle><text x="65" y="158" text-anchor="start">Decision</text></g><g><circle cx="41" cy="208" r="12" class="gn gn-find"></circle><text x="65" y="214" text-anchor="start">Test result</text></g><g><circle cx="39" cy="360" r="12" class="gn gn-correct"></circle><text x="63" y="366" text-anchor="start">Finds the fault</text></g><g><circle cx="41" cy="460" r="12" class="gn gn-change"></circle><text x="65" y="466" text-anchor="start">Changes the design</text></g><g><circle cx="40" cy="560" r="12" class="gn gn-check"></circle><text x="64" y="566" text-anchor="start">Hidden checks</text></g></svg></div></div></section><div class="design-container"><section class="lk-section" aria-labelledby="gn-case"><div class="lk-head"><h2 id="gn-case">Two tasks, then hidden checks</h2></div><ol class="ga-packs gn-case"><li class="gr-card"><svg class="ba " viewBox="0 0 320 160" aria-hidden="true"><g><path d="M48 30h14" class="ba-link"></path><rect x="12" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M19 26h22M19 34h14" class="ba-text"></path></g><g><path d="M98 30h14" class="ba-link"></path><rect x="62" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M69 26h22M69 34h14" class="ba-text"></path></g><g><path d="M148 30h14" class="ba-link"></path><rect x="112" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M119 26h22M119 34h14" class="ba-text"></path></g><g><path d="M198 30h14" class="ba-link"></path><rect x="162" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M169 26h22M169 34h14" class="ba-text"></path></g><g><path d="M248 30h14" class="ba-link"></path><rect x="212" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M219 26h22M219 34h14" class="ba-text"></path></g><g><rect x="262" y="14" width="36" height="32" rx="5" class="ba-part"></rect><path d="M269 26h22M269 34h14" class="ba-text"></path></g><g><path d="M48 80h14" class="ba-link"></path><rect x="12" y="64" width="36" height="32" rx="5" class="ba-part"></rect><path d="M19 76h22M19 84h14" class="ba-text"></path></g><g><path d="M98 80h14" class="ba-link"></path><rect x="62" y="64" width="36" height="32" rx="5" class="ba-part"></rect><path d="M69 76h22M69 84h14" class="ba-text"></path></g><g><path d="M148 80h14" class="ba-link"></path><rect x="112" y="64" width="36" height="32" rx="5" class="ba-part"></rect><path d="M119 76h22M119 84h14" class="ba-text"></path></g><g><path d="M198 80h14" class="ba-link"></path><rect x="162" y="64" width="36" height="32" rx="5" class="ba-bad"></rect></g><g><path d="M248 80h14" class="ba-link"></path><rect x="212" y="64" width="36" height="32" rx="5" class="ba-part"></rect><path d="M219 76h22M219 84h14" class="ba-text"></path></g><g><rect x="262" y="64" width="36" height="32" rx="5" class="ba-part"></rect><path d="M269 76h22M269 84h14" class="ba-text"></path></g><g><path d="M48 130h14" class="ba-link"></path><rect x="12" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M19 126h22M19 134h14" class="ba-text"></path></g><g><path d="M98 130h14" class="ba-link"></path><rect x="62" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M69 126h22M69 134h14" class="ba-text"></path></g><g><path d="M148 130h14" class="ba-link"></path><rect x="112" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M119 126h22M119 134h14" class="ba-text"></path></g><g><path d="M198 130h14" class="ba-link"></path><rect x="162" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M169 126h22M169 134h14" class="ba-text"></path></g><g><path d="M248 130h14" class="ba-link"></path><rect x="212" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M219 126h22M219 134h14" class="ba-text"></path></g><g><rect x="262" y="114" width="36" height="32" rx="5" class="ba-part"></rect><path d="M269 126h22M269 134h14" class="ba-text"></path></g><circle cx="180" cy="80" r="38" class="ba-lens"></circle><path d="M207 107l30 30" class="ba-handle"></path><rect x="156" y="59" width="48" height="42" rx="6" class="ba-bad"></rect><path d="M165 73h30M165 87h9l5-7 6 12 4-5h6" class="ba-crack"></path></svg><h3>Find the fault</h3><p>The model gets the project as it stood that day. Something in it is wrong, and nobody says what.</p></li><li class="gr-card"><svg class="ba " viewBox="0 0 320 160" aria-hidden="true"><g><path d="M8 18a6 6 0 0 1 6-6h42l22 22v84a6 6 0 0 1-6 6h-58a6 6 0 0 1-6-6Z" class="ba-sheet"></path><path d="M56 12v22h22" class="ba-line"></path><text x="43" y="148" text-anchor="middle">STEP</text></g><g><path d="M86 18a6 6 0 0 1 6-6h42l22 22v84a6 6 0 0 1-6 6h-58a6 6 0 0 1-6-6Z" class="ba-sheet"></path><path d="M134 12v22h22" class="ba-line"></path><text x="121" y="148" text-anchor="middle">C</text></g><g><path d="M164 18a6 6 0 0 1 6-6h42l22 22v84a6 6 0 0 1-6 6h-58a6 6 0 0 1-6-6Z" class="ba-sheet"></path><path d="M212 12v22h22" class="ba-line"></path><text x="199" y="148" text-anchor="middle">A2L / HEX</text></g><g><path d="M242 18a6 6 0 0 1 6-6h42l22 22v84a6 6 0 0 1-6 6h-58a6 6 0 0 1-6-6Z" class="ba-sheet"></path><path d="M290 12v22h22" class="ba-line"></path><text x="277" y="148" text-anchor="middle">PLTX</text></g><path d="M43 50l22 12v26L43 100 21 88V62Z" class="ba-part"></path><path d="M21 62l22 12 22-12M43 74v26" class="ba-line"></path><path d="M110 58l-10 16 10 16M132 58l10 16-10 16M125 54l-8 40" class="ba-code"></path><rect x="176" y="50" width="10" height="10" rx="2" class="ba-heat0"></rect><rect x="188" y="50" width="10" height="10" rx="2" class="ba-heat0"></rect><rect x="200" y="50" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="212" y="50" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="176" y="62" width="10" height="10" rx="2" class="ba-heat0"></rect><rect x="188" y="62" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="200" y="62" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="212" y="62" width="10" height="10" rx="2" class="ba-heat2"></rect><rect x="176" y="74" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="188" y="74" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="200" y="74" width="10" height="10" rx="2" class="ba-heat2"></rect><rect x="212" y="74" width="10" height="10" rx="2" class="ba-heat2"></rect><rect x="176" y="86" width="10" height="10" rx="2" class="ba-heat1"></rect><rect x="188" y="86" width="10" height="10" rx="2" class="ba-heat2"></rect><rect x="200" y="86" width="10" height="10" rx="2" class="ba-heat2"></rect><rect x="212" y="86" width="10" height="10" rx="2" class="ba-heat3"></rect><path d="M252 78h8l5-22 9 42 8-32 6 12h14" class="ba-wave"></path></svg><h3>Fix it</h3><p>It hands in working files, not a description. Depending on the case: STEP geometry, C code, A2L or HEX calibration, or PLTX recordings.</p></li><li class="gr-card"><svg class="ba " viewBox="0 0 320 160" aria-hidden="true"><path d="M8 76H312" class="ba-own"></path><path d="M14 54a5 5 0 0 1 5-5h20l13 13v36a5 5 0 0 1-5 5H19a5 5 0 0 1-5-5Z" class="ba-sheet"></path><path d="M39 49v13h13M22 76h22M22 86h14" class="ba-text"></path><g><path d="M80 120V40a24 24 0 0 1 48 0v80Z" class="ba-gate"></path><g transform="translate(104 76)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g><text x="104" y="146" text-anchor="middle">builds</text></g><g><path d="M160 120V40a24 24 0 0 1 48 0v80Z" class="ba-gate"></path><g transform="translate(184 76)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g><text x="184" y="146" text-anchor="middle">valid</text></g><g><path d="M240 120V40a24 24 0 0 1 48 0v80Z" class="ba-gate"></path><g transform="translate(264 76)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g><text x="264" y="146" text-anchor="middle">holds</text></g></svg><h3>Then the hidden checks</h3><p>The code has to build, the files have to be valid, and the numbers have to hold in calculation and simulation. Where a case asks for reasons, another model may score the explanation.</p></li></ol></section><section class="lk-section gn-deep" id="steps" aria-labelledby="gn-steps"><div class="lk-head"><h2 id="gn-steps">Five steps, each one deeper</h2><p>A model has to reach the threshold of one step to start the next.</p></div><ol><li style="--d: 0;"><span class="gn-root" aria-hidden="true"><b>1</b></span><div><svg class="ba ba-s" viewBox="0 0 120 72" aria-hidden="true"><g transform="translate(29 36)"><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(0)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(45)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(90)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(135)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(180)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(225)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(270)" class="ba-part"></rect><rect x="-3.4" y="-27" width="6.8" height="9" rx="1.5" transform="rotate(315)" class="ba-part"></rect><circle r="22" class="ba-part"></circle><circle r="7.92" class="ba-hole"></circle></g><path d="M37 16l-5 9 8 4-5 9" class="ba-crack"></path></svg><h3>One fault</h3><p>A short, direct repair.</p></div></li><li style="--d: 1;"><span class="gn-root" aria-hidden="true"><b>2</b></span><div><svg class="ba ba-s" viewBox="0 0 120 72" aria-hidden="true"><g transform="translate(26 42)"><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(0)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(45)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(90)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(135)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(180)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(225)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(270)" class="ba-part"></rect><rect x="-3.4" y="-21" width="6.8" height="9" rx="1.5" transform="rotate(315)" class="ba-part"></rect><circle r="16" class="ba-part"></circle><circle r="5.76" class="ba-hole"></circle></g><path d="M50 40C62 40 60 24 74 24" class="ba-dash"></path><rect x="76" y="8" width="38" height="32" rx="5" class="ba-sheet"></rect><path d="M89 17l-6 7 6 7M101 17l6 7-6 7" class="ba-code"></path><path d="M50 46C62 46 62 58 74 58" class="ba-dash"></path><rect x="78" y="48" width="10" height="9" rx="2" class="ba-heat1"></rect><rect x="90" y="48" width="10" height="9" rx="2" class="ba-heat2"></rect><rect x="102" y="48" width="10" height="9" rx="2" class="ba-heat3"></rect><rect x="78" y="59" width="10" height="9" rx="2" class="ba-heat1"></rect><rect x="90" y="59" width="10" height="9" rx="2" class="ba-heat2"></rect><rect x="102" y="59" width="10" height="9" rx="2" class="ba-heat3"></rect></svg><h3>Across parts</h3><p>The cause and the fix can sit in different places: geometry, code or calibration.</p></div></li><li style="--d: 2;"><span class="gn-root" aria-hidden="true"><b>3</b></span><div><svg class="ba ba-s" viewBox="0 0 120 72" aria-hidden="true"><rect x="6" y="20" width="38" height="38" rx="6" class="ba-gone"></rect><path d="M52 39h18m-6-6 6 6-6 6" class="ba-line"></path><path d="M78 26a6 6 0 0 1 6-6h14l16 14v18a6 6 0 0 1-6 6H84a6 6 0 0 1-6-6Z" class="ba-part"></path><g transform="translate(110 18) scale(.8)"><g transform="translate(0 0)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g></g></svg><h3>A new version</h3><p>The design moves on. What worked before must still work.</p></div></li><li style="--d: 3;"><span class="gn-root" aria-hidden="true"><b>4</b></span><div><svg class="ba ba-s" viewBox="0 0 120 72" aria-hidden="true"><path d="M6 36h42m-9-8 9 8-9 8" class="ba-push"></path><path d="M114 36H72m9-8-9 8 9 8" class="ba-push ba-push2"></path><path d="M60 12v48" class="ba-crack"></path></svg><h3>Conflicting requirements</h3><p>Two demands cannot both hold. The model has to notice.</p></div></li><li style="--d: 4;"><span class="gn-root" aria-hidden="true"><b>5</b></span><div><svg class="ba ba-s" viewBox="0 0 120 72" aria-hidden="true"><rect x="4" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="11" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="18" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="25" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="32" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="39" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="46" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="53" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="60" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="67" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="74" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="81" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="88" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="95" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="102" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="109" y="18" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="4" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="11" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="18" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="25" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="32" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="39" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="46" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="53" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="60" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="67" y="27" width="5" height="7" rx="1.2" class="ba-heat3"></rect><rect x="74" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="81" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="88" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="95" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="102" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="109" y="27" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="4" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="11" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="18" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="25" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="32" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="39" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="46" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="53" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="60" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="67" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="74" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="81" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="88" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="95" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="102" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="109" y="36" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="4" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="11" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="18" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="25" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="32" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="39" y="45" width="5" height="7" rx="1.2" class="ba-heat2"></rect><rect x="46" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="53" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="60" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="67" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="74" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="81" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="88" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="95" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="102" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="109" y="45" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="4" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="11" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="18" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="25" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="32" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="39" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="46" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="53" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="60" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="67" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="74" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="81" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="88" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="95" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="102" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect><rect x="109" y="54" width="5" height="7" rx="1.2" class="ba-heat1"></rect></svg><h3>The long run</h3><p>80 cases are planned, as of 26 December 2026, to see whether its judgement holds over a larger set and later faults become fewer.</p></div></li></ol></section><section class="lk-section" aria-labelledby="gn-rules"><div class="lk-head"><h2 id="gn-rules">What the score rewards</h2></div><dl class="gn-rules"><div><dt><svg class="ba " viewBox="0 0 320 130" aria-hidden="true"><path d="M10 65H168" class="ba-root"></path><path d="M176 65H312" class="ba-gone-line"></path><g><rect x="15" y="44" width="38" height="42" rx="6" class="ba-part"></rect><path d="M23 58h22M23 70h14" class="ba-text"></path></g><g><rect x="65" y="44" width="38" height="42" rx="6" class="ba-part"></rect><path d="M73 58h22M73 70h14" class="ba-text"></path></g><g><rect x="115" y="44" width="38" height="42" rx="6" class="ba-part"></rect><path d="M123 58h22M123 70h14" class="ba-text"></path></g><rect x="188" y="44" width="32" height="42" rx="6" class="ba-gone"></rect><rect x="230" y="44" width="32" height="42" rx="6" class="ba-gone"></rect><rect x="272" y="44" width="32" height="42" rx="6" class="ba-gone"></rect><path d="M172 12v106" class="cr-cut"></path></svg>The future is taken out</dt><dd>Cases are drawn from 163 faults that the record later corrected, as of 26 December 2026. Later versions, and every pointer to them, are taken out before the model starts.</dd></div><div><dt><svg class="ba " viewBox="0 0 320 130" aria-hidden="true"><path d="M45 28h6v24l13 9v5h-32v-5l13-9Z" class="ba-part"></path><path d="M10 60h76v46H10Z" class="ba-part ba-over"></path><circle cx="48" cy="61" r="15" class="ba-hit"></circle><path d="M98 74C122 74 120 34 146 34m-7-5 7 5-7 5M98 90C122 90 120 104 146 104m-7-5 7 5-7 5" class="ba-new"></path><path d="M160 24h26q4 16 20 16t20-16h26v28h-92Z" class="ba-part"></path><g transform="translate(284 36)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g><path d="M160 118h92" class="ba-line"></path><path d="M160 118C180 118 184 84 200 84S220 118 240 118" class="ba-gone-line"></path><path d="M172 118C192 118 196 84 212 84S232 118 252 118" class="ba-own"></path><g transform="translate(284 102)"><circle r="11" class="ba-dot-good"></circle><path d="M-5 0l3.6 4L5-4" class="ba-tick"></path></g></svg>More than one fix counts</dt><dd>A part that collides can get a new shape or a new control. Both are right if the rest of the engine still works.</dd></div><div><dt><svg class="ba " viewBox="0 0 320 130" aria-hidden="true"><path d="M14 100H306" class="ba-line"></path><rect x="14" y="78" width="104" height="14" rx="7" class="ba-heat2"></rect><path d="M118 66v44" class="ba-line"></path><rect x="202" y="78" width="104" height="14" rx="7" class="ba-heat3"></rect><path d="M202 66v44" class="ba-line"></path><path d="M124 85h72" class="ba-crack ba-gap"></path><path d="M102 10h116a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8h-50l-8 12-8-12h-50a8 8 0 0 1-8-8V18a8 8 0 0 1 8-8Z" class="ba-say"></path><text x="160" y="35" text-anchor="middle">These two clash.</text></svg>Obeying is not enough</dt><dd>A tolerance that is too loose, or two limits that clash, should be questioned. That is scored too.</dd></div></dl></section><section class="lk-section" aria-labelledby="gn-results"><div class="gr-card gs-end"><div><h2 class="gr-h2" id="gn-results">Results go to Plotune Research.</h2><p>There are none yet. The full report of each campaign will be there, with a summary here.</p></div><a class="design-button secondary" href="/research" data-discover="true">Open Plotune Research<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a></div></section><section class="lk-section lk-faq" aria-labelledby="gn-faq"><div class="lk-head"><h2 id="gn-faq">Questions about the benchmark</h2></div><div class="lk-faq-list"><article class="faq-item"><button type="button" aria-expanded="true"><h3>Is this the benchmark that is on Plotune Research today?</h3><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="rotate-180" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="grid transition-all duration-300 ease-in-out grid-rows-[1fr] opacity-100"><div class="overflow-hidden"><p>No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.</p></div></div></article><article class="faq-item"><button type="button" aria-expanded="false"><h3>Where do the right answers come from?</h3><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><p>From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements.</p></div></div></article><article class="faq-item"><button type="button" aria-expanded="false"><h3>Can a model have seen the cases before?</h3><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><p>The first cases come from records that have not been released. The next benchmark uses new records.</p></div></div></article><article class="faq-item"><button type="button" aria-expanded="false"><h3>Can we run our own model?</h3><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><p>Tell us which model it is and how it works with files and tools. We agree on the scope with you first.</p></div></div></article></div></section><section class="lk-section" aria-labelledby="gn-end"><div class="gr-card gs-end"><div><h2 class="gr-h2" id="gn-end">See where your model stops.</h2><p>Run it on the benchmark, or train it on the data.</p></div><div class="lk-actions"><a class="design-button" href="/contact?product=grounded&amp;item=benchmark" data-discover="true">Ask to run your model<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a><a class="design-button secondary" href="/grounded#data-sets" data-discover="true">See the data sets</a></div></div></section><div class="lx-bottom"></div></div></main><footer class="site-footer"><div class="container mx-auto px-5"><div class="grid grid-cols-1 md:grid-cols-5 gap-10 mb-10"><div><a class="flex items-center gap-3 rounded-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary" aria-label="Plotune home" href="/" data-discover="true"><img alt="Plotune Logo" class="h-6 w-auto" src="/static/logo-C_1zPeN1.png"><span class="site-wordmark text-light-text" translate="no">Plotune</span></a><p class="mt-4 text-gray-text max-w-xs">One engineering workspace in the cloud, with hardware that connects to it.</p></div><div><h2 id="footer-cloud" class="text-light-text">Cloud</h2><nav aria-labelledby="footer-cloud"><ul><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/rms" data-discover="true"><span translate="no">RMS</span></a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/stream" data-discover="true"><span translate="no">Stream</span></a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/pricing" data-discover="true">Cloud pricing</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/grounded" data-discover="true"><span translate="no">Grounded</span></a></li></ul></nav></div><div><h2 id="footer-hardware" class="text-light-text">Hardware</h2><nav aria-labelledby="footer-hardware"><ul><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/nexus" data-discover="true">Nexus</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/bridge" data-discover="true">Bridge</a></li><li><a href="https://bridge.plotune.net" target="_blank" rel="noopener noreferrer" class="flex min-h-[44px] items-center gap-2 text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300">Bridge workspace<span aria-hidden="true" class="text-xs">↗</span><span class="sr-only">(opens the Bridge workspace in a new tab)</span></a></li></ul></nav></div><div><h2 id="footer-resources" class="text-light-text">Resources</h2><nav aria-labelledby="footer-resources"><ul><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/docs" data-discover="true">Documentation</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/research" data-discover="true">Research</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/faq" data-discover="true">FAQ</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/download" data-discover="true">Download</a></li><li><a href="https://github.com/plotune/plotune-web/discussions" target="_blank" rel="noopener noreferrer" class="flex min-h-[44px] items-center gap-2 text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300">Community<span aria-hidden="true" class="text-xs">↗</span><span class="sr-only">(opens GitHub in a new tab)</span></a></li></ul></nav></div><div><h2 id="footer-company" class="text-light-text">Company</h2><nav aria-labelledby="footer-company"><ul><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/about" data-discover="true">About Us</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/partners" data-discover="true">Partnership</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/contact" data-discover="true">Contact</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/careers" data-discover="true">Careers</a></li><li><a class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300 " href="/legal" data-discover="true">Legal</a></li><li><button type="button" class="flex min-h-[44px] items-center text-gray-text hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-300  text-left">Cookie settings</button></li></ul></nav></div></div><div class="text-center pt-8 border-t border-ink/15 text-gray-text text-sm">© 2026 Plotune. All rights reserved.</div></div></footer></div><section class="Toastify" aria-live="polite" aria-atomic="false" aria-relevant="additions text" aria-label="Notifications Alt+T"></section></div>
+
+
+</body></html>

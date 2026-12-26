@@ -70,6 +70,14 @@ Wireless interfaces for CAN, serial, analog and digital I/O, managed from the br
 
 [See Bridge](https://www.plotune.net/bridge?entry_source=direct)
 
+Plotune Grounded
+
+## AI agents design an engine. Train yours on how.
+
+Linked simulation records, with their raw data.
+
+[Explore the data](https://www.plotune.net/grounded)[Bring your lab](https://www.plotune.net/contact?product=grounded&item=lab)
+
 ## How it works
 
 ### Projects2
