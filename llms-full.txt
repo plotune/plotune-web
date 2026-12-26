@@ -3748,7 +3748,7 @@ Nothing is installed and nothing is uploaded: the page reads the file in your br
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
  
 
@@ -3756,7 +3756,11 @@ Nothing is installed and nothing is uploaded: the page reads the file in your br
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) to make a new canvas. Under  Tools , choose  DBC Editor . The canvas becomes the editor. You can also press `Ctrl+K` and run  New tool: DBC Editor .
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) with the sample DBC already in it.  Open  (`Ctrl+O`) replaces it with a file of yours.
+
+ 
+
+To open the editor yourself, go to [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) to make a new canvas. Under  Tools , choose  DBC Editor . The canvas becomes the editor. You can also press `Ctrl+K` and run  New tool: DBC Editor .
 
  
 
@@ -3764,7 +3768,7 @@ The New canvas dialog in Bridge Web: a canvas name, six layouts (Blank, Capture,
 
  
 
-The editor starts with two buttons.  Open  (`Ctrl+O`) reads a `.dbc` file from your computer;  New  starts an empty file. This guide uses the sample DBC from the [CAN log decoding guide](https://www.plotune.net/research/articles/decode-can-log-with-dbc): an invented vehicle with four messages, eleven signals and four nodes, released under CC0.
+Opened this way, the editor starts with two buttons.  Open  (`Ctrl+O`) reads a `.dbc` file from your computer;  New  starts an empty file. This guide uses the sample DBC from the [CAN log decoding guide](https://www.plotune.net/research/articles/decode-can-log-with-dbc): an invented vehicle with four messages, eleven signals and four nodes, released under CC0.
 
  
 
@@ -3931,7 +3935,7 @@ The DBC Editor is one of the Tools of [Bridge Web](https://bridge.plotune.net/),
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/dbc-viewer-and-editor-online
 
@@ -4249,7 +4253,7 @@ Nothing is installed and nothing is uploaded: the log and the DBC are read by th
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the sample log](https://bridge.plotune.net/?demo=can-log) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
  
 
@@ -4290,6 +4294,10 @@ To read or change a DBC file on its own, without a log, see [DBC viewer and edit
  
 
 ## Step 1: open the CAN log
+
+ 
+
+To see the result first, [open the sample log](https://bridge.plotune.net/?demo=can-log): it is already decoded with the sample DBC, in a Trace and an Oscilloscope. The steps below do the same with a log of yours.
 
  
 
@@ -4405,7 +4413,7 @@ Everything above runs in [Bridge Web](https://bridge.plotune.net/), free and wit
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the sample log](https://bridge.plotune.net/?demo=can-log) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/decode-can-log-with-dbc
 
@@ -4777,7 +4785,7 @@ This guide opens ODX files in ODX Explorer, one of the Tools of [Plotune Bridge 
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
 
  
 
@@ -4805,11 +4813,11 @@ A later version than 2.2.0 opens with a notice that it is read as 2.2.0.
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) and choose  ODX Explorer  under  Tools , or press `Ctrl+K` and run  New tool: ODX Explorer .
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) with the sample PDX already in it. To open it yourself, go to [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) and choose  ODX Explorer  under  Tools , or press `Ctrl+K` and run  New tool: ODX Explorer .
 
  
 
-Press  Open  (`Ctrl+O`) and pick the files. A database is often split over several files (a diagnostic layer container, communication parameter specs, a multiple-ECU job spec): pick them all together, or drop them on the panel. A PDX opens on its own; ODX Explorer reads only its ODX files, and nothing in it is run.
+For your own files, press  Open  (`Ctrl+O`) and pick them. A database is often split over several files (a diagnostic layer container, communication parameter specs, a multiple-ECU job spec): pick them all together, or drop them on the panel. A PDX opens on its own; ODX Explorer reads only its ODX files, and nothing in it is run.
 
  
 
@@ -4925,7 +4933,7 @@ ODX Explorer is one of the Tools of [Bridge Web](https://bridge.plotune.net/), f
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
 
 Source: https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online
 
@@ -5007,7 +5015,7 @@ In a local browser experiment with 1,048,576 synthetic samples, the first chart 
 
  
 
-- PLTX  suits repeated investigation in Plotune, especially when you open a few signals at a time or move between long recordings and short events. Open a `.pltx` recording in [Plotune Bridge Web](https://bridge.plotune.net/), select a signal in Variables and plot it in the Oscilloscope.
+- PLTX  suits repeated investigation in Plotune, especially when you open a few signals at a time or move between long recordings and short events. Open a `.pltx` recording in [Plotune Bridge Web](https://bridge.plotune.net/?demo=e-drive) (the link opens a sample recording), select a signal in Variables and plot it in the Oscilloscope.
  
 - ASAM MDF (MF4)  is a good interchange choice when other measurement tools need the original acquisition metadata, conversion rules or attachments. Keep the original MF4 when producing a smaller analysis copy.
  

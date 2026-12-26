@@ -14,7 +14,7 @@ Nothing is installed and nothing is uploaded: the page reads the file in your br
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
  
 
@@ -22,7 +22,11 @@ Nothing is installed and nothing is uploaded: the page reads the file in your br
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) to make a new canvas. Under  Tools , choose  DBC Editor . The canvas becomes the editor. You can also press `Ctrl+K` and run  New tool: DBC Editor .
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) with the sample DBC already in it.  Open  (`Ctrl+O`) replaces it with a file of yours.
+
+ 
+
+To open the editor yourself, go to [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) to make a new canvas. Under  Tools , choose  DBC Editor . The canvas becomes the editor. You can also press `Ctrl+K` and run  New tool: DBC Editor .
 
  
 
@@ -30,7 +34,7 @@ The New canvas dialog in Bridge Web: a canvas name, six layouts (Blank, Capture,
 
  
 
-The editor starts with two buttons.  Open  (`Ctrl+O`) reads a `.dbc` file from your computer;  New  starts an empty file. This guide uses the sample DBC from the [CAN log decoding guide](https://www.plotune.net/research/articles/decode-can-log-with-dbc): an invented vehicle with four messages, eleven signals and four nodes, released under CC0.
+Opened this way, the editor starts with two buttons.  Open  (`Ctrl+O`) reads a `.dbc` file from your computer;  New  starts an empty file. This guide uses the sample DBC from the [CAN log decoding guide](https://www.plotune.net/research/articles/decode-can-log-with-dbc): an invented vehicle with four messages, eleven signals and four nodes, released under CC0.
 
  
 
@@ -197,6 +201,6 @@ The DBC Editor is one of the Tools of [Bridge Web](https://bridge.plotune.net/),
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the DBC Editor](https://bridge.plotune.net/?demo=dbc-editor) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/dbc-viewer-and-editor-online

@@ -14,7 +14,7 @@ Nothing is installed and nothing is uploaded: the log and the DBC are read by th
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the sample log](https://bridge.plotune.net/?demo=can-log) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
  
 
@@ -55,6 +55,10 @@ To read or change a DBC file on its own, without a log, see [DBC viewer and edit
  
 
 ## Step 1: open the CAN log
+
+ 
+
+To see the result first, [open the sample log](https://bridge.plotune.net/?demo=can-log): it is already decoded with the sample DBC, in a Trace and an Oscilloscope. The steps below do the same with a log of yours.
 
  
 
@@ -170,6 +174,6 @@ Everything above runs in [Bridge Web](https://bridge.plotune.net/), free and wit
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+[Open the sample log](https://bridge.plotune.net/?demo=can-log) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/decode-can-log-with-dbc

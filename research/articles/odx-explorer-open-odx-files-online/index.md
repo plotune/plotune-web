@@ -14,7 +14,7 @@ This guide opens ODX files in ODX Explorer, one of the Tools of [Plotune Bridge 
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
 
  
 
@@ -42,11 +42,11 @@ A later version than 2.2.0 opens with a notice that it is read as 2.2.0.
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) and choose  ODX Explorer  under  Tools , or press `Ctrl+K` and run  New tool: ODX Explorer .
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) with the sample PDX already in it. To open it yourself, go to [bridge.plotune.net](https://bridge.plotune.net/). Press the  +  after the canvas tabs (or `Alt+N`) and choose  ODX Explorer  under  Tools , or press `Ctrl+K` and run  New tool: ODX Explorer .
 
  
 
-Press  Open  (`Ctrl+O`) and pick the files. A database is often split over several files (a diagnostic layer container, communication parameter specs, a multiple-ECU job spec): pick them all together, or drop them on the panel. A PDX opens on its own; ODX Explorer reads only its ODX files, and nothing in it is run.
+For your own files, press  Open  (`Ctrl+O`) and pick them. A database is often split over several files (a diagnostic layer container, communication parameter specs, a multiple-ECU job spec): pick them all together, or drop them on the panel. A PDX opens on its own; ODX Explorer reads only its ODX files, and nothing in it is run.
 
  
 
@@ -162,6 +162,6 @@ ODX Explorer is one of the Tools of [Bridge Web](https://bridge.plotune.net/), f
 
  
 
-[Open Bridge Web](https://bridge.plotune.net/) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
+[Open ODX Explorer](https://bridge.plotune.net/?demo=odx-explorer) [Sample PDX](https://www.plotune.net/research/somersault.pdx)
 
 Source: https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online

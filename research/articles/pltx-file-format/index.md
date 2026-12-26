@@ -74,7 +74,7 @@ In a local browser experiment with 1,048,576 synthetic samples, the first chart 
 
  
 
-- PLTX  suits repeated investigation in Plotune, especially when you open a few signals at a time or move between long recordings and short events. Open a `.pltx` recording in [Plotune Bridge Web](https://bridge.plotune.net/), select a signal in Variables and plot it in the Oscilloscope.
+- PLTX  suits repeated investigation in Plotune, especially when you open a few signals at a time or move between long recordings and short events. Open a `.pltx` recording in [Plotune Bridge Web](https://bridge.plotune.net/?demo=e-drive) (the link opens a sample recording), select a signal in Variables and plot it in the Oscilloscope.
  
 - ASAM MDF (MF4)  is a good interchange choice when other measurement tools need the original acquisition metadata, conversion rules or attachments. Keep the original MF4 when producing a smaller analysis copy.
  
