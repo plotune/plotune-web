@@ -65,6 +65,10 @@ There are two ways, and both do the same thing.
 
  
 
+Double-click.  Double-click a signal to plot it in the Oscilloscope in front, or in a new one if the canvas has none.
+
+ 
+
 Drag.  Drag one or more selected signals from the drawer and drop them on a panel. Where you drop matters: on a strip of an Oscilloscope, on a slot of a Map, on the code of a calculation, which makes the signal an input, or on a zone of an extension panel.
 
  

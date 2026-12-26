@@ -58,7 +58,7 @@ To read or change a DBC file on its own, without a log, see [DBC viewer and edit
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Choose  Add source  (the  +  on the left rail), then  Open file… , or press `Ctrl+O`, and pick the log. You can also drop the file onto the rail.
+Open [bridge.plotune.net](https://bridge.plotune.net/). Choose  Add source  (the  +  on the left rail), then  Open file… , or press `Ctrl+O`, and pick the log. You can also drop the file anywhere on the page.
 
  
 

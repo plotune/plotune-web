@@ -90,7 +90,7 @@ You add the sources. In the view:
 
  
 
-- Add source → Open file… , or drop a file onto the left rail. It opens the same formats as Bridge Web, and the file is not uploaded. What the assistant reads from it becomes part of the chat. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+- Add source → Open file… , or drop a file onto the view. It opens the same formats as Bridge Web, and the file is not uploaded. What the assistant reads from it becomes part of the chat. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
 - Add source → Open from Plotune…  opens a PLTX recording from your projects. It needs Full access.
  

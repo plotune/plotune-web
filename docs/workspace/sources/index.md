@@ -62,7 +62,7 @@ Use one of these:
 
 - Add source → Open file…  in the left rail, or `Ctrl+O`.
  
-- Drop files onto the left rail or the Sources drawer.
+- Drop files anywhere on the page. The Variables drawer opens with their signals; for a CAN log without a DBC, the Sources drawer opens instead.
  
 - Open a log or CSV file to analyse…  in the command palette.
  
@@ -211,7 +211,7 @@ A CAN source shows raw frames until a DBC decodes them.
 
 - Add a DBC on the channel in  Channels & decoders  (files) or  Decoders  (devices).
  
-- You can also drop a `.dbc` file on the rail. The Sources drawer opens, and you drop the file on the channel row.
+- You can also drop a `.dbc` file anywhere on the page. The Sources drawer opens, and you drop the file on the channel row.
  
 - A channel can have several DBCs. They are tried in order and the first one that knows a message decodes it. Drag the rows to change the order.
  

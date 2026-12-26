@@ -4293,7 +4293,7 @@ To read or change a DBC file on its own, without a log, see [DBC viewer and edit
 
  
 
-Open [bridge.plotune.net](https://bridge.plotune.net/). Choose  Add source  (the  +  on the left rail), then  Open file… , or press `Ctrl+O`, and pick the log. You can also drop the file onto the rail.
+Open [bridge.plotune.net](https://bridge.plotune.net/). Choose  Add source  (the  +  on the left rail), then  Open file… , or press `Ctrl+O`, and pick the log. You can also drop the file anywhere on the page.
 
  
 
@@ -8222,7 +8222,7 @@ Use one of these:
 
 - Add source → Open file…  in the left rail, or `Ctrl+O`.
  
-- Drop files onto the left rail or the Sources drawer.
+- Drop files anywhere on the page. The Variables drawer opens with their signals; for a CAN log without a DBC, the Sources drawer opens instead.
  
 - Open a log or CSV file to analyse…  in the command palette.
  
@@ -8371,7 +8371,7 @@ A CAN source shows raw frames until a DBC decodes them.
 
 - Add a DBC on the channel in  Channels & decoders  (files) or  Decoders  (devices).
  
-- You can also drop a `.dbc` file on the rail. The Sources drawer opens, and you drop the file on the channel row.
+- You can also drop a `.dbc` file anywhere on the page. The Sources drawer opens, and you drop the file on the channel row.
  
 - A channel can have several DBCs. They are tried in order and the first one that knows a message decodes it. Drag the rows to change the order.
  
@@ -8539,6 +8539,10 @@ Each signal shows its unit. A mark beside a signal tells you it is already plott
  
 
 There are two ways, and both do the same thing.
+
+ 
+
+Double-click.  Double-click a signal to plot it in the Oscilloscope in front, or in a new one if the canvas has none.
 
  
 
@@ -9638,7 +9642,7 @@ You add the sources. In the view:
 
  
 
-- Add source → Open file… , or drop a file onto the left rail. It opens the same formats as Bridge Web, and the file is not uploaded. What the assistant reads from it becomes part of the chat. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
+- Add source → Open file… , or drop a file onto the view. It opens the same formats as Bridge Web, and the file is not uploaded. What the assistant reads from it becomes part of the chat. See [Sources, files and decoders](https://www.plotune.net/docs/workspace/sources).
  
 - Add source → Open from Plotune…  opens a PLTX recording from your projects. It needs Full access.
  
