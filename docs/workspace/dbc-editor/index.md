@@ -44,6 +44,52 @@ The editor works on its own copy of the file. A DBC that decodes a source ([Sour
 
  
 
+## Drafting a DBC from a CAN log
+
+ 
+
+When a CAN log has no DBC,  Draft DBC  works one out from its frames. The button is on the channel's  No decoder  row in the Sources drawer, and in the source's configuration window beside  Add…  and  Use existing . Everything is computed on your computer.
+
+ 
+
+The draft opens here as `<log>-draft.dbc` (with the channel in the name when the log has several), not saved yet, and decodes the channel at once, so you can plot its signals. A log of a few minutes takes about a second.
+
+ 
+
+| In the draft | What it is |
+| --- | --- |
+| Msg_1A0 | A message, named after its ID. |
+| Counter | A counter found by its steps. The comment gives its range or its step. |
+| Checksum | A sum, XOR or CRC that holds for the recorded frames. The comment names the formula. |
+| Signal_16, Bit_13 | A likely signal or single bit, named after its start bit. |
+| Unsure_24 | A signal or bit that may be cut in the wrong place. |
+
+ 
+
+Every signal's comment starts with  Draft, likely  or  Draft, unsure , and every message's comment is  Draft . The file's comment says that it is not verified. The comments stay in the saved file until you change them.
+
+ 
+
+A draft is a starting point, not a finished database:
+
+ 
+
+- In drives of cars the method had not seen, about two in three signals had exactly the right bits. Of those marked  likely , about four in five had.
+ 
+- Bits that never change in the log are left out. Record the functions you care about.
+ 
+- Names, factors, offsets and units are not in the frames. Every factor is 1 and every offset 0.
+ 
+- Multiplexed messages are not recognised.
+ 
+- A very long log is read in 48 parts spread over it. A message sent only between them is missing.
+
+ 
+
+Correct the draft here and save it. To decode the log with the corrected file, choose  Replace  on the channel's draft and pick the saved file.
+
+ 
+
 ## The editor at a glance
 
  

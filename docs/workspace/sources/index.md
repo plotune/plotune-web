@@ -169,7 +169,7 @@ The configuration window of [2] demo-drive on the Channels and decoders tab. CAN
  
 - Decoders of the channel , in priority order.
  
-- Add…  picks a DBC file.  Use existing  reuses a DBC that is already in the workspace.
+- Add…  picks a DBC file.  Use existing  reuses a DBC that is already in the workspace. On a log's channel with no DBC,  Draft DBC  [works one out from the frames](https://www.plotune.net/docs/workspace/dbc-editor).
  
 - Messages  filter:  All ,  Only  the chosen messages, or all  Except  the chosen ones.
  
