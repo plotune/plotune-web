@@ -56,6 +56,10 @@ The draft opens here as `<log>-draft.dbc` (with the channel in the name when the
 
  
 
+A draft of a log without a DBC, open in the DBC Editor and not saved: 4 messages and 11 signals. Message 0x0C8 has Signal_0, Signal_16, Signal_24 and Counter in its layout, and the comment of Signal_0 is Draft, likely.
+
+ 
+
 | In the draft | What it is |
 | --- | --- |
 | Msg_1A0 | A message, named after its ID. |
@@ -86,7 +90,7 @@ A draft is a starting point, not a finished database:
 
  
 
-Correct the draft here and save it. To decode the log with the corrected file, choose  Replace  on the channel's draft and pick the saved file.
+Correct the draft here and save it. To decode the log with the corrected file, choose  Replace  on the channel's draft and pick the saved file. The guide [Draft a DBC file from a CAN log](https://www.plotune.net/research/articles/draft-dbc-from-can-log) does this with a sample log and compares the draft with the real DBC.
 
  
 

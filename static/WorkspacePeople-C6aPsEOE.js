@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-Wy9s6hX0.js";import{t as n}from"./WorkspacePage-CPJ7ltI_.js";import{n as r}from"./MembersSection-CJf5lGWY.js";e();var i=t();function a(){return(0,i.jsx)(n,{section:`people`,title:`People`,children:({workspace:e,manager:t,run:n})=>(0,i.jsx)(r,{workspace:e,canManage:t,run:n})})}export{a as default};

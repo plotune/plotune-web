@@ -85,6 +85,32 @@ RMS Home: 24 requirements written, 19 approved, 13 tested and 9 verified, with t
 
 - Linked  on a requirement or test case shows the session, event or file that a run gave as evidence.
 
+### Import requirements (ReqIF)
+
+RMS imports `.reqif` and `.reqifz` files from DOORS and other requirements tools. Members, Admins and Owners can import; Viewers can preview a file.
+
+- In RMS, open  More ,  Settings ,  Data exchange (ReqIF)  and choose the file.
+
+- Choose the product, and check which attribute is the  Requirement text  and what each link type becomes.
+
+- Choose  Preview . It lists what is new, changed, in conflict or skipped, and writes nothing.
+
+- Write a reason and choose  Apply import .  Compared with the file  then shows how many requirements, headings, links, attachments and values the file has and how many RMS has.
+
+Data exchange (ReqIF) with the preview of a file: the product, the text attribute and the link type at the top, then the counts, a warning and the list of headings and new requirements.
+
+- New requirements are drafts. Chapter titles become the  Section  of the requirements below them, and attributes RMS has no field for are kept under  Imported .
+
+- Pictures and attached files in a `.reqifz` go to the project's files, in the folder RMS import.
+
+- Importing the same file again changes nothing. A newer export updates the requirements it brought before.
+
+- A workspace can import 1,000 new or changed requirements and links a day, until 00:00 UTC, over all its projects. Split a larger file by chapters over several days and import the complete file last.
+
+- A project holds up to 5,000 requirements, and a file can be up to 256 MB.
+
+The guide [How to import a ReqIF file](https://www.plotune.net/research/articles/import-reqif-file) goes through it with a sample file.
+
 ## Stream
 
 Stream Home: the events of the last 24 hours as bars, and the last events, devices, dashboards and webhooks below.

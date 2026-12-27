@@ -168,13 +168,13 @@ TopicSort
 
 ## Guides
 
-[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-17 · 4 min read · GuideWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-20 · 5 min read · GuideFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)
+[2026-12-01 · 8 min read · GuideRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-12-01 · 7 min read · GuideRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 7 min read · GuideMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-13 · 6 min read · GuideCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-14 · 7 min read · GuideDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-16 · 7 min read · GuideODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-17 · 4 min read · GuideWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-20 · 5 min read · GuideFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[2026-12-27 · 6 min read · GuideRun CAPL tests in the browser, on a simulated CAN busOpen a project with CAPL programs and test modules in the browser, run it on a simulated CAN bus, find the failing step and correct it. With a sample project. No install, nothing uploaded.](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[2026-12-27 · 8 min read · GuideCAN bus reverse engineering: draft a DBC file from a CAN logNo DBC for your CAN log? Work out counters, checksums and signal boundaries from the recorded frames, compare the draft with the real DBC, and correct it. In the browser, nothing uploaded.](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[2026-12-27 · 7 min read · GuideHow to import a ReqIF file (.reqif or .reqifz) and check that nothing was lostImport a ReqIF file from DOORS or another requirements tool step by step: choose the text attribute, map the links, read the preview, and compare the counts afterwards. With a sample file.](https://www.plotune.net/research/articles/import-reqif-file/)
 
 ## Published reports
 
- 20 reports
+ 23 reports
 
-[2026-12-20 · 5 min read · MCP for Hardware TestingFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails/)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation/)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab/)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems/)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution/)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp/)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development/)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop/)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests/)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents/)
+[2026-12-27 · 7 min read · Requirements guidesHow to import a ReqIF file (.reqif or .reqifz) and check that nothing was lostImport a ReqIF file from DOORS or another requirements tool step by step: choose the text attribute, map the links, read the preview, and compare the counts afterwards. With a sample file.](https://www.plotune.net/research/articles/import-reqif-file/)[2026-12-27 · 8 min read · CAN / ECU TestingCAN bus reverse engineering: draft a DBC file from a CAN logNo DBC for your CAN log? Work out counters, checksums and signal boundaries from the recorded frames, compare the draft with the real DBC, and correct it. In the browser, nothing uploaded.](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[2026-12-27 · 6 min read · CAN / ECU TestingRun CAPL tests in the browser, on a simulated CAN busOpen a project with CAPL programs and test modules in the browser, run it on a simulated CAN bus, find the failing step and correct it. With a sample project. No install, nothing uploaded.](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[2026-12-20 · 5 min read · MCP for Hardware TestingFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails/)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation/)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab/)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems/)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution/)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp/)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development/)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop/)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests/)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents/)
 
 Source: https://www.plotune.net/research/reports
 
@@ -2623,6 +2623,32 @@ RMS Home: 24 requirements written, 19 approved, 13 tested and 9 verified, with t
 
 - Linked  on a requirement or test case shows the session, event or file that a run gave as evidence.
 
+### Import requirements (ReqIF)
+
+RMS imports `.reqif` and `.reqifz` files from DOORS and other requirements tools. Members, Admins and Owners can import; Viewers can preview a file.
+
+- In RMS, open  More ,  Settings ,  Data exchange (ReqIF)  and choose the file.
+
+- Choose the product, and check which attribute is the  Requirement text  and what each link type becomes.
+
+- Choose  Preview . It lists what is new, changed, in conflict or skipped, and writes nothing.
+
+- Write a reason and choose  Apply import .  Compared with the file  then shows how many requirements, headings, links, attachments and values the file has and how many RMS has.
+
+Data exchange (ReqIF) with the preview of a file: the product, the text attribute and the link type at the top, then the counts, a warning and the list of headings and new requirements.
+
+- New requirements are drafts. Chapter titles become the  Section  of the requirements below them, and attributes RMS has no field for are kept under  Imported .
+
+- Pictures and attached files in a `.reqifz` go to the project's files, in the folder RMS import.
+
+- Importing the same file again changes nothing. A newer export updates the requirements it brought before.
+
+- A workspace can import 1,000 new or changed requirements and links a day, until 00:00 UTC, over all its projects. Split a larger file by chapters over several days and import the complete file last.
+
+- A project holds up to 5,000 requirements, and a file can be up to 256 MB.
+
+The guide [How to import a ReqIF file](https://www.plotune.net/research/articles/import-reqif-file) goes through it with a sample file.
+
 ## Stream
 
 Stream Home: the events of the last 24 hours as bars, and the last events, devices, dashboards and webhooks below.
@@ -4677,7 +4703,7 @@ Step 3 below shows Bridge Web giving the same four values for that frame.
 
  
 
-To read or change a DBC file on its own, without a log, see [DBC viewer and editor, online and free](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online).
+To read or change a DBC file on its own, without a log, see [DBC viewer and editor, online and free](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online). If you have a log but no DBC, see [how to draft a DBC file from a CAN log](https://www.plotune.net/research/articles/draft-dbc-from-can-log).
 
  
 
@@ -4804,6 +4830,212 @@ Everything above runs in [Bridge Web](https://bridge.plotune.net/), free and wit
 [Open the sample log](https://bridge.plotune.net/?demo=can-log) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Sample DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
 
 Source: https://www.plotune.net/research/articles/decode-can-log-with-dbc
+
+---
+
+# CAN bus reverse engineering: draft a DBC file from a CAN log
+
+CAN / ECU Testing
+
+
+
+CAN / ECU Testing  8 min read  Published 2026-12-27
+
+A CAN log without a DBC file is a list of numbers. Finding out what they mean by hand is slow: you watch bytes change, guess where a signal starts, and try again. Part of that work follows rules, so a program can do it. A counter goes up by one with every frame. A checksum can be recalculated. The low bits of a measured value change more often than the high ones.
+
+ 
+
+This guide drafts a DBC from a CAN log in [Plotune Bridge Web](https://bridge.plotune.net/), compares the draft with the real DBC of the same log, and corrects a signal. It also says how often such a draft is wrong. The log stays on your computer, and no AI service is called.
+
+ 
+
+[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc)
+
+ 
+
+## What a log can tell you, and what it cannot
+
+ 
+
+| In the frames | Not in the frames |
+| --- | --- |
+| Which identifiers are sent, how long and how often | The names of messages and signals |
+| Where one signal ends and the next begins, as a good guess | Factor, offset and unit |
+| Counters and checksums | What a value means, such as 3 = Drive |
+| Byte order and sign, as a good guess | Signals that never changed in the recording |
+
+ 
+
+The right column is your part. It needs knowledge of the vehicle or machine: what happened, and when.
+
+ 
+
+## Step 1: record something worth analysing
+
+ 
+
+The method sees only bits that change. If the car stands still, the speed is a row of zeros and no signal is found there. Before you record, write down what you will do: start, turn the steering wheel to both ends, brake, change gear, open a door. Do one thing at a time and note the time.
+
+ 
+
+You can use the sample log for now. It is a 60 second drive of an invented vehicle with 6,900 frames, and its real DBC is known, so we can check the result.
+
+ 
+
+## Step 2: draft the DBC
+
+ 
+
+Open [bridge.plotune.net](https://bridge.plotune.net/) and drop the log on the page. ASC, BLF, candump and other [log formats](https://www.plotune.net/docs/workspace/sources) open. Then open  Sources  (the top icon on the left), unfold the log and its channel, and choose  Draft DBC  on the row  No decoder .
+
+ 
+
+The Sources drawer with plotune-demo-drive, channel CAN1 with 6,900 frames, and below it No decoder with the button Draft DBC.
+
+ 
+
+A log of a few minutes takes about a second. The draft opens in the DBC Editor and decodes the log at once.
+
+ 
+
+The DBC Editor with plotune-demo-drive-draft.dbc, 4 messages and 11 signals, not saved. Message 0x0C8 has Signal_0 with 13 bits, Signal_16 with 5, Signal_24 with 8 and Counter with 4. The comment of Signal_0 is Draft, likely.
+
+ 
+
+Every signal is named after its start bit and marked  likely  or  unsure  in its comment. Counters and checksums are named as such.
+
+ 
+
+## Step 3: compare it with the real DBC
+
+ 
+
+With your own log you cannot do this step. Here we can, and it shows what to expect. These are all 11 signals of the sample:
+
+ 
+
+| Message | Real signal | Real bits | Drafted bits | Draft says |
+| --- | --- | --- | --- | --- |
+| 0x0C8 | EngineSpeed | 0, 16 long | 0, 13 long | likely |
+| 0x0C8 | CoolantTemp | 16, 8 long | 16, 5 long | likely |
+| 0x0C8 | ThrottlePosition | 24, 8 long | 24, 8 long | likely |
+| 0x0C8 | AliveCounter | 32, 4 long | 32, 4 long | likely, counts 0 to 15 |
+| 0x1F4 | VehicleSpeed | 0, 16 long | 0, 14 long | likely |
+| 0x1F4 | SteeringAngle | 16, 16 long, signed | 16, 16 long, signed | unsure |
+| 0x1F4 | LongitudinalAccel | 32, 16 long, signed | 32, 16 long, signed | likely |
+| 0x2BC | BrakePedal | 0, 1 long | 0, 1 long | likely |
+| 0x2BC | BrakePressure | 8, 12 long | 8, 8 long | likely |
+| 0x3E8 | GearSelector | 0, 4 long | 0, 2 long | unsure |
+| 0x3E8 | CurrentGear | 4, 4 long | 4, 3 long | likely |
+
+ 
+
+Every signal starts at the right bit. Six are too short, all for the same reason: their highest bits never changed. The engine never went fast enough to use bits 13 to 15, so nothing in the log says that they belong to the engine speed.
+
+ 
+
+This is an easy log: made by a script, clean and small. A real car is harder. More on that [below](https://www.plotune.net/research/articles/draft-dbc-from-can-log/#how-good-is-a-draft).
+
+ 
+
+## Step 4: plot the signals and recognise them
+
+ 
+
+Shape is the best clue to meaning. Go back to  Canvas 1 , open  Variables  (the second icon on the left) and double-click a signal to plot it. Here are `Signal_0` of message `0x0C8` and `Signal_0` of message `0x1F4`:
+
+ 
+
+An Oscilloscope with two drafted signals. One rises smoothly, stays level and falls. The other jumps from zero to a steady level, then rises and drops back several times while the first one climbs, and again while it falls.
+
+ 
+
+One rises smoothly, holds and falls. The other jumps up at the start, then climbs and drops back several times while the first one rises. That is a vehicle speed, and an engine speed with gear changes.
+
+ 
+
+## Step 5: correct the draft
+
+ 
+
+Back in the DBC Editor, give the signal its name, its full length and its scaling. The factor comes from a value you know. In this log the engine idles at about 800 rpm and the raw value there is about 3,200, so the factor is 0.25.
+
+ 
+
+The same message after the correction: the signal is named EngineSpeed, starts at bit 0, is 16 bits long, with factor 0.25 and unit rpm.
+
+ 
+
+The three bits above the signal are free in the layout, and signals often fill whole bytes, so 16 bits is a fair choice. Drag the end of the bar or type the length.
+
+ 
+
+Save  (`Ctrl+S`) writes the DBC. To decode the log with the corrected file, choose  Replace  on the draft in Sources and pick the saved file. The [DBC viewer and editor guide](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online) shows the editor step by step.
+
+ 
+
+## How good is a draft?
+
+ 
+
+We measured it on public recordings of 14 cars of six makes that the method had not seen, against the community DBCs of the opendbc project. A signal counts as right only if it has exactly the right bits. Bits that never changed are left out of the count, and so are multiplexed messages.
+
+ 
+
+| Recording of each car | Score of the draft (F1) | Our rebuild of READ, a published method |
+| --- | --- | --- |
+| Six drives of one minute | 64 | 46 |
+| One drive of one minute | 73 | 58 |
+
+ 
+
+A score of 100 would be a perfect draft. In plain words: expect about one signal in three to be cut in the wrong place. Of the signals marked  likely , about four in five were right; of the others, about two in five. It depends on the make: in the first row the scores ran from 46 to 85.
+
+ 
+
+These numbers come from our own test, made once before the last changes to the method. The community DBCs are themselves the result of reverse engineering, not the makers' files.
+
+ 
+
+Known limits:
+
+ 
+
+- Multiplexed messages are not recognised. Their signals are cut as if they were always there.
+ 
+- A counter longer than one byte is cut at the byte.
+ 
+- A message with fewer than 20 frames gets no signals.
+ 
+- Names, factors, offsets and units are always left to you.
+
+ 
+
+Do not send frames to a vehicle based on a draft.  A draft is for reading a log. A wrong guess in a plot costs you a minute; a wrong frame on a live bus can cost much more. Analyse only vehicles and systems that you own or are allowed to examine.
+
+ 
+
+## In Bridge Web
+
+ 
+
+Draft DBC is part of [Bridge Web](https://bridge.plotune.net/), free and without an account. The [DBC Editor documentation](https://www.plotune.net/docs/workspace/dbc-editor) describes what a draft contains. If you do have a DBC, start with [how to decode a CAN log with a DBC file](https://www.plotune.net/research/articles/decode-can-log-with-dbc).
+
+ 
+
+[Open Bridge Web](https://bridge.plotune.net/) [Sample log (ASC)](https://www.plotune.net/research/plotune-demo-drive.asc) [Its real DBC](https://www.plotune.net/research/plotune-demo-drive.dbc)
+
+ 
+
+## Sources
+
+ 
+
+- M. Marchetti and D. Stabili, [READ: Reverse Engineering of Automotive Data Frames](https://iris.unimore.it/bitstream/11380/1185929/1/08466914_mio.pdf), IEEE Transactions on Information Forensics and Security, vol. 14, no. 4, 2019: signal boundaries, counters and checksums from how often each bit changes.
+ 
+- M. E. Verma et al., [CAN-D: A Modular Four-Step Pipeline for Comprehensively Decoding Controller Area Network Data](https://arxiv.org/pdf/2006.05993): byte order and signed values.
+
+Source: https://www.plotune.net/research/articles/draft-dbc-from-can-log
 
 ---
 
@@ -4950,6 +5182,189 @@ The Free plan includes the connector. [Connect your assistant](https://www.plotu
 - Plotune, [MCP connector documentation](https://www.plotune.net/docs/mcp).
 
 Source: https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp
+
+---
+
+# How to import a ReqIF file (.reqif or .reqifz) and check that nothing was lost
+
+Requirements guides
+
+
+
+Requirements guides  7 min read  Published 2026-12-27
+
+A ReqIF file carries requirements from one tool to another: the objects, their attributes, their order and their links. The import itself takes a few clicks. The questions come before and after it. Which attribute holds the requirement text? What happens to chapter titles? Did all links arrive?
+
+ 
+
+This guide imports a small file into [Plotune RMS](https://www.plotune.net/rms/) and answers those questions on the way. If you are planning a whole migration, read [Moving requirements out of DOORS](https://www.plotune.net/research/articles/moving-requirements-out-of-doors) first: it covers what to export, what stays behind and how to run a pilot.
+
+ 
+
+[Create a free workspace](https://www.plotune.net/register/?from=reqif-guide) [Sample file (.reqif)](https://www.plotune.net/research/coolant-pump-sample.reqif)
+
+ 
+
+## .reqif and .reqifz
+
+ 
+
+- `.reqif`  is one XML file with the requirements.
+ 
+- `.reqifz`  is a ZIP archive with the ReqIF file and the files it refers to, such as pictures.
+
+ 
+
+If your requirements contain pictures or attached files, ask for a `.reqifz`. A `.reqif` alone only names them.
+
+ 
+
+## The sample file
+
+ 
+
+The sample describes a coolant pump: 9 requirements under 4 headings, with 4 links between them. Its attributes have the names that DOORS users know: Object Text, Object Heading and Object Identifier, plus Owner and Rationale. It is made up for this guide and written by hand, not exported from DOORS, and released under CC0 1.0.
+
+ 
+
+## Step 1: choose the file and the product
+
+ 
+
+In RMS, open  More ,  Settings , then  Data exchange (ReqIF) . Or press `Ctrl+K` and choose  Import ReqIF . New requirements need a product to belong to, so create one first if the project is empty. You need the role Member, Admin or Owner; a Viewer can only look at the preview.
+
+ 
+
+Choose the file. RMS reads it in your browser and shows what it found:
+
+ 
+
+Import ReqIF with coolant-pump.reqif chosen: Product for new requirements is Coolant pump, Requirement text is Object Text, Links refines become Related to, and Allow requirements without acceptance criteria is ticked.
+
+ 
+
+| Choice | What to check |
+| --- | --- |
+| Product for new requirements | Where new requirements go. They get the next free IDs of that product. |
+| Requirement text | The attribute that holds the requirement. RMS picks a known name, such as Object Text or ReqIF.Text, or else the attribute with the most text. Correct it if it is wrong. |
+| Links “…” | One choice for each link type in the file. A type that RMS does not have becomes Related to, and the link keeps its original name in a note. |
+| Allow requirements without acceptance criteria | Ticked when the file has none. Each such requirement gets a placeholder, to be replaced before approval. |
+
+ 
+
+## Step 2: read the preview
+
+ 
+
+Choose  Preview . Nothing is written yet. Every object and link gets a status:
+
+ 
+
+The import preview of the sample: 13 new, 4 heading, nothing changed, in conflict, removed, skipped or invalid. A warning says that Owner is kept as extension data. The table lists headings such as Pump operation and new requirements.
+
+ 
+
+| Status | Meaning |
+| --- | --- |
+| New | Will be created. Requirements start as drafts. |
+| Heading | A chapter title. It is not a requirement; it is kept as the section of the requirements below it. |
+| Changed, Unchanged | Already in RMS from an earlier import, with or without a difference. |
+| Conflict | Changed in the file and in RMS. You choose which version stays. |
+| Removed | Imported earlier, but no longer in the file. RMS keeps it. |
+| Skipped | Not imported. The import record keeps it with its values. |
+| Invalid | Cannot be imported as it is, and stops the import until it is solved. |
+
+ 
+
+The sample shows  13 new : 9 requirements and 4 links. The warning about  Owner  is good news: RMS has no field of that name, so the value is kept with each requirement instead of being dropped.
+
+ 
+
+Look for these three before you go on:
+
+ 
+
+- Headings that should be requirements , or the other way round. Then the wrong text attribute is chosen.
+ 
+- Skipped links.  Often the other end of the link is in a module that was not exported.
+ 
+- Warnings about files.  A picture that is named in the text but missing from the archive is listed here.
+
+ 
+
+## Step 3: apply and compare
+
+ 
+
+Write a reason, such as “Pilot module: coolant pump”, and choose  Apply import . RMS then reads everything back and compares it with the file:
+
+ 
+
+Compared with the file: Requirements 9 in file and 9 in RMS, Headings 4 and 4, Links 4 and 4, Attribute values 37 and 37.
+
+ 
+
+If the second number is lower, something did not arrive, and the preview's list and warnings say what. Keep a picture of this table with the pilot: it is the first thing a reviewer will ask for.
+
+ 
+
+The requirements are now in RMS as drafts, in the order of the file:
+
+ 
+
+The Requirements page after the import: PMP-001 to PMP-009, each with its text, No test case and the state Draft.
+
+ 
+
+Open one to see where it came from. Under  Imported  are its section, its original ID (`CP-2`) and the attributes that RMS has no field for.
+
+ 
+
+## Importing the same file again
+
+ 
+
+Each object in a ReqIF file has an identifier that stays the same in later exports. RMS keeps it. So the same file changes nothing the second time, and a newer export of the same module updates the requirements instead of creating them twice. This also helps when an import stops halfway, for example because the connection was lost: what was written stays, and importing the file again adds only the rest.
+
+ 
+
+## Limits
+
+ 
+
+- Daily limit.  In the Plotune cloud, a workspace can import 1,000 requirements and links a day, over all its projects. New and changed ones count, unchanged ones do not. The day ends at 00:00 UTC. For a larger file, split it by chapters over several days and import the complete file last, so that links between the parts are added.
+ 
+- Size.  A project holds up to 5,000 requirements. A file can be up to 256 MB.
+ 
+- Formatting.  The text is shown as plain text. Bold, tables and lists lose their look; check requirements that depend on a table.
+ 
+- What never comes from a file.  Approvals, test results and baselines are not taken over. Test cases in a file are not imported either.
+ 
+- Not tested with every tool.  We tested the import with public ReqIF files from many sources, but not with a fresh export from a current DOORS installation. Start with one module and compare the counts.
+
+ 
+
+Baselines and change history are not part of ReqIF at all. [What to do with them](https://www.plotune.net/research/articles/moving-requirements-out-of-doors#what-to-do-with-history-and-baselines) is a decision to take before the move.
+
+ 
+
+## In Plotune RMS
+
+ 
+
+[Plotune RMS](https://www.plotune.net/rms/) keeps requirements, their test cases and the results in one place, with reviewed revisions and frozen baselines. You can [create a free workspace](https://www.plotune.net/register/?from=reqif-guide) and import the sample or a module of your own. Every page of the workspace is described in the [workspace guide](https://www.plotune.net/docs/console#rms-import).
+
+ 
+
+## Sources
+
+ 
+
+- Object Management Group, [Requirements Interchange Format (ReqIF) 1.2](https://www.omg.org/spec/ReqIF/1.2/PDF), formal/2016-07-01, 2016: identifiers, attributes, hierarchy and relations.
+ 
+- IBM, [Importing and exporting ReqIF files](https://ibm.com/support/knowledgecenter/SSYMRC_7.0.2/com.ibm.rational.rrm.help.doc/topics/t_reqif_intro.html), DOORS Next 7.0.2 documentation: `.reqif` and `.reqifz` files.
+
+Source: https://www.plotune.net/research/articles/import-reqif-file
 
 ---
 
@@ -5129,7 +5544,7 @@ This is a decision to write down, not a technical limit to work around. Teams th
 
  
 
-[Plotune RMS](https://www.plotune.net/rms/) imports ReqIF 1.2 files. You choose the file and the product, preview every object and relation, give a reason and apply; requirements arrive as drafts for your team to review. A requirement without acceptance criteria is rejected unless you tick the option that allows it, so it is marked for definition before approval. It keeps each partner identifier, so importing the same file again changes nothing and an updated file updates the records it already has. From there every revision is reviewed and approved, and baselines start with the first one you freeze. You can [create a free workspace](https://www.plotune.net/register/?from=doors-guide) and import a pilot module, or start with [the small sample file](https://www.plotune.net/research/gd-1-sample-requirements.reqif).
+[Plotune RMS](https://www.plotune.net/rms/) imports ReqIF 1.2 files. You choose the file and the product, preview every object and relation, give a reason and apply; requirements arrive as drafts for your team to review, with their chapter, links, pictures and other attributes. After the import RMS compares its counts with the file. A requirement without acceptance criteria gets a placeholder, so it is marked for definition before approval; if only some lack them, you tick the option that allows it. It keeps each partner identifier, so importing the same file again changes nothing and an updated file updates the records it already has. A workspace can import 1,000 new or changed requirements and links a day, so plan larger modules over several days. [How to import a ReqIF file](https://www.plotune.net/research/articles/import-reqif-file) shows each step. From there every revision is reviewed and approved, and baselines start with the first one you freeze. You can [create a free workspace](https://www.plotune.net/register/?from=doors-guide) and import a pilot module, or start with [the small sample file](https://www.plotune.net/research/gd-1-sample-requirements.reqif).
 
  
 
@@ -5812,6 +6227,210 @@ In [Plotune RMS](https://www.plotune.net/rms/) the matrix is not a separate file
 - IEEE, [ISO/IEC/IEEE 29148:2018, Systems and software engineering: Life cycle processes, Requirements engineering](https://standards.ieee.org/ieee/29148/6937/), abstract.
 
 Source: https://www.plotune.net/research/articles/requirements-traceability-matrix
+
+---
+
+# Run CAPL tests in the browser, on a simulated CAN bus
+
+CAN / ECU Testing
+
+
+
+CAN / ECU Testing  6 min read  Published 2026-12-27
+
+CAPL is the C-like language in which many ECU tests are written. It belongs to Vector's CANoe and CANalyzer, so a CAPL test usually runs only on a computer that has them. Often you want less than that: to see if a changed test still passes, or to read a colleague's test and watch what it does. The CAN Test Runner in [Plotune Bridge Web](https://bridge.plotune.net/) does this in a browser tab. It opens the project folder and runs the programs on a simulated CAN bus.
+
+ 
+
+This guide takes a small project with a mistake in it, finds the failing step, corrects the program and runs it again. Nothing is installed and nothing is uploaded: the page reads the files on your computer.
+
+ 
+
+[Open Bridge Web](https://bridge.plotune.net/) [Sample project (ZIP)](https://www.plotune.net/research/interior-light-capl.zip)
+
+ 
+
+## The sample project
+
+ 
+
+The sample is an interior light that follows the driver's door. It has one CAN database, two simulated nodes and one test module:
+
+ 
+
+| File | What it does |
+| --- | --- |
+| interior-light.dbc | Three messages: DoorState, LightState and DoorCommand |
+| Nodes/Door.can | Sends DoorState every 50 ms and follows DoorCommand |
+| Nodes/Light.can | Sends LightState some time after the door changed |
+| Tests/LightTests.can | Three test cases for the door and the light |
+
+ 
+
+This is the test case that matters here. It opens the door, waits for the door's message, then gives the light 150 ms (`cMaxDelay`) to answer:
+
+ 
+
+```
+testcase TcLightOn()
+{
+  testCaseTitle("LIGHT-1", "The light goes on when the door opens");
+  moveDoor(1);
+  if (testWaitForMessage(DoorState, 100) == 1)
+    testStepPass("door", "The door reports its state");
+  if (testWaitForMessage(LightState, cMaxDelay) == 1)
+    testStepPass("light", "The light answered in time");
+  else
+    testStepFail("light", "No answer within %d ms", cMaxDelay);
+  testWaitForTimeout(200);
+}
+```
+
+ 
+
+The project is made up for this guide and released under CC0 1.0. Its configuration file is written by hand and holds only the parts that the CAN Test Runner reads, so do not expect it to open in CANoe.
+
+ 
+
+## Step 1: open the project
+
+ 
+
+Open [bridge.plotune.net](https://bridge.plotune.net/), press `Ctrl+K`, type  CAN Test  and choose  New tool: CAN Test Runner . Choose  Open ZIP  and pick the sample. For a project of your own, choose  Open  and pick the folder with the `.cfg` file, or drop the folder on the page.
+
+ 
+
+The CAN Test Runner with interior-light.cfg open: 3 tests, 2 nodes, 1 database, No problems. The test cases TcDoorCycle, TcLightOn and TcLightOff are listed as Not run, with the CAPL program LightTests.can below.
+
+ 
+
+The bar at the top says what was found: 3 tests, 2 nodes, 1 database and  No problems . If a file is missing, this is where you see it.
+
+ 
+
+## Step 2: run the tests
+
+ 
+
+Press  Run  (`Ctrl+Enter`). The time is simulated, so the result is there almost at once: the run covers 1.05 s of bus time. One test passed and two failed.
+
+ 
+
+Click  LIGHT-1  in the tree. The step table shows where it went wrong: the door reported its state at 0.300 s, and at 0.450 s the test gave up on the light.
+
+ 
+
+Test case LIGHT-1, Failed. Step door passed at 0.300136 s: The door reports its state. Step light failed at 0.450136 s: No answer within 150 ms. The program below is scrolled to the test case TcLightOn.
+
+ 
+
+## Step 3: look at the bus
+
+ 
+
+A failed step says that the light did not answer in time. It does not say if the light answered at all.  Trace  does: it lists every frame on the simulated bus.
+
+ 
+
+The Trace of the run: DoorState every 50 ms, DoorCommand at 0.250252 s with data 01, DoorState with the door open at 0.300136 s, and LightState from the node Light at 0.480256 s.
+
+ 
+
+`DoorState` carries the open door for the first time at 0.300136 s. `LightState` follows at 0.480256 s. The light works, but it needs 180 ms and the test allows 150 ms.
+
+ 
+
+## Step 4: correct the program and run again
+
+ 
+
+Choose  Nodes , then  Light . The delay is in line 4 of its program:
+
+ 
+
+```
+const int cDelay = 180;   // ms from the door's message to the light
+```
+
+ 
+
+Change `180` to `80` and press `Ctrl+Enter`. All three tests pass.
+
+ 
+
+The node Light with its program Light.can, cDelay changed to 80. The panel bar shows 3 passed and a green Passed label, and a dot that marks the unsaved change.
+
+ 
+
+The dot beside the file name marks a change that is not saved.  Save  (`Ctrl+S`) downloads the changed program; put it into your project folder yourself, because a web page cannot write there.
+
+ 
+
+In a real project, ask first which side is wrong. Here the limit of 150 ms was taken as the requirement, so the light had to change, not the test.
+
+ 
+
+## When a run is incomplete
+
+ 
+
+Real projects use more than a sample does. When a program needs something that the tool does not have, the run is marked  Incomplete  and is never shown as passed. For this picture, a call to start a Windows program was added to the light:
+
+ 
+
+An incomplete run: 1 passed, 2 inconclusive. Missing or failed lists function sysExec, 2 times, at Light.can line 23.
+
+ 
+
+Missing or failed  names the function and the line. Everything that depends on it is inconclusive until you take it out or replace it.
+
+ 
+
+## What runs, and what does not
+
+ 
+
+| Runs | Does not run |
+| --- | --- |
+| CAPL programs of simulated nodes | CAPL DLLs and .NET code |
+| CAPL test modules, also from test environments (.tse) | Test units (.vtuexe) |
+| XML test modules (.xml, .vxt), most steps and checks | Panels and encrypted files |
+| Classic CAN on a simulated bus at 500 kbit/s | LIN, FlexRay, MOST, J1939 |
+| Diagnostics with a .cdd description | A real CAN bus or device |
+
+ 
+
+Three more limits to know:
+
+ 
+
+- Replay blocks and interactive generators are not run, and the tool does not tell you.  If your project relies on them, their frames are missing from the run.
+ 
+- The bus rate of the project is not read.  The simulated bus is always 500 kbit/s.
+ 
+- It has not been compared side by side with CANoe.  Treat a pass here as an early check, not as release evidence.
+
+ 
+
+So it does not replace a CANoe licence. It is useful before one is needed: checking a changed test, reading a project on a computer without the tool, or learning CAPL.
+
+ 
+
+## In Bridge Web
+
+ 
+
+The CAN Test Runner is one of the Tools of [Bridge Web](https://bridge.plotune.net/), free and without an account. Its [documentation](https://www.plotune.net/docs/workspace/can-test-runner) lists every outcome, menu and file type. To look at a recorded log instead of a simulated bus, see [how to decode a CAN log with a DBC file](https://www.plotune.net/research/articles/decode-can-log-with-dbc).
+
+ 
+
+[Open Bridge Web](https://bridge.plotune.net/) [Sample project (ZIP)](https://www.plotune.net/research/interior-light-capl.zip)
+
+ 
+
+CANoe and CANalyzer are products of Vector Informatik GmbH. Plotune is not affiliated with Vector.
+
+Source: https://www.plotune.net/research/articles/run-capl-tests-in-the-browser
 
 ---
 
@@ -8181,6 +8800,8 @@ Bridge Web runs at [bridge.plotune.net](https://bridge.plotune.net/). The deskto
 
 - [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer) A tool to read ODX and PDX diagnostic databases: variants and inheritance, search, services with their byte layout and decoding, DIDs, DTCs, jobs, export to Diagnostics, Compare and Checker.
 
+- [CAN Test Runner](https://www.plotune.net/docs/workspace/can-test-runner) A tool to run the CAPL programs and test modules of a CANoe project on a simulated CAN bus: opening a project, outcomes, trace, output and what is not supported.
+
 ## Calculations
 
 - [Calculations](https://www.plotune.net/docs/workspace/calculations) New signals computed from other signals: the Calculations drawer, the calculation panel and the workflow from inputs to saved outputs.
@@ -8359,7 +8980,7 @@ A workspace has one or more canvases. Each canvas has its own panels and its own
 
  
 
-- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor), [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer) and [Recording files](https://www.plotune.net/docs/workspace/recording-files): a tool fills the new canvas with one panel.
+- New canvas:  the  +  after the tabs, or `Alt+N`. The dialog offers layouts and, under  Tools , tools such as the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor), [ODX Explorer](https://www.plotune.net/docs/workspace/odx-explorer), [Recording files](https://www.plotune.net/docs/workspace/recording-files) and [CAN Test Runner](https://www.plotune.net/docs/workspace/can-test-runner): a tool fills the new canvas with one panel.
  
 - Switch canvas:  click its tab, or press `Alt+1` to `Alt+9`.
  
@@ -11697,6 +12318,10 @@ The draft opens here as `<log>-draft.dbc` (with the channel in the name when the
 
  
 
+A draft of a log without a DBC, open in the DBC Editor and not saved: 4 messages and 11 signals. Message 0x0C8 has Signal_0, Signal_16, Signal_24 and Counter in its layout, and the comment of Signal_0 is Draft, likely.
+
+ 
+
 | In the draft | What it is |
 | --- | --- |
 | Msg_1A0 | A message, named after its ID. |
@@ -11727,7 +12352,7 @@ A draft is a starting point, not a finished database:
 
  
 
-Correct the draft here and save it. To decode the log with the corrected file, choose  Replace  on the channel's draft and pick the saved file.
+Correct the draft here and save it. To decode the log with the corrected file, choose  Replace  on the channel's draft and pick the saved file. The guide [Draft a DBC file from a CAN log](https://www.plotune.net/research/articles/draft-dbc-from-can-log) does this with a sample log and compares the draft with the real DBC.
 
  
 
@@ -12427,6 +13052,187 @@ In a narrower window, the left column becomes two pickers above the middle colum
 The research guide [ODX Explorer: open ODX files online, in your browser](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online) opens a sample PDX, finds a service, decodes a response, exports DIDs and DTCs, compares two versions and runs the Checker.
 
 Source: https://www.plotune.net/docs/workspace/odx-explorer
+
+---
+
+# CAN Test Runner
+
+A tool to run the CAPL programs and test modules of a CANoe project on a simulated CAN bus: opening a project, outcomes, trace, output and what is not supported.
+
+[Workspace documentation](https://www.plotune.net/docs/workspace)
+
+All workspace pages
+
+Tools
+
+## What it is for
+
+ 
+
+The CAN Test Runner opens a CANoe project and runs its CAPL programs and test modules on a simulated CAN bus, on your computer. It needs no interface, no device and no account, and nothing is uploaded. It is a  tool : a canvas that holds one full-size CAN Test Runner panel.
+
+ 
+
+It is in Bridge Web. The desktop application gets it with its next release.
+
+ 
+
+## Opening a project
+
+ 
+
+- New canvas  (the  +  after the canvas tabs, or `Alt+N`), then  CAN Test Runner  under  Tools .
+ 
+- Or in the command palette (`Ctrl+K`):  New tool: CAN Test Runner .
+
+ 
+
+Then  Open  (`Ctrl+O`) and choose the folder that holds the configuration (`.cfg`) with its databases and programs.  Open ZIP  takes a ZIP of that folder. You can also drop the folder or the ZIP on the panel.
+
+ 
+
+When the folder holds several configurations, choose one under  Project › Configuration  in the right column.
+
+ 
+
+| Read from the project | Files |
+| --- | --- |
+| Configuration | .cfg |
+| CAN databases | .dbc |
+| Programs of nodes and test modules | .can, .cin |
+| Test environments | .tse |
+| XML test modules | .xml, .vxt |
+| System variables | .vsysvar, .xml |
+| Diagnostic descriptions | .cdd |
+
+ 
+
+## The panel at a glance
+
+ 
+
+The CAN Test Runner after a run: the panel bar with interior-light.cfg, 1 passed, 2 failed and a red Failed label; three test cases in the tree on the left; the steps of LIGHT-1 with the failed step No answer within 150 ms and the CAPL program in the middle; the facts of the test case and the project on the right.
+
+ 
+
+The panel bar shows the configuration, the counts and the outcome, then the views  Tests ,  Trace  and  Output , and  Run ,  Open ,  Save  and  More .
+
+ 
+
+- Left:  the test modules with their test cases, or the nodes. The search box finds both.
+ 
+- Middle:  the test cases of a module or the steps of a test case, and the program below.
+ 
+- Right:  what is missing or failed, facts of the selected item, and the project.
+
+ 
+
+## Running tests
+
+ 
+
+Run  (`Ctrl+Enter`) runs every included test module. The same button stops a run.
+
+ 
+
+To run one module, press the run button on its row, or right-click it:
+
+ 
+
+| Menu item | What it does |
+| --- | --- |
+| Run only this | Runs this module alone. |
+| Leave out of runs, Include in runs | Takes the module out of Run, or puts it back. |
+| Include all in runs, Leave out all | The same for every module. |
+
+ 
+
+With no test module included,  Run  runs only the nodes, for the  Simulated time  set in the right column (up to 600 s).
+
+ 
+
+The run is in simulated time: a wait of 10 seconds in a test does not take 10 seconds. The simulated bus always runs at 500 kbit/s; the rate in the project is not read.
+
+ 
+
+## Reading the outcome
+
+ 
+
+| Outcome | Meaning |
+| --- | --- |
+| Passed | Every test case that ran passed, and the run was complete. |
+| Failed | At least one test case failed. |
+| Inconclusive | A test case came to no clear verdict. |
+| Incomplete | The project uses something that is missing or not supported. Passed tests prove nothing yet. |
+| Error | The run stopped with an error. |
+| Finished | A run without tests ended. |
+
+ 
+
+Test cases that no program calls are counted as  not run . Click a red or yellow outcome to go to its first cause.
+
+ 
+
+An incomplete run: the yellow Incomplete label in the panel bar, the test case DOOR-1 passed in grey, LIGHT-1 and LIGHT-2 inconclusive, and on the right Missing or failed: function sysExec, 2 times, Light.can:23.
+
+ 
+
+Missing or failed  in the right column lists each cause, how often it was met and its place. Click the place to go to the line in the program.
+
+ 
+
+## Trace and Output
+
+ 
+
+- Trace  lists every frame on the simulated bus with its time, channel, identifier, name, sender, length and data.
+ 
+- Output  lists what the programs write with `write`. The first 5,000 lines are kept.
+
+ 
+
+More › Add frames to Sources  adds the frames of the run as a log, so you can plot their signals in an [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope) or read them in a [Trace](https://www.plotune.net/docs/workspace/trace).
+
+ 
+
+## Changing a program
+
+ 
+
+Type in the program and run again: the next run uses the changed text. A dot marks changed files.
+
+ 
+
+Save  (`Ctrl+S`) writes the changed program. Bridge Web downloads a copy; it cannot write into your folder.  More › Discard changes  brings the opened text back. XML test modules, and programs whose text encoding cannot be written back, are  Read only .
+
+ 
+
+## What it does not do
+
+ 
+
+- It sends nothing to a real CAN bus or device.
+ 
+- LIN, FlexRay, MOST and J1939 are not supported.
+ 
+- CAPL DLLs, .NET code, test units (`.vtuexe`), encrypted files and CANoe panels do not run.
+ 
+- Replay blocks and interactive generators of a configuration are not run, and the tool does  not report  them. A project that relies on them lacks their frames.
+
+ 
+
+It has not been compared side by side with a CANoe installation. Use it to find mistakes early and to run tests where CANoe is not at hand, and keep your release tests in the tool your process names.
+
+ 
+
+## A worked example
+
+ 
+
+The guide [Run CAPL tests in the browser](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser) opens a small sample project, finds a failing test, corrects the program and runs it again.
+
+Source: https://www.plotune.net/docs/workspace/can-test-runner
 
 ---
 
