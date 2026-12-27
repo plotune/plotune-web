@@ -58,9 +58,9 @@ The drawings are simplified. They do not show the real design.
 
 The whole project on 26 December 2026: about 3,000 events, 49 requirements, 846 test results (232 of them failed) and about 200 GB of raw data, all from simulation. Your offer says what your package holds.
 
-- Open · 100 events Follow the first 100 events from connecting-rod CAD and simulation to ignition firmware and the first simulated firing. Free for non-commercial use under CC BY-NC 4.0.  Soon on Hugging Face
+- Open · 100 events Follow the first 100 events from connecting-rod CAD and simulation to ignition firmware and the first simulated firing. Free for non-commercial use under CC BY-NC 4.0. [Open on Hugging Face](https://huggingface.co/datasets/Plotune/single-cylinder-engine-200-open)
 
-- Extended · 300 events Includes the first 100 events plus 200 more on firmware, structural checks and subsystem integration. Share your name, email and organization on Hugging Face. CC BY-NC 4.0 applies.  Soon on Hugging Face
+- Extended · 300 events Includes the first 100 events plus 200 more on firmware, structural checks and subsystem integration. Share your name, email and organization on Hugging Face. CC BY-NC 4.0 applies. [Get the extended preview](https://huggingface.co/datasets/Plotune/single-cylinder-engine-200-gated)
 
 - Full commercial dataset License linked records for commercial training. Add raw simulation files, CAD and firmware, or choose a yearly subscription. [Request an offer](https://www.plotune.net/grounded/packages)
 
