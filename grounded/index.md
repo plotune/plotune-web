@@ -4,9 +4,9 @@
 
 A 200 cc engine that AI agents design and check in simulation. It is still growing.
 
-feeds so far
+events so far
 
-Nearly 3,000
+About 3,000
 
 test results, 232 of them failed
 
