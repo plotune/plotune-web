@@ -56,7 +56,7 @@ Simulated. No physical engine has been built or measured. The records name the t
 
 We help you use the data: how the records link, what is in the raw files and how to read them. Training the model stays with your team.
 
-Something else? [Make data with your lab](https://www.plotune.net/contact?product=grounded&item=lab) or [run your model on the benchmark](https://www.plotune.net/contact?product=grounded&item=benchmark).
+Something else? [Make data with your lab](https://www.plotune.net/grounded/labs) or [run your model on the benchmark](https://www.plotune.net/contact?product=grounded&item=benchmark).
 
 ## Can we train commercial models on it?
 

@@ -76,7 +76,7 @@ Plotune Grounded
 
 Linked simulation records, with their raw data.
 
-[Explore the data](https://www.plotune.net/grounded)[Bring your lab](https://www.plotune.net/contact?product=grounded&item=lab)
+[Explore the data](https://www.plotune.net/grounded)[Bring your lab](https://www.plotune.net/grounded/labs)
 
 ## How it works
 

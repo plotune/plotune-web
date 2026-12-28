@@ -22,7 +22,7 @@ As of 26 December 2026
 
 Your bench is free 128 hours a week. Let an AI agent work on it within your limits, and sell the data with us.
 
-[Talk about your lab](https://www.plotune.net/contact?product=grounded&item=lab)
+[Talk about your lab](https://www.plotune.net/grounded/labs)
 
 ## Choose how deep you go
 
