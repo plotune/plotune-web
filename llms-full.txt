@@ -2765,6 +2765,24 @@ The Files page: the projects at the left with the storage used, and the folders 
 
 Recordings are here too, beside the other files of their project. The storage used and the plan's limit are below the project list.
 
+### Versions
+
+A STEP file open on the Files page: the part at the left with its size in millimetres, and its three versions at the right.
+
+- Choose  New version  in a file's menu to replace it and keep what was there. The name stays the same.
+
+- Choose a file's name to see its versions (on a phone, then tap  Versions ): who added each one, when, and what changed. Every version can be downloaded.
+
+- An older version takes little space when most of it is the same as the next one. Only its space counts toward the plan, not the number of files.
+
+- Copy link  gives the link of the version you see in the list. A later version does not change what it opens.
+
+- Deleting a file deletes all its versions.
+
+### Files you can look at
+
+STEP, STL, PDF, Markdown and CSV files open on the page. Drag to turn a part, scroll or pinch to zoom, and choose  Fit  to see all of it. Its outer size is below it: in millimetres for STEP, without a unit for STL, which does not say one. A large STEP file takes some time to open.
+
 ### How long files are kept
 
 Files are kept until you delete them. An Owner or Admin can set a time per project: open the menu beside  Upload  and choose  Keep for . The time counts from the day a file was added; after it the file is deleted. RMS evidence and Nexus workspace files are always kept.
