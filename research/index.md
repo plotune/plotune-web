@@ -1,35 +1,9 @@
-# How well do agentshandle the real work?
+# The next benchmarkis in preparation.
 
-## Find the right tradeoff.
+## Latest
 
-Choose a workflow, then a measure.  Select any model to see its breakdown.
+[See all 22](https://www.plotune.net/research/reports)
 
-### Ranked by validation index
-
- ↑ Higher is better
-
-Showing 7 of 13 models · All workflows · Validation index
-
-Category-normalized validation index. Equal scores share the same performance; ordering does not break ties. [How we measure ↗](https://www.plotune.net/research/methodology)
-
- Reading the results 
-
-Fable 5.1 shares or holds the highest validation index for all workflows. Open a model above to compare its strengths across all six workflows.
-
-## Performance landscape
-
-What does better performance cost?  Explore where each model lands.
-
-All workflows
-
-Hover or tap a point for model details. Tap a provider in the legend to hide or show its models.
-
-How to read this chart+
-
-Each point is one model, colored by provider. Higher and further left is better. The dotted Pareto frontier connects models where no other model scores at least as well on both axes and strictly better on one. The shaded corner marks a strong combination of performance and cost. Cost and time are benchmark-wide averages; the workflow filter changes the validation index.
-
-## Understand the work behind the results.
-
-[Read the latest report](https://www.plotune.net/research/reports)[Explore the methodology](https://www.plotune.net/research/methodology)
+[How to import a ReqIF file (.reqif or .reqifz) and check that nothing was lost27 Dec 2026 · Guide](https://www.plotune.net/research/articles/import-reqif-file/)[CAN bus reverse engineering: draft a DBC file from a CAN log27 Dec 2026 · Guide](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[Run CAPL tests in the browser, on a simulated CAN bus27 Dec 2026 · Guide](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[Finding past hardware test runs with an AI agent over MCP20 Dec 2026 · Guide](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[What is a PLTX file? Reading time series and CAN recordings17 Dec 2026 · Guide](https://www.plotune.net/research/articles/pltx-file-format/)[ODX Explorer: open ODX files online, in your browser16 Dec 2026 · Guide](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)
 
 Source: https://www.plotune.net/research

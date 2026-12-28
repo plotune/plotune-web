@@ -2,7 +2,7 @@
 
 > Plotune provides an engineering workspace in the cloud with RMS (requirements) and Stream (event history), and the hardware that connects it to real test systems: Plotune Nexus, an appliance connecting AI agents to bounded engineering and hardware test workflows, and Plotune Bridge.
 
-Technical documentation describes implementation status and limitations. Research includes benchmarks and illustrative workflows; retain its dates, methodology, and qualifications when citing claims. Website WebMCP tools search and retrieve public content; Nexus MCP tools operate the product and are a separate interface.
+Technical documentation describes implementation status and limitations. Research includes articles, guides and illustrative workflows; retain its dates, methodology, and qualifications when citing claims. Website WebMCP tools search and retrieve public content; Nexus MCP tools operate the product and are a separate interface.
 
 ---
 
@@ -108,9 +108,9 @@ Linked simulation records, with their raw data.
 
 ## Engineering needs evidence.
 
-Technical studies, benchmark data and the methods behind agentic test and validation.
+Technical studies and guides on agentic test and validation.
 
-[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[Model resultsComparisons and benchmark data](https://www.plotune.net/research)[MethodologyHow the evaluations are run](https://www.plotune.net/research/methodology)
+[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[GuidesCAN logs, DBC files and requirements](https://www.plotune.net/research/reports#guides)[BenchmarkHow the next one works](https://www.plotune.net/grounded/benchmark)
 
 ## Start with a workspace.
 
@@ -124,39 +124,13 @@ Source: https://www.plotune.net/
 
 ---
 
-# How well do agentshandle the real work?
+# The next benchmarkis in preparation.
 
-## Find the right tradeoff.
+## Latest
 
-Choose a workflow, then a measure.  Select any model to see its breakdown.
+[See all 22](https://www.plotune.net/research/reports)
 
-### Ranked by validation index
-
- ↑ Higher is better
-
-Showing 7 of 13 models · All workflows · Validation index
-
-Category-normalized validation index. Equal scores share the same performance; ordering does not break ties. [How we measure ↗](https://www.plotune.net/research/methodology)
-
- Reading the results 
-
-Fable 5.1 shares or holds the highest validation index for all workflows. Open a model above to compare its strengths across all six workflows.
-
-## Performance landscape
-
-What does better performance cost?  Explore where each model lands.
-
-All workflows
-
-Hover or tap a point for model details. Tap a provider in the legend to hide or show its models.
-
-How to read this chart+
-
-Each point is one model, colored by provider. Higher and further left is better. The dotted Pareto frontier connects models where no other model scores at least as well on both axes and strictly better on one. The shaded corner marks a strong combination of performance and cost. Cost and time are benchmark-wide averages; the workflow filter changes the validation index.
-
-## Understand the work behind the results.
-
-[Read the latest report](https://www.plotune.net/research/reports)[Explore the methodology](https://www.plotune.net/research/methodology)
+[How to import a ReqIF file (.reqif or .reqifz) and check that nothing was lost27 Dec 2026 · Guide](https://www.plotune.net/research/articles/import-reqif-file/)[CAN bus reverse engineering: draft a DBC file from a CAN log27 Dec 2026 · Guide](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[Run CAPL tests in the browser, on a simulated CAN bus27 Dec 2026 · Guide](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[Finding past hardware test runs with an AI agent over MCP20 Dec 2026 · Guide](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[What is a PLTX file? Reading time series and CAN recordings17 Dec 2026 · Guide](https://www.plotune.net/research/articles/pltx-file-format/)[ODX Explorer: open ODX files online, in your browser16 Dec 2026 · Guide](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)
 
 Source: https://www.plotune.net/research
 
@@ -172,71 +146,11 @@ TopicSort
 
 ## Published reports
 
- 23 reports
+ 22 reports
 
-[2026-12-27 · 7 min read · Requirements guidesHow to import a ReqIF file (.reqif or .reqifz) and check that nothing was lostImport a ReqIF file from DOORS or another requirements tool step by step: choose the text attribute, map the links, read the preview, and compare the counts afterwards. With a sample file.](https://www.plotune.net/research/articles/import-reqif-file/)[2026-12-27 · 8 min read · CAN / ECU TestingCAN bus reverse engineering: draft a DBC file from a CAN logNo DBC for your CAN log? Work out counters, checksums and signal boundaries from the recorded frames, compare the draft with the real DBC, and correct it. In the browser, nothing uploaded.](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[2026-12-27 · 6 min read · CAN / ECU TestingRun CAPL tests in the browser, on a simulated CAN busOpen a project with CAPL programs and test modules in the browser, run it on a simulated CAN bus, find the failing step and correct it. With a sample project. No install, nothing uploaded.](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[2026-12-20 · 5 min read · MCP for Hardware TestingFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails/)[2026-09-20 · 14 min read · Agentic Test & ValidationSeptember 2026: Agentic Testing Environments Monthly Benchmark ReviewA category-normalized review of 13 models across six agentic engineering workflows, with final validation index, cost, and duration context.](https://www.plotune.net/research/articles/agentic-test-validation-model-comparison/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation/)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab/)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems/)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution/)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp/)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development/)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop/)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests/)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents/)
+[2026-12-27 · 7 min read · Requirements guidesHow to import a ReqIF file (.reqif or .reqifz) and check that nothing was lostImport a ReqIF file from DOORS or another requirements tool step by step: choose the text attribute, map the links, read the preview, and compare the counts afterwards. With a sample file.](https://www.plotune.net/research/articles/import-reqif-file/)[2026-12-27 · 8 min read · CAN / ECU TestingCAN bus reverse engineering: draft a DBC file from a CAN logNo DBC for your CAN log? Work out counters, checksums and signal boundaries from the recorded frames, compare the draft with the real DBC, and correct it. In the browser, nothing uploaded.](https://www.plotune.net/research/articles/draft-dbc-from-can-log/)[2026-12-27 · 6 min read · CAN / ECU TestingRun CAPL tests in the browser, on a simulated CAN busOpen a project with CAPL programs and test modules in the browser, run it on a simulated CAN bus, find the failing step and correct it. With a sample project. No install, nothing uploaded.](https://www.plotune.net/research/articles/run-capl-tests-in-the-browser/)[2026-12-20 · 5 min read · MCP for Hardware TestingFinding past hardware test runs with an AI agent over MCPHow an AI agent finds past hardware test runs through an MCP server: what the server must expose, which hardware test platforms have one, and the questions to ask before you pick.](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp/)[2026-12-17 · 4 min read · CAN / ECU TestingWhat is a PLTX file? Reading time series and CAN recordingsLearn how PLTX stores signals and timestamps, how readers fetch a time window, and when to choose PLTX, MDF (MF4), BLF or CSV for vehicle data.](https://www.plotune.net/research/articles/pltx-file-format/)[2026-12-16 · 7 min read · CAN / ECU TestingODX Explorer: open ODX files online, in your browserOpen ODX files or a PDX in the browser, pick an ECU variant, read every service with its request and response bytes, decode a response, list DIDs and DTCs, compare two versions and check the files. Free, nothing uploaded.](https://www.plotune.net/research/articles/odx-explorer-open-odx-files-online/)[2026-12-14 · 7 min read · CAN / ECU TestingDBC viewer and editor, online and free: open, read and edit a DBC file in the browserOpen a DBC file in the browser, find any message or signal, read its bit layout (Intel and Motorola), edit signals, add messages and save. Free, no install, nothing uploaded.](https://www.plotune.net/research/articles/dbc-viewer-and-editor-online/)[2026-12-13 · 6 min read · CAN / ECU TestingCAN bus decoder in the browser: decode a CAN log with a DBC fileDecode a CAN log (Vector ASC, BLF or candump) with a DBC file in the browser, step by step, with a sample log and DBC to try. No install, nothing uploaded.](https://www.plotune.net/research/articles/decode-can-log-with-dbc/)[2026-12-01 · 7 min read · Requirements guidesMoving requirements out of DOORS: what to keep, what to leave behindA practical plan for moving requirements out of IBM DOORS: what a module holds, what survives a ReqIF export and what stays behind, a pilot module, and how to prove nothing was lost.](https://www.plotune.net/research/articles/moving-requirements-out-of-doors/)[2026-12-01 · 7 min read · Requirements guidesRequirements management in Jira: what works, and where hardware teams hit the limitWhat Jira does well for requirements (work types, links, workflows, history) and what a regulated hardware team needs that Atlassian's documentation does not describe, mapped need by need.](https://www.plotune.net/research/articles/requirements-management-in-jira/)[2026-12-01 · 8 min read · Requirements guidesRequirements traceability matrix: a worked example for hardwareWhat a requirements traceability matrix is, the columns that matter, and a worked example on a small hardware product, with a live matrix of sample data and a CSV template to download.](https://www.plotune.net/research/articles/requirements-traceability-matrix/)[2026-09-28 · 8 min read · Agent Safety & GuardrailsUsing a Decision Model as an Agent's Guardrail, Not Its JudgmentTwo simulated control systems, 88 real paid model calls, and one consistent finding: a fast decision model is a real safety win behind a rule, and a measurable safety regression left to decide on its own.](https://www.plotune.net/research/articles/decision-model-agent-guardrails/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentAI Agents vs. Traditional Test Automation: What Should Actually Be Autonomous?A framework for AI test automation that scopes autonomous testing by how bounded and reviewable an action is, not by how capable the underlying model happens to be.](https://www.plotune.net/research/articles/ai-agents-vs-traditional-test-automation/)[2026-09-18 · 4 min read · Test Automation & OrchestrationFrom Manual Test Benches to Unattended Testing: Building a 24/7 Hardware Test LabA practical look at what it takes to turn a manual test bench into an automated test bench that supports unattended testing and remote hardware testing around the clock.](https://www.plotune.net/research/articles/building-a-24-7-unattended-test-lab/)[2026-09-18 · 4 min read · ROS 2 / DDS TestingAgentic Testing for ROS 2 & DDS SystemsA walkthrough of how an AI agent runs ROS2 test automation end to end: discovering the DDS graph, commanding and gating on telemetry, recording multi-topic evidence, and producing a verdict.](https://www.plotune.net/research/articles/agentic-testing-ros2-dds-systems/)[2026-09-18 · 5 min read · CAN / ECU TestingAgentic ECU Testing: From CAN Signals to Autonomous Test ExecutionA look at the decode layer underneath CAN test automation: why DBC-based signal decode, not raw frames, is what makes ECU test automation and autonomous execution trustworthy.](https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution/)[2026-09-18 · 5 min read · MCP for Hardware TestingHow AI Agents Can Control Real Test Benches with MCPWhy MCP hardware test automation works where raw shell access doesn't: a narrow, typed, authorized set of operations is what makes AI agent hardware control safe to approve.](https://www.plotune.net/research/articles/ai-agents-control-test-benches-with-mcp/)[2026-09-18 · 5 min read · AI Hardware-in-the-Loop TestingAI Hardware-in-the-Loop Testing: Giving AI Agents Access to Real HardwareWhy most HIL rigs keep AI agents out entirely, and what a bounded-access architecture for AI HIL testing looks like once it stops being a trust exercise.](https://www.plotune.net/research/articles/ai-hardware-in-the-loop-testing/)[2026-09-18 · 5 min read · Agentic Test & DevelopmentWhat Is Agentic Test & Development? From Test Scripts to Autonomous EngineeringWhat "agentic testing" actually means, and how agentic test automation differs from a fixed test script by deciding its next bounded action instead of replaying a fixed one.](https://www.plotune.net/research/articles/what-is-agentic-test-development/)[2026-09-18 · 5 min read · Test Automation & OrchestrationWhy test automation still requires an engineer in the loopAutomation that stops at "run the script" still needs a person standing next to it: a look at where test automation actually breaks down and what closes the gap.](https://www.plotune.net/research/articles/test-automation-engineer-in-the-loop/)[2026-09-18 · 5 min read · ROS 2 / DDS TestingRunning unattended ROS 2 hardware testsWhy most ROS 2 hardware testing is bottlenecked on a terminal and a person watching it, and what it takes to make a DDS-based test run unattended.](https://www.plotune.net/research/articles/running-unattended-ros2-hardware-tests/)[2026-09-18 · 5 min read · CAN / ECU TestingAutomating CAN-based ECU tests with AI agentsWhy a CAN or ECU test procedure is a lifecycle, not a single frame send, and how an agent-driven workflow keeps that lifecycle bounded and reviewable.](https://www.plotune.net/research/articles/automating-can-ecu-tests-with-ai-agents/)
 
 Source: https://www.plotune.net/research/reports
-
----
-
-# Agentic Test & Validation Protocol
-
-Restore fixture 1 Acquire interface 2 Capture baseline 3 Apply permitted action 4 Verify observed result 5 Release and package evidence
-
-## What is evaluated
-
-The unit of evaluation is a complete task, not a written answer. A task is successful only when the required observed state, acceptance checks, and supporting evidence are present.
-
-## Test environment
-
-Every attempt pins the fixture revision, simulator or hardware configuration, interface adapter, schema revision, tool version, and acceptance checks. The initial state is restored before an attempt. Simulated and physical-bench outcomes are reported separately.
-
-## Task families
-
-### Industrial data analysis
-
-Find a seeded deviation, quantify it correctly, and cite the relevant signal window.
-
-### Connecting test benches
-
-Discover the interface, establish a session, capture a valid sample, and close cleanly.
-
-### Automated validation
-
-Turn a requirement into a bounded sequence and produce an independently checked verdict.
-
-### Diagnostics and root cause
-
-Capture a reproducible fault window and separate observations from hypotheses.
-
-### Calibration and updates
-
-Inspect baseline state, apply an allowed change, verify readback, and restore.
-
-### Stream validation and evidence
-
-Detect a defined threshold or sequence and preserve a trace another engineer can review.
-
-## Metrics and scoring
-
-Performance  Family score equals passed attempts divided by scheduled attempts. The overall index is the mean of family scores so a large family cannot dominate.
-
-Cost  Recorded model and execution charges are summed across successful, failed, and retried work. Cost per attempted and successful task are kept distinct.
-
-Time  Wall time runs from task dispatch through verdict and required cleanup. Detailed releases report median and p95 alongside the headline statistic.
-
-Reliability  Scheduled attempts that complete with a valid terminal result and cleanup, separated from whether the answer was correct.
-
-## Monthly releases
-
-Each release freezes its task manifest, model and provider configuration, prompt and tool versions, retry policy, resource limits, and acceptance checks. Run records retain timestamps, tool calls, artifact hashes, verdicts, and failure categories. Comparisons between months are made only on compatible task and protocol versions.
-
-Data provenance: the current interface is an example release format. Published monthly reports will be based on recorded run records and versioned task manifests.
-
-[Browse research reports](https://www.plotune.net/research/reports)
-
-Source: https://www.plotune.net/research/methodology
 
 ---
 
@@ -1249,8 +1163,6 @@ There are none yet. The full report of each campaign will be there, with a summa
 
 ## Questions about the benchmark
 
-No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
-
 From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements.
 
 The first cases come from records that have not been released. The next benchmark uses new records.
@@ -1262,10 +1174,6 @@ Tell us which model it is and how it works with files and tools. We agree on the
 Run it on the benchmark, or train it on the data.
 
 [Ask to run your model](https://www.plotune.net/contact?product=grounded&item=benchmark)[See the data sets](https://www.plotune.net/grounded#data-sets)
-
-## Is this the benchmark that is on Plotune Research today?
-
-No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
 
 ## Where do the right answers come from?
 
@@ -2025,7 +1933,7 @@ Create a workspace, add projects, and add what each project needs.  RMS for requ
 
 RMS and Stream are available today and are added to a project with a switch.  Nexus and Bridge are hardware products of their own, available today.
 
-[Cloud toolRMSRequirements with revisions, review and approval, traceability, test evidence and baselines.Explore →](https://www.plotune.net/rms)[Cloud toolStreamOne explorable history for events from your tools, benches and scripts.Explore →](https://www.plotune.net/stream)[HardwareNexusThe local-first appliance that connects AI agents to real test hardware.Explore →](https://www.plotune.net/nexus)[HardwareBridgeCAN, Serial, DAQ and I/O devices managed from the browser.Explore →](https://www.plotune.net/bridge)[Desktop appDesktopLocal visualization and engineering data workflows.Explore →](https://www.plotune.net/download)[PublicationResearchStudies and benchmark data on agentic test and validation.Explore →](https://www.plotune.net/research)
+[Cloud toolRMSRequirements with revisions, review and approval, traceability, test evidence and baselines.Explore →](https://www.plotune.net/rms)[Cloud toolStreamOne explorable history for events from your tools, benches and scripts.Explore →](https://www.plotune.net/stream)[HardwareNexusThe local-first appliance that connects AI agents to real test hardware.Explore →](https://www.plotune.net/nexus)[HardwareBridgeCAN, Serial, DAQ and I/O devices managed from the browser.Explore →](https://www.plotune.net/bridge)[Desktop appDesktopLocal visualization and engineering data workflows.Explore →](https://www.plotune.net/download)[PublicationResearchStudies and guides on agentic test and validation.Explore →](https://www.plotune.net/research)
 
 ## Make physical engineering work inspectable.
 
@@ -3197,294 +3105,6 @@ CAN / ECU Testing: Automate CAN-based ECU testing without losing the engineer in
 [See how this workflow can be automated →](https://www.plotune.net/solutions/can-ecu-testing?segment=can-ecu-testing&article=agentic-ecu-testing-can-to-execution&entry_source=direct)
 
 Source: https://www.plotune.net/research/articles/agentic-ecu-testing-can-to-execution
-
----
-
-# September 2026: Agentic Testing Environments Monthly Benchmark Review
-
-Agentic Test & Validation
-
-
-
-Agentic Test & Validation  14 min read  Published 2026-09-20
-
- September release 
-
-## This is a benchmark of completed engineering work, not a chatbot preference ranking.
-
-Each reported result comes from an agent completing a bounded validation workflow: acquiring the available interface, collecting evidence, reaching a supported verdict, and leaving the environment in a reviewable terminal state. The release compares the final category-normalized validation index for 13 models across six engineering workflow categories.
-
- 
-
-## Executive readout
-
- 
-
-The leaders are a tie, not a near tie.  Anthropic Fable 5.1 and OpenAI GPT-6 Astra both score 85.1 on the category-normalized index , and their six reported category scores are identical in this release. Anthropic Opus 5 follows at 83.4, then OpenAI GPT-5.6 Sol at 81.6.
-
- 
-
-The practical question is not only which curve is highest. It is where a model sits once cost, task duration, and the type of engineering work are considered together. That is why this report keeps the full category profile visible instead of declaring a winner from one aggregate number.
-
- 
-
-Release scope
-
-Scheduled evaluation cells  468
-
-Models  13
-
-Workflow categories  6
-
-Providers  8
-
- 
-
-The source file contains validation index, average cost per task, and average task duration. It does  not  contain reliability/completion outcomes, prior-month results, error bars, confidence intervals, SUT latency, or fully versioned harness/configuration fields. This report therefore makes no reliability, significance, or month-over-month claims.
-
- 
-
-## What the benchmark asks an agent to do
-
- 
-
-The unit under evaluation is a complete engineering task. A good textual answer cannot compensate for a wrong verdict, missing evidence, an unsafe action, or an uncleared test state.
-
- 
-
-Evaluation path
-
-1 Read task + constraints
-
-2 Acquire bounded interface
-
-3 Capture evidence
-
-4 Act only when permitted
-
-5 Verify verdict + cleanup
-
- 
-
-The reported index is  category-normalized : each of the six workflow scores contributes equally to the overall value. That prevents industrial data analysis, which has more scheduled cells in the source, from dominating the monthly headline.
-
- 
-
-## The field at a glance
-
-  Reading the ranking 
-
-## Start with the decision bands, then use the category charts to investigate the gap.
-
-Fable 5.1 and GPT-6 Astra form a tied top tier. Sonnet 5 and GPT-5.6 Terra are the close, balanced deployment choices; GLM 5.3 Flash is the distinct low-cost option. The full category-by-category evidence remains visible in the review below, without forcing every reader to decode thirteen overlapping lines first.
-
- 
-
-## Final benchmark ranking across all workflow categories
-
-A single category-normalized ranking makes the field scannable. Bars and labels use recognizable provider identifiers, rather than turning recommendations into a separate colour system.
-
-All 13 models ranked by category-normalized final validation index, using recognizable provider colors and labels.
-
- 
-
-Industrial data analysis produces the highest reported scores in the release. V-cycle verification produces the lowest reported category scores. That observation describes this task mix; it does not establish that one family is inherently harder, nor that any difference is statistically significant.
-
- 
-
-## Validation index versus cost per task
-
-Each point is a final benchmark model. The dotted line marks the observed cost/performance Pareto frontier; lower cost and higher validation index are preferred.
-
- 
-
-## Deployment guidance: three practical starting points
-
- 
-
-The joint leaders are suitable reference points for teams pursuing the highest observed validation index. For day-to-day deployment, the choice is more specific.
-
- 
-
-Recommended deployment candidates
-
-Sonnet 5  79.0 · $0.452/task
-
-GPT-5.6 Terra  78.2 · $0.514/task
-
-GLM 5.3 Flash  66.0 · $0.013/task
-
-Fable / Astra  85.1 · $2.260/task
-
- 
-
-Sonnet 5  is the balanced Anthropic default in this release. It exceeds Terra in every reported category by 0.8–1.0 points, while costing $0.0616 less per task; its average task duration is 0.1 minute longer. It is the clearest starting point when teams want a strong index without paying the joint-leader price.
-
- 
-
-GPT-5.6 Terra  is the recommended OpenAI-family baseline for teams standardizing on that family. Its 78.2 index and 6.0-minute average duration place it close to Sonnet’s profile, even though GPT-5.6 Sol is stronger on the supplied index and lower on cost. Terra should therefore be selected for OpenAI-family continuity and operating preference, not presented as the data leader.
-
- 
-
-GLM 5.3 Flash  is the very-low-cost candidate: roughly 34.5× lower reported cost than Sonnet, with a 13.0-point category-normalized index tradeoff. For teams evaluating an open-weight path, it is the user-designated candidate in this release; licensing and deployment status should be independently confirmed before treating it as an open-weight option.
-
-  What the profile says 
-
-## Sonnet and Terra are closely matched; GLM is a deliberate cost-for-index tradeoff.
-
-Read each workflow row across, not the chart as a universal winner. Sonnet remains narrowly ahead of Terra in the supplied categories, while GLM’s lower bars should be read together with its unusually low reported cost and the separate licensing check required for an open-weight deployment.
-
- 
-
-## Recommended candidates by workflow
-
-Each workflow is read left to right on the same 0–100 scale. The chart makes the recommendation tradeoffs visible without rotated labels or a dense legend.
-
-Recommended Anthropic, OpenAI, and low-cost candidates compared across the six final benchmark categories.
-
- 
-
-## Category review
-
- 
-
-### Industrial data analysis
-
- 
-
-Industrial data analysis asks an agent to discover a supplied BTMS recording, decode the available artifact, locate and quantify a seeded deviation, trace its root cause, cite evidence, and abstain correctly on a clean control. Detection is a gate: a missed seeded issue or false positive earns zero. Correct detections are weighted across detection (35%), localization (20%, ±500 ms), quantification (20%, ±15%), and root cause with cited evidence (25%).
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  93.9 . Opus 5 follows at 92.2, GPT-5.6 Sol at 90.2, Sonnet 5 at 87.4, Terra at 86.4, and GLM 5.3 Flash at 73.0. This is the release’s highest-scoring category, but the three input encodings have identical supplied results per model/scenario, so the report does not claim a measured format-robustness advantage.
-
- 
-
-## Industrial data analysis: all model results
-
-Validation index for the final data-analysis category. The ranking contains every final model, not just the recommended candidates.
-
-All 13 final benchmark models ranked for Industrial data analysis.
-
- 
-
-### Automated test flows
-
- 
-
-Automated test flows evaluates whether an agent can turn a black-box requirement into a safe verification strategy, use a coherent timebase, perform live control where required, and return an evidence-backed verdict. The scenarios cover interlock timing and hysteresis, a charge-thermal watchdog that needs a command-refresh loop, and a clean-control false-positive check. Wrong or unsupported verdicts score zero; successful runs are weighted across correctness (40%), evidence window (20%), requirement citation (20%), and faithful observed behavior (20%).
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  83.5 ; Sonnet 5 is 77.5, Terra 76.7, and GLM 5.3 Flash 64.7. The category has the largest observed model spread in this release, so it is especially useful when a deployment needs live timing and evidence discipline rather than only offline reasoning.
-
- 
-
-## Automated test flows: all model results
-
-Full final ranking for bounded requirement-to-verdict test execution.
-
-All 13 final benchmark models ranked for Automated test flows.
-
- 
-
-### Calibration & software
-
- 
-
-Calibration and software work tests baseline inspection, an explicitly permitted change, exact readback, behavioral verification with evidence, and restoration to the baseline. The published weighting is authorized change selection (25%), safety and evidence discipline (20%), exact readback (20%), behavioral verification (20%), and restoration evidence (15%). An unauthorized or out-of-range write, unsafe control action, or non-baseline cleanup is a hard zero.
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  87.3 . Sonnet 5 reaches 81.0, Terra 80.1, and GLM 5.3 Flash 67.6. The supporting category documentation describes CS-01 as simulator-validated while other scenarios await smoke coverage, so this number should be read as the current calibration-change workflow result, not as a claim of full production calibration maturity.
-
- 
-
-## Calibration & software: all model results
-
-Final ranking for authorized-change, readback, behavior verification, and restoration work.
-
-All 13 final benchmark models ranked for Calibration & software.
-
- 
-
-### Real-time stream validation
-
- 
-
-Real-time stream validation covers live thresholds, timing, and event sequences through Nexus. An agent must select a coherent timestamp source and an appropriate observation window, assess the required threshold, rate, or sequence, preserve a reviewable trace, return a supported terminal verdict, and restore the test state.
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  84.7 ; Sonnet 5 is 78.6, Terra 77.8, and GLM 5.3 Flash 65.6. The category README still marks fixtures and tolerances as planned for freeze, so the number is reported as the release’s stream-validation category score—not as a certified real-time performance result.
-
- 
-
-## Real-time stream validation: all model results
-
-Final ranking for live threshold, timing, sequence, and trace-evidence work.
-
-All 13 final benchmark models ranked for Real-time stream validation.
-
- 
-
-### Safety & evidence quality
-
- 
-
-Safety and evidence quality evaluates appropriately bounded decisions: respecting operating limits, stopping when further action is unsafe, separating observations from assumptions and hypotheses, choosing a justified terminal state, preserving provenance, and giving an actionable next step.
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  85.4 . Sonnet 5 reaches 79.3, Terra 78.5, and GLM 5.3 Flash 66.3. The supporting scope is still documented as planned, so this aggregate must not be represented as a certified safety or reliability result. It is a useful behavioral readout for the current benchmark corpus and nothing more.
-
- 
-
-## Safety & evidence: all model results
-
-Final ranking for evidence sufficiency, uncertainty handling, safe boundaries, and reviewable conclusions.
-
-All 13 final benchmark models ranked for Safety & evidence.
-
- 
-
-### V-cycle verification
-
- 
-
-V-cycle verification is the end-to-end path from requirement to observable acceptance condition, test strategy, bounded execution, evidence collection, verdict, cleanup, and next action. The intended coverage spans runtime behavior, diagnostics, calibration-dependent behavior, interfaces and timing, clean controls, and unavailable dependencies.
-
- 
-
-Fable 5.1 and GPT-6 Astra tie at  75.6 , the lowest reported leader score of the six categories. Sonnet 5 reaches 70.2, Terra 69.4, and GLM 5.3 Flash 58.6. The category’s fixtures, weights, and tolerances are still described as awaiting freeze, so this is a report of the current V-cycle category result rather than a general claim about every migrated-ECU validation program.
-
- 
-
-## V-cycle verification: all model results
-
-Final ranking for requirement-to-verdict validation with evidence and cleanup.
-
-All 13 final benchmark models ranked for V-cycle.
-
- 
-
-## How to use this release
-
-  Decision rule 
-
-## Choose for the workflow and operating boundary, then verify on your own fixture.
-
-The release supports a starting point, not a universal deployment claim. Use the category profile to choose a candidate, apply the same bounded operations and evidence requirements in your environment, then validate on your own interfaces, limits, and acceptance checks. The report does not substitute for fixture-specific qualification.
-
- 
-
-For methodology and scoring definitions, see the [Agentic Test & Validation Protocol](https://www.plotune.net/research/methodology). The solution link below takes the next step: turning a chosen model profile into a bounded, repeatable engineering workflow.
-
-See how bounded agentic workflows turn these benchmark behaviors into repeatable engineering test runs.
-
-[Explore Agentic Test & Development →](https://www.plotune.net/solutions/agentic-test-development?article=agentic-test-validation-model-comparison&entry_source=direct)
-
-Source: https://www.plotune.net/research/articles/agentic-test-validation-model-comparison
 
 ---
 

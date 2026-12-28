@@ -100,9 +100,9 @@ Linked simulation records, with their raw data.
 
 ## Engineering needs evidence.
 
-Technical studies, benchmark data and the methods behind agentic test and validation.
+Technical studies and guides on agentic test and validation.
 
-[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[Model resultsComparisons and benchmark data](https://www.plotune.net/research)[MethodologyHow the evaluations are run](https://www.plotune.net/research/methodology)
+[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[GuidesCAN logs, DBC files and requirements](https://www.plotune.net/research/reports#guides)[BenchmarkHow the next one works](https://www.plotune.net/grounded/benchmark)
 
 ## Start with a workspace.
 

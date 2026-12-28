@@ -60,8 +60,6 @@ There are none yet. The full report of each campaign will be there, with a summa
 
 ## Questions about the benchmark
 
-No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
-
 From calculation and simulation. The first cases come from Single Cylinder Engine 200, which has no physical prototype and no bench measurements.
 
 The first cases come from records that have not been released. The next benchmark uses new records.
@@ -73,10 +71,6 @@ Tell us which model it is and how it works with files and tools. We agree on the
 Run it on the benchmark, or train it on the data.
 
 [Ask to run your model](https://www.plotune.net/contact?product=grounded&item=benchmark)[See the data sets](https://www.plotune.net/grounded#data-sets)
-
-## Is this the benchmark that is on Plotune Research today?
-
-No. That one scores test and validation tasks. This one scores engineering decisions inside a Grounded data set. Its results will be on Plotune Research too.
 
 ## Where do the right answers come from?
 
