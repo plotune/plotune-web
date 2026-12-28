@@ -9040,7 +9040,7 @@ The right-click menu has more items when they apply:
  
 - Add to  with the Recorder panels of the canvas, on a live CAN source or channel. See [Recorder](https://www.plotune.net/docs/workspace/recorder).
  
-- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. So are rows of a large CSV whose time is far outside the file's, such as 0 from a clock that was not set.
+- Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. So are rows of a large CSV or an MF4 file whose time is far outside the file's, such as 0 from a clock that was not set.
  
 - Save as PLTX , on an open BLF, ASC or candump log, writes every CAN and CAN FD data frame with its time, channel, identifier, direction, flags and bytes, and the file's notes. It needs no DBC. PLTX has no place for remote frames, error frames and other log entries:  Not saved  counts them first. The new file opens as a CAN log, with its date and time to better than a microsecond. For the decoded signals, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
  
