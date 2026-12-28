@@ -2675,7 +2675,7 @@ Stream Home: the events of the last 24 hours as bars, and the last events, devic
 | Devices | When each device last sent something. Check finds out why one is quiet. |
 | Webhooks | Send chosen events to another address, and see the last deliveries. Owners and Admins can send a test: it counts as 75 events, with 20 tests a day per project. Viewers do not see this page. |
 | More, Catalog | Descriptions of events and properties, actions and path rules. |
-| More, Settings | The capture key and the events used today and this month. |
+| More, Settings | The first characters of the capture key, to tell which key a device has, and the events used today and this month. |
 
 ### Send events
 
@@ -2717,6 +2717,8 @@ A watch reads one device of an Edge and records each time a condition is met, su
 - No contact  means that the Edge does not answer. It goes on watching while it has power, and what it saw appears when it answers again.
 
 - Rearm  is the condition that has to be met before the next occurrence counts.  Hold time  is how long the condition has to be met before it counts, and  Cooldown , which takes the place of Rearm after the first occurrence, the shortest time from one occurrence to the next.
+
+- A watch on a CAN signal shows the message, signal and unit of the DBC file it was started with.
 
 - Not received yet  counts the occurrences that the Edge still has to send.
 
