@@ -2804,7 +2804,7 @@ The Files page: the projects at the left with the storage used, and the folders 
 
 - A new folder is kept once a file is in it.
 
-Recordings are here too, beside the other files of their project. The storage used and the plan's limit are below the project list. Files can also be kept [in your own bucket](https://www.plotune.net/docs/own-storage).
+Recordings are here too, beside the other files of their project. Open a PLTX recording and choose  View in Bridge Web  to see its signals. The storage used and the plan's limit are below the project list. Files can also be kept [in your own bucket](https://www.plotune.net/docs/own-storage).
 
 ### Versions
 
