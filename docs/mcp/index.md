@@ -79,6 +79,18 @@ Every other tool takes `project_id`. You may leave it out only when exactly one 
 
 A worked example is in [Finding past hardware test runs with an AI agent over MCP](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp).
 
+## Copying an RMS project
+
+To try something without touching the original, add a new project in the console and ask your AI app to copy the RMS data into it (`projects_copy`). The app sees a new project within 15 minutes. You need to be an Owner or Admin.
+
+- The copy has every requirement, test, run, baseline and approval with its history. The original does not change, and the two are not connected afterwards.
+
+- History, approvals and baselines that came with the copy are marked  Copied ; `projects_origin` says from which project, when and by whom.
+
+- Roles set in RMS are not copied, and links to evidence open the files of the original project.
+
+- A large project can take several days, because each day has a limit. It goes on by itself, and until it is complete the new project shows no data.
+
 ## Calling tools from code
 
 Every tool follows the same rules, so a script, such as one written by the code mode of Claude Code, Codex or OpenCode, needs one way to read results, errors, lists, jobs and times.

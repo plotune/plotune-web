@@ -127,6 +127,8 @@ Our own servers are in Türkiye, with Hostingdünyam. The other providers above 
 
 - Account data and workspace content:  for as long as the account or workspace exists. When you ask us to delete your account we delete or anonymise it, except what the law obliges us to keep.
 
+- Deleted projects:  nobody can open a project from the moment it is deleted, and we start deleting its files at once; many files take some days. We start erasing its requirements, event history and settings 7 days later; this normally ends within 30 days of the deletion. Database backups keep erased data for 7 more days. We keep the project’s identifier, the dates and the number of erased entries, its usage and billing records, and the records of its Nexus sessions.
+
 - Form submissions:  for as long as we need to answer and follow up the request, and afterwards only while a legal claim could arise from it.
 
 - Analytics and advertising data:  for the periods set by the provider, or until you withdraw consent, whichever comes first for data stored on your device.
@@ -171,6 +173,6 @@ Plotune, Aydınlı Mah., 34485 Tuzla/İstanbul, Türkiye. Email: contact@plotune
 
 When we change this notice we publish the new version here with its date. If a change affects how we use data you already gave us, we tell you by email or in the service.
 
-Last updated:  December 23, 2026
+Last updated:  December 29, 2026
 
 Source: https://www.plotune.net/privacy

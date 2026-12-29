@@ -2370,6 +2370,8 @@ Our own servers are in Türkiye, with Hostingdünyam. The other providers above 
 
 - Account data and workspace content:  for as long as the account or workspace exists. When you ask us to delete your account we delete or anonymise it, except what the law obliges us to keep.
 
+- Deleted projects:  nobody can open a project from the moment it is deleted, and we start deleting its files at once; many files take some days. We start erasing its requirements, event history and settings 7 days later; this normally ends within 30 days of the deletion. Database backups keep erased data for 7 more days. We keep the project’s identifier, the dates and the number of erased entries, its usage and billing records, and the records of its Nexus sessions.
+
 - Form submissions:  for as long as we need to answer and follow up the request, and afterwards only while a legal claim could arise from it.
 
 - Analytics and advertising data:  for the periods set by the provider, or until you withdraw consent, whichever comes first for data stored on your device.
@@ -2414,7 +2416,7 @@ Plotune, Aydınlı Mah., 34485 Tuzla/İstanbul, Türkiye. Email: contact@plotune
 
 When we change this notice we publish the new version here with its date. If a change affects how we use data you already gave us, we tell you by email or in the service.
 
-Last updated:  December 23, 2026
+Last updated:  December 29, 2026
 
 Source: https://www.plotune.net/privacy
 
@@ -2618,7 +2620,7 @@ Choose a project to see its products, latest files and credits this month. Owner
 
 - Add a project with the plus button beside  Projects . A workspace has up to 20.
 
-- Rename or delete it in the menu beside its name. Deleting cannot be undone.
+- Rename or delete it in the menu beside its name. Deleting cannot be undone: its files are deleted first (many files take some days), its requirements and event history are erased from 7 days later on.
 
 ## RMS
 
@@ -2993,6 +2995,18 @@ Every other tool takes `project_id`. You may leave it out only when exactly one 
 | nexus_list_sessions | Bench sessions of the project. |
 
 A worked example is in [Finding past hardware test runs with an AI agent over MCP](https://www.plotune.net/research/articles/find-past-hardware-test-runs-with-mcp).
+
+## Copying an RMS project
+
+To try something without touching the original, add a new project in the console and ask your AI app to copy the RMS data into it (`projects_copy`). The app sees a new project within 15 minutes. You need to be an Owner or Admin.
+
+- The copy has every requirement, test, run, baseline and approval with its history. The original does not change, and the two are not connected afterwards.
+
+- History, approvals and baselines that came with the copy are marked  Copied ; `projects_origin` says from which project, when and by whom.
+
+- Roles set in RMS are not copied, and links to evidence open the files of the original project.
+
+- A large project can take several days, because each day has a limit. It goes on by itself, and until it is complete the new project shows no data.
 
 ## Calling tools from code
 

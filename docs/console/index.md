@@ -62,7 +62,7 @@ Choose a project to see its products, latest files and credits this month. Owner
 
 - Add a project with the plus button beside  Projects . A workspace has up to 20.
 
-- Rename or delete it in the menu beside its name. Deleting cannot be undone.
+- Rename or delete it in the menu beside its name. Deleting cannot be undone: its files are deleted first (many files take some days), its requirements and event history are erased from 7 days later on.
 
 ## RMS
 
