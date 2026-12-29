@@ -102,7 +102,9 @@ Every workspace starts on Free, with no credit card. Tell us which plan you want
 
 [Talk to us](https://www.plotune.net/contact?entry_source=direct)
 
-On Free, Go and Plus, the database of a project is kept in an EU or a US region, chosen by where the project is created. On Enterprise, data location and deployment, including running Plotune in your own environment, are agreed with you.
+On Free, Go and Plus, the database of a project is kept in an EU or a US region, chosen by where the project is created. On Enterprise, data location and deployment, including running Plotune in your own environment, are agreed with you. On Plus and Enterprise you can also keep your files in your own S3-compatible bucket; a change to Free or Go disconnects it.
+
+[Files in your own bucket](https://www.plotune.net/docs/own-storage)
 
 No. These plans cover the cloud: RMS and Stream. Nexus and Bridge, the hardware for your bench, are priced on their own.
 
@@ -128,7 +130,7 @@ Every workspace starts on Free, with no credit card. Tell us which plan you want
 
 ## Where is my data?
 
-On Free, Go and Plus, the database of a project is kept in an EU or a US region, chosen by where the project is created. On Enterprise, data location and deployment, including running Plotune in your own environment, are agreed with you.
+On Free, Go and Plus, the database of a project is kept in an EU or a US region, chosen by where the project is created. On Enterprise, data location and deployment, including running Plotune in your own environment, are agreed with you. On Plus and Enterprise you can also keep your files in your own S3-compatible bucket; a change to Free or Go disconnects it.
 
 ## Is hardware included?
 

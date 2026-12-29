@@ -178,7 +178,7 @@ A role applies to every project of the workspace.
 
 | Role | Can do |
 | --- | --- |
-| Owner | Everything an Admin can. Also creates and revokes tokens, transfers ownership and deletes the workspace. A workspace has one Owner. |
+| Owner | Everything an Admin can. Also creates and revokes tokens, connects the workspace’s own file storage, transfers ownership and deletes the workspace. A workspace has one Owner. |
 | Admin | Everything a Member can. Also manages projects, people, spending limits and how long files are kept, renames the workspace and deletes any file. |
 | Member | Works in every project: adds and changes content, uploads files and deletes their own. |
 | Viewer | Reads every project and downloads files. Changes nothing. |
@@ -211,7 +211,7 @@ The Files page: the projects at the left with the storage used, and the folders 
 
 - A new folder is kept once a file is in it.
 
-Recordings are here too, beside the other files of their project. The storage used and the plan's limit are below the project list.
+Recordings are here too, beside the other files of their project. The storage used and the plan's limit are below the project list. Files can also be kept [in your own bucket](https://www.plotune.net/docs/own-storage).
 
 ### Versions
 
@@ -280,6 +280,8 @@ A token gives a script or CI job its own access. The Owner creates it with  New 
 
 - Plan:   Change plan  takes your choice to our contact form, and we change it. Plans are on the [pricing page](https://www.plotune.net/pricing).
 
+- File storage:  on Plus and Enterprise the Owner can [keep files in your own bucket](https://www.plotune.net/docs/own-storage).
+
 - Owner:  the Owner can transfer the workspace to an Admin or Member and then becomes an Admin. Only the new Owner can undo this.
 
 - Delete workspace:  only the Owner, after deleting its projects.
@@ -310,6 +312,6 @@ You can review, approve, record a test result, freeze a baseline, configure an E
 
 - Stream: editing dashboards and webhooks, export, the Catalog and the capture key.
 
-- Workspace: new tokens, new folders, selecting several files and the usage log.
+- Workspace: new tokens, new folders, selecting several files, the usage log and your own file storage.
 
 Source: https://www.plotune.net/docs/console

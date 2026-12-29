@@ -72,6 +72,8 @@ Your account  · Plotune workspace
 
 Find your way in RMS, Stream and Nexus, create projects, invite people and choose their role, keep files, and see where credits go.
 
+- [Keep files in your own S3 bucket](https://www.plotune.net/docs/own-storage)
+
 [Read the workspace guide](https://www.plotune.net/docs/console)
 
 Your AI assistant  · Plotune MCP connector
