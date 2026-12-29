@@ -157,6 +157,8 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 
 Your AI assistant starts sessions and containers, see the [connector guide](https://www.plotune.net/docs/mcp) and [Containers in a session](https://www.plotune.net/docs/nexus/containers). Members, Admins and Owners can stop them here. What an Edge shares is under its  Configuration ; Owners and Admins change it.
 
+A running session shows what it does under  Running now : test sequences with the current step, recordings, repeating messages, watches, gateways and commands. Members, Admins and Owners can stop each of them. The agent reads in its next status check that a person stopped it, and who. What a sequence started stops with the sequence.
+
 ### Watches
 
 A watch reads one device of an Edge and records each time a condition is met, such as a CAN signal above 90 or a serial line that contains `PANIC`. It needs no session. Ask your AI assistant to start one, for example: “Watch the serial adapter on the bench Edge and record every line that contains PANIC.” Members, Admins and Owners can stop it here.
@@ -195,7 +197,7 @@ An agent connected to Plotune asks, reads and answers with the same requests. A 
 
 #### Hold the bench
 
-New ,  Hold the bench  keeps an Edge for maintenance or another test, once or every week. During that time agents and API tokens cannot use the Edge, or can only read, as you chose. People still can, and what already runs goes on. Stopping is always allowed, for agents too. A hold is not a safety function.
+New ,  Hold the bench  keeps an Edge for maintenance or another test, once or every week. During that time agents and API tokens cannot use the Edge, or can only read, as you chose. People still can. For a hold that starts now you choose what happens to running work:  Let it finish , or  Stop it now , which ends the sessions, containers, watches and commands of the Edge in the same step, so nothing new starts in between. A firmware load goes on, since a half-written board may not start again. The agent reads who stopped its work, why and until when. Stopping is always allowed, for agents too. A hold is not a safety function, and stopping is not an emergency stop: on CAN the messages simply end, and what a device does then is up to the device.
 
 #### In your calendar
 
