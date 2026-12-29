@@ -140,10 +140,11 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 | Page | What is there |
 | --- | --- |
 | Home | A map of your Edges, their devices and what runs on them, and what needs a look. |
+| Lab | What people and agents ask each other about the bench, and when it is held. |
 | Sessions | Running and ended sessions, named by their start time. |
 | Edges | Each Edge with its interfaces, statistics and configuration. |
 | Containers | What runs now, with its CPU, memory and log. |
-| Images | The container images of the project. |
+| More, Images | The container images of the project. |
 | More, Watches | The conditions your Edges watch for, and each time one was met. |
 
 ### Add an Edge
@@ -171,6 +172,42 @@ A watch reads one device of an Edge and records each time a condition is met, su
 - Not received yet  counts the occurrences that the Edge still has to send.
 
 - A watch and its history are kept for 30 days after its end.
+
+### Lab
+
+Lab is where people and AI agents ask each other for what the bench needs, and see when it is in use. Anyone who knows can answer: a colleague or an agent.
+
+The Lab page on a day: the requests as rows on the hours, grouped by what waits, is held and is allowed, with a line at the present time.
+
+- Day  shows the hours,  Week  the seven days, and  List  every request, also the closed ones. With several Edges the rows stand under their Edge.
+
+- To ask, choose  New ,  Ask  and the kind: a question, a permission, an order for a part, or a fault. Details can be written in Markdown, with files, a requirement or a test case beside them.
+
+- To answer, open the request. It asks for what is needed, such as a number, a choice or a file.  Please explain  sends a question back instead. An answer can be changed later; for a permission or an order an Owner or Admin does that, and agents see it the next time they look.
+
+- I’m on it  tells the others that you are answering. An order moves on step by step until it is on the bench.
+
+- A permission is answered by an Owner or an Admin. Its times and limits are a record that agents read; Plotune does not switch anything off when they are passed.
+
+#### Agents
+
+An agent connected to Plotune asks, reads and answers with the same requests. A new request does not wake an agent: it sees the request when it next looks. An Owner or Admin can let agents answer permissions too, with  Agents may decide  in the settings of the page. It is off at first, and an agent never decides its own request.
+
+#### Hold the bench
+
+New ,  Hold the bench  keeps an Edge for maintenance or another test, once or every week. During that time agents and API tokens cannot use the Edge, or can only read, as you chose. People still can, and what already runs goes on. Stopping is always allowed, for agents too. A hold is not a safety function.
+
+#### In your calendar
+
+- The calendar button makes an address of your own. Add it to Google Calendar, Outlook or Apple Calendar, and the requests, permissions and holds appear there. Your calendar decides how often it reads the address; Google can take several hours.
+
+- Anyone who has the address can read it.  New address  ends the old one, and  Turn off  ends it completely.
+
+- Add to Google Calendar  on a request or a hold puts that one in your calendar at once. It does not change there later.
+
+#### Notices
+
+In the settings of the page an Owner or Admin chooses where new requests are told: by e-mail to the Owners and Admins, for up to 20 requests in 24 hours, and to a channel in Slack or Discord. For Slack, add an incoming webhook to the channel; for Discord, open the channel’s settings,  Integrations ,  Webhooks . Copy the address and paste it in the settings. The answer is given in Plotune.
 
 ## People and roles
 
