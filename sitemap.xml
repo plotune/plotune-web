@@ -56,15 +56,15 @@
   <url><loc>https://www.plotune.net/docs/mcp/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.plotune.net/docs/own-storage/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.plotune.net/docs/api-tokens/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/quick-start/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/security-model/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/hardware-compatibility/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/quick-start/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/security-model/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/hardware-compatibility/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.plotune.net/docs/nexus/mcp-api/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/architecture/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/data-handling/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/protocols/</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.plotune.net/docs/nexus/containers/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/architecture/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/data-handling/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/protocols/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.plotune.net/docs/nexus/containers/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.plotune.net/docs/workspace/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.plotune.net/docs/workspace/web-and-desktop/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.plotune.net/docs/workspace/workspace/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

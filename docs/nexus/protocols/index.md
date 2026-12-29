@@ -6,9 +6,9 @@ Protocols
 
 
 
-Transport-level detail for the four protocols Nexus speaks today: addressing modes, discovery mechanics, and exactly what is production-qualified versus implemented-but-unqualified.
+Transport-level detail for the four protocols Nexus speaks today: addressing modes, discovery mechanics, and what each one supports.
 
-Protocols  8 min read  Updated 2026-09-26
+Protocols  8 min read  Updated 2026-12-29
 
 ## CAN and CAN FD
 
@@ -22,11 +22,11 @@ Implemented today : interface discovery and virtual-CAN (`vcan`) lifecycle manag
 
  
 
-Not implemented yet : persisted or cross-process lease coordination, job persistence across a service restart, non-Linux CAN management paths, per-message data-phase bitrate overrides, and CAN FD expansion to SLCAN, UDS-on-CAN, XCP-on-CAN, and DoIP (those stay classical-CAN-only in the current claim).
+Not implemented yet : per-message data-phase bitrate overrides, and CAN FD for SLCAN, UDS-on-CAN, and XCP-on-CAN (those use classical CAN only).
 
  
 
-Interface status fields like `bitrate`, `data_bitrate`, and `fd_enabled` are best-effort Linux observations and may be absent depending on the driver or host. A running CAN job or gateway that survives a restart is  not  resumed in place. It recovers as an interrupted-failure snapshot, and the operator has to restart it explicitly.
+`bitrate`, `data_bitrate`, and `fd_enabled` may be missing from the interface status, depending on the adapter. After a restart, a CAN job or gateway that was running is shown as failed; start it again.
 
  
 

@@ -8,7 +8,7 @@ Deployment
 
 Where recorded data lands first, how it leaves the device, the bring-your-own-cloud model, and the checklist for deploying into a closed network with no internet access.
 
-Deployment  6 min read  Updated 2026-09-26
+Deployment  6 min read  Updated 2026-12-29
 
 ## Recording path
 
@@ -84,7 +84,7 @@ Nexus supports deployment into a lab network, air-gapped test cell, or customer 
 
  
 
-Ownership bootstrap is deliberately tied to verifying a real Plotune account, which requires reaching Plotune's platform API at least once (see [Security & Trust Model](https://www.plotune.net/docs/nexus/security-model)). Claiming a device with zero internet access from first boot is not supported. This is a stated product position, not a gap the team is working around.
+Ownership bootstrap is deliberately tied to verifying a real Plotune account, which requires reaching Plotune's platform API at least once (see [Security & Trust Model](https://www.plotune.net/docs/nexus/security-model)). Claiming a device with zero internet access from first boot is not supported.
 
  
 
@@ -104,7 +104,7 @@ Checklist:
 
  
 
-A device moved into the closed network  before  registration reaches a confirmed registered state will keep retrying forever with no way to reach `nexus.plotune.net` from inside an air-gapped network. This doesn't block local operation, but the device will never show as registered in the router's inventory, and nothing in the software resolves it automatically. It's an operator-checklist step, not a self-healing one.
+Registration cannot be completed from inside the closed network. A device moved there too early works locally, but never shows as registered.
 
  
 

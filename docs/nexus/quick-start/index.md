@@ -8,13 +8,13 @@ Onboarding
 
 From power-on to your first bounded hardware workflow: network setup, owner bootstrap, connecting an MCP client, and three runnable simulator-based examples that need no hardware yet.
 
-Onboarding  6 min read  Updated 2026-09-26
+Onboarding  6 min read  Updated 2026-12-29
 
 ## What's in the box
 
  
 
-- The Nexus appliance (a Plotune-provisioned mini-PC)
+- The Nexus appliance
  
 - Power cable
  
@@ -106,7 +106,7 @@ CAN example : create a virtual CAN interface, start the bundled reactive CAN sim
 
  
 
-UART/XCP example : a UART bring-up check against a deterministic PTY-backed echo simulator (`PING` → `PONG`), followed by an XCP-on-CAN measurement and calibration read/write loop against an XCP ECU stub.
+UART/XCP example : a UART bring-up check against an echo simulator (`PING` → `PONG`), followed by an XCP-on-CAN measurement and calibration read/write loop against an XCP ECU stub.
 
  
 

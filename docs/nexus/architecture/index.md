@@ -6,9 +6,9 @@ Architecture
 
 
 
-The three-plane model behind Nexus: what runs on the device, what runs in Plotune’s cloud, and the exact boundary between them, including where the design is still hardening.
+The three-plane model behind Nexus: what runs on the device, what runs in Plotune’s cloud, and the exact boundary between them.
 
-Architecture  7 min read  Updated 2026-09-26
+Architecture  7 min read  Updated 2026-12-29
 
 ## System boundary
 
@@ -143,14 +143,6 @@ Recording : an agent calls a local or routed MCP tool; the device starts an asyn
  
 
 Remote MCP access : the user authenticates against Plotune-managed identity services; the router resolves the correct device route, applies policy, and preserves device-scoped OAuth; the router forwards MCP traffic to the correct device session.
-
- 
-
-## Stated constraints, not hidden ones
-
- 
-
-The device runtime currently runs with broad host privileges. Reducing this to explicit, minimal device capabilities over time is acknowledged, ongoing engineering work, not a finished guarantee. Offline trust policy for a degraded control-plane connection is likewise still being formally defined, even though local operation already continues without it (see Data Handling & Deployment Model). Recording is deliberately modeled as async work rather than a blocking call specifically because DAQ operations don't fit a synchronous request lifecycle.
 
  
 

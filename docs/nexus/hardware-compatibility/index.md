@@ -8,13 +8,13 @@ Compatibility
 
 Which CAN, UART, XCP, and DoIP hardware families run natively on Nexus today, which need a container, and which are not yet supported, stated without inflating the claim.
 
-Compatibility  8 min read  Updated 2026-09-26
+Compatibility  8 min read  Updated 2026-12-29
 
 ## Scope
 
  
 
-This maps real DAQ, CAN, and diagnostic hardware families to what Plotune Nexus actually supports today. The classification is deliberately conservative: a family only counts as supported when it lands on a transport Nexus's Linux-based runtime already understands, not when a vendor's spec sheet says the hardware is theoretically capable.
+This maps real DAQ, CAN, and diagnostic hardware families to what Plotune Nexus actually supports today. The classification is deliberately conservative: a family only counts as supported when it lands on a transport Nexus already understands, not when a vendor's spec sheet says the hardware is theoretically capable.
 
  
 
@@ -30,17 +30,13 @@ Three tiers, used consistently below:
 
  
 
-## Current runtime boundary
-
- 
-
-Nexus's device runtime is Linux-first and transport-first, not vendor-SDK-first. Today it supports:
+## Supported today
 
  
 
 - CAN : Linux `SocketCAN` for classical CAN, with CAN FD as an additive capability across raw send, batch send, periodic send, wait, snapshot, DBC-based send/wait, gateway forwarding, recording, and status reporting.
  
-- SLCAN : classical CAN over serial adapters, including a PTY-backed simulation mode for testing without hardware.
+- SLCAN : classical CAN over serial adapters, including a simulation mode for testing without hardware.
  
 - UART : generic serial, including RS-485 half-duplex and modem-control line access.
  
@@ -54,7 +50,7 @@ Nexus's device runtime is Linux-first and transport-first, not vendor-SDK-first.
 
  
 
-CAN FD is stated as "implemented on Linux SocketCAN, qualification pending," not a broad production-ready claim.  Public CAN FD support is limited to Linux-native SocketCAN interfaces that pass Nexus's own validation flow and are recorded, model by model, in its internal qualification matrix. SLCAN, UDS-on-CAN FD, XCP-on-CAN FD, and DoIP-over-CAN-FD all remain outside the current CAN FD claim.
+CAN FD support depends on the adapter model, so [ask us](https://www.plotune.net/contact) about yours before you rely on it. SLCAN, UDS-on-CAN, and XCP-on-CAN use classical CAN only.
 
  
 
@@ -64,11 +60,11 @@ CAN FD is stated as "implemented on Linux SocketCAN, qualification pending," not
 
 | Vendor / family | Examples | Linux path | Status | Notes |
 | --- | --- | --- | --- | --- |
-| PEAK PCAN | PCAN-USB, PCAN-USB FD, PCAN-USB Pro FD, PCAN-PCI Express FD | Linux SocketCAN netdevs | Native now | The cleanest fit for the current runtime. FD-capable models still need per-model qualification before an FD claim. |
+| PEAK PCAN | PCAN-USB, PCAN-USB FD, PCAN-USB Pro FD, PCAN-PCI Express FD | Linux SocketCAN netdevs | Native now | Ask us before you rely on CAN FD with an FD-capable model. |
 | Kvaser | Leaf v3, U100, Leaf Light v2, USBcan Pro 2xHS v2, Leaf Pro HS v2 | Linux SocketCAN | Native now | Kvaser publishes SocketCAN support directly. |
 | ETAS ES5xx (Linux-supported subset) | ES581.4, ES582.1, ES584.1 | Linux kernel SocketCAN driver | Native now | Fits natively via SocketCAN even though ETAS's own toolchain is Windows-first. |
 | HMS IXXAT | USB-to-CAN V2, USB-to-CAN FD, CAN-IB100/PCIe | Linux SocketCAN for the CAN path | Native now | ECI-only or non-CAN IXXAT features fall outside this and move to Scale-up. |
-| SLCAN-class adapters | LAWICEL CANUSB, CANable, CANable 2.0 | Serial SLCAN over /dev/ttyUSB* / /dev/ttyACM* | Native now | Classical-CAN-only in the current CAN FD claim. |
+| SLCAN-class adapters | LAWICEL CANUSB, CANable, CANable 2.0 | Serial SLCAN over /dev/ttyUSB* / /dev/ttyACM* | Native now | Classical CAN only. |
 | Generic DoIP-reachable ECU/gateway | Any Ethernet-reachable DoIP target | Raw IPv4 UDP discovery + outbound TCP DoIP | Native now | No Nexus-side DoIP dongle needed if the target is already IP-reachable. |
 | IXXAT CAN@net (Ethernet gateway family) | CAN@net NT 100/200/420 | Vendor Ethernet gateway path | Container, conditional | No first-class CAN@net transport; only realistic if a Linux client can run over host networking. |
 | Dewesoft openDAQ hardware | OBSIDIAN, IOLITE X, SIRIUS X/XHS | openDAQ / Dewesoft network client | Container, conditional to yes | A dedicated openDAQ transport layer would be needed for first-class support. |
@@ -84,15 +80,13 @@ CAN FD is stated as "implemented on Linux SocketCAN, qualification pending," not
 
  
 
-Nexus is sold as a managed appliance, not software for self-install on arbitrary bench PCs. Two qualified profiles:
+Nexus is sold as a managed appliance, not software for self-install on arbitrary bench PCs. Two models:
 
  
 
 | Item | Standard Nexus Appliance | Expanded Nexus Appliance |
 | --- | --- | --- |
 | Form factor | DIN rail or wall mount | Custom chassis |
-| CPU | Intel Celeron J6412 / AMD Ryzen Embedded | Intel Elkhart Lake / AMD Ryzen Embedded V-series |
-| RAM | 8GB DDR4 SO-DIMM | 16GB DDR4 (ECC optional) |
 | Storage | 128–256GB industrial SSD | 256GB industrial SSD |
 | USB | 4x USB 3.0 (isolated preferred) | 6x USB 3.0 |
 | Ethernet | 2x Gigabit (dual LAN) | 2x Gigabit with PoE option |
@@ -101,15 +95,11 @@ Nexus is sold as a managed appliance, not software for self-install on arbitrary
 
  
 
-A lighter-weight engineering bring-up host profile (Intel i3/Ryzen 3 minimum, Ubuntu 22.04+) also exists for internal development and short evaluation work; it is not the standard production contract for customer rollout.
+## Checking your own device
 
  
 
-## Reading this matrix honestly
-
- 
-
-The rule of thumb the internal team uses, stated plainly: if a device shows up as `canX` or `slcanX` on Linux, it's a strong native candidate. If it only works through a vendor Windows SDK, a proprietary D-PDU/J2534 stack, or a bench-specific toolchain, it is not a current native Nexus target, whatever the vendor's own marketing claims.
+If a device shows up as `canX` or `slcanX` on Linux, it's a strong native candidate. If it only works through a vendor Windows SDK, a proprietary D-PDU/J2534 stack, or a bench-specific toolchain, it is not a current native Nexus target, whatever the vendor's own marketing claims.
 
  
 

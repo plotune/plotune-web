@@ -8,7 +8,7 @@ Containers
 
 Run your own simulator or controller image in a Nexus session: prepare and import the image, start it next to the hardware with a device, read its logs and stop it.
 
-Containers  5 min read  Updated 2026-12-23
+Containers  5 min read  Updated 2026-12-29
 
 ## What it does
 
@@ -29,24 +29,19 @@ A container runs in one of two places:
 
  
 
-Containers on an Edge have been tested on one x86 machine with Ubuntu 24.04 and a USB serial adapter. A Raspberry Pi, CAN adapters and a real bench network have not been tested yet.
-
- 
-
 ## Before you start
 
  
 
 - Your role is Member or higher.  Viewers can see containers and images and read logs.
  
-- The Edge can run containers.  It needs current Edge software with Podman, and a system that enforces memory limits. Otherwise the start is refused with `edge_target_unavailable` and the reason:
+- The Edge can run containers.  Otherwise the start is refused with `edge_target_unavailable` and the reason:
 
  
 
 | Reason | Meaning |
 | --- | --- |
-| no_podman | Podman is not installed on the Edge. |
-| limits_unavailable | The system does not enforce memory or task limits. On a Raspberry Pi, memory control is off until it is turned on in the boot settings. |
+| no_podman, limits_unavailable | The Edge is not set up for containers. Contact us. |
 | no_disk | There is no room for the 5 GB that containers get. |
 | store_failed | That space could not be created or opened. |
 
@@ -56,7 +51,7 @@ Containers on an Edge have been tested on one x86 machine with Ubuntu 24.04 and 
 
  
 
-Build the image for the processor it runs on. A Raspberry Pi 4 needs `linux/arm64`, an x86 Edge and the cloud need `linux/amd64`. Save it as an OCI archive:
+Build the image for the processor it runs on: `linux/amd64` for the cloud, `linux/arm64` or `linux/amd64` for an Edge, depending on its model. A start with the wrong one is refused with `image_arch_unsupported`. Save the image as an OCI archive:
 
  
 
@@ -153,7 +148,7 @@ Call `nexus_get_container` until it is `running`. If a device is taken, the answ
 
  
 
-On an Edge with Ubuntu 24.04, a program in a container may not be allowed to send signals to its own child processes. Debian does not have this restriction.
+On some Edges, a program in a container may not be allowed to send signals to its own child processes.
 
  
 

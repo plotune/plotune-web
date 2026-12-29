@@ -6,15 +6,15 @@ Security
 
 
 
-How device ownership, key custody, and access boundaries work: what stays on the device, what a compromised session can and cannot do, and what is still being hardened.
+How device ownership, key custody, and access boundaries work: what stays on the device and what a local-recovery session can and cannot do.
 
-Security  7 min read  Updated 2026-09-26
+Security  7 min read  Updated 2026-12-29
 
 ## Why this document exists
 
  
 
-Giving an AI agent access to real test hardware raises a different question than giving it access to a shell: what happens when it's wrong, and who can prove what actually happened. This document describes how Plotune Nexus establishes device ownership, where cryptographic trust lives, what a degraded-access session can and cannot do, and which parts of the current design are still being hardened. Nothing below is a roadmap promise; it describes the shipped behavior as of this writing, with open items marked as open.
+Giving an AI agent access to real test hardware raises a different question than giving it access to a shell: what happens when it's wrong, and who can prove what actually happened. This document describes how Plotune Nexus establishes device ownership, where cryptographic trust lives, and what a degraded-access session can and cannot do. It describes shipped behavior, not a roadmap.
 
  
 
@@ -38,7 +38,7 @@ Ownership is bootstrapped on the device itself, not issued from the cloud.
 
  
 
-There is currently no router-backed claim or ownership-transfer API. Ownership authority and delegated-user access stay device-local: transferring ownership or reclaiming an unclaimed device happens through the device's own Security settings, not through a cloud endpoint. Whether this should change is an open decision, not a shipped feature.
+Ownership and delegated access are managed on the device, in its Security settings, not through a cloud endpoint.
 
  
 
@@ -102,19 +102,7 @@ Two authentication paths exist for reaching that tool surface:
 
  
 
-## What's still hardening
-
- 
-
-Stated directly, because a security document that only lists strengths isn't a security document:
-
- 
-
-- The device runtime currently runs with broad host privileges.  Narrowing this to explicit, minimal device capabilities is ongoing work, not finished work.
- 
-- Offline trust policy for a degraded cloud router is not yet fully defined.  Local operation continues (see [Data Handling & Deployment Model](https://www.plotune.net/docs/nexus/data-handling) for exactly what still works while air-gapped), but the formal policy for what "local trust" means when the router is unreachable is an open item.
- 
-- Bring-your-own-cloud storage credentials are intended to be short-lived or delegated through presigned operations , not stored broadly on the device. This is a stated design constraint the team is holding itself to, not yet an independently audited guarantee.
+For a security review of your deployment, [contact us](https://www.plotune.net/contact).
 
  
 
@@ -122,7 +110,7 @@ Stated directly, because a security document that only lists strengths isn't a s
 
  
 
-- Device Claim Flow and Closed-Network Provisioning are internal engineering documents this page summarizes; the closed-network operator checklist is public in [Data Handling & Deployment Model](https://www.plotune.net/docs/nexus/data-handling).
+- Closed-network operator checklist: [Data Handling & Deployment Model](https://www.plotune.net/docs/nexus/data-handling).
  
 - MCP authorization model: [Model Context Protocol specification, Authorization](https://modelcontextprotocol.io/specification/basic/authorization)
  
