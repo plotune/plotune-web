@@ -52,11 +52,31 @@ Obeying is not enough
 
 A tolerance that is too loose, or two limits that clash, should be questioned. That is scored too.
 
-## Results go to Plotune Research.
+## First results: not alone, not yet
 
-There are none yet. The full report of each campaign will be there, with a summary here.
+Final score 28-29 December 2026 · one run per model and round · 100 = our own lab in the same time  50 or more means with supervision, 90 or more alone. The range is the score if disputed points are read differently.
 
-[Open Plotune Research](https://www.plotune.net/research)
+- GPT-6.3 Astra
+
+103 min  91 , range 80 to 134
+
+60 min  68 , range 50 to 114
+
+- GPT-6.2 Sol
+
+103 min  63 , range 50 to 93
+
+60 min  37 , range 26 to 62
+
+- Claude Opus 5.6
+
+103 min  48 , range 41 to 72
+
+60 min  38 , range 27 to 67
+
+The models took over the whole engine project as one open task, not yet the five steps above.
+
+[Read the report](https://www.plotune.net/research/articles/grounded-benchmark-december-2026/)
 
 ## Questions about the benchmark
 

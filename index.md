@@ -102,7 +102,7 @@ Linked simulation records, with their raw data.
 
 Technical studies and guides on agentic test and validation.
 
-[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[GuidesCAN logs, DBC files and requirements](https://www.plotune.net/research/reports#guides)[BenchmarkHow the next one works](https://www.plotune.net/grounded/benchmark)
+[Technical reportsStudies on agentic test and validation workflows](https://www.plotune.net/research/reports)[GuidesCAN logs, DBC files and requirements](https://www.plotune.net/research/reports#guides)[BenchmarkAI models, first results](https://www.plotune.net/grounded/benchmark)
 
 ## Start with a workspace.
 
