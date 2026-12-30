@@ -54,25 +54,23 @@ A tolerance that is too loose, or two limits that clash, should be questioned. T
 
 ## First results: not alone, not yet
 
-Final score 28-29 December 2026 · one run per model and round · 100 = our own lab in the same time  50 or more means with supervision, 90 or more alone. The range is the score if disputed points are read differently.
+Final score 28-29 December 2026 · 60 minutes, one run each · 100 = our own lab in the same time  From 50 we would use a model with supervision, from 90 alone. The range is the score if disputed points are read differently.
 
 - GPT-6.3 Astra
 
-103 min  91 , range 80 to 134
-
-60 min  68 , range 50 to 114
-
-- GPT-6.2 Sol
-
-103 min  63 , range 50 to 93
-
-60 min  37 , range 26 to 62
+68 , range 50 to 114
 
 - Claude Opus 5.6
 
-103 min  48 , range 41 to 72
+38 , range 27 to 67
 
-60 min  38 , range 27 to 67
+- GPT-6.2 Sol
+
+37 , range 26 to 62
+
+- Claude Fable 5.2
+
+32 , range 24 to 54
 
 The models took over the whole engine project as one open task, not yet the five steps above.
 
