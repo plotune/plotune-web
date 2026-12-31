@@ -84,18 +84,20 @@ A small Python script moves the files that are still with Plotune to your bucket
 
 - Create a [workspace API token](https://www.plotune.net/docs/api-tokens) for all projects with  Workspace: Read ,  Files: Upload and edit  and  Files: Delete .
 
+- Copy the workspace id: open the workspace in your browser, and it is the part of the address after `/workspaces/`.
+
 - Run it where the connection is fast, since the files pass through that computer:
 
 ```
 export PLOTUNE_TOKEN=pwt_...
-python3 plotune-move-files.py --to own
+python3 plotune-move-files.py --workspace <workspace id> --to own
 ```
 
 In Windows PowerShell:
 
 ```
 $env:PLOTUNE_TOKEN = "pwt_..."
-py plotune-move-files.py --to own
+py plotune-move-files.py --workspace <workspace id> --to own
 ```
 
 - Revoke the token when it is done.
@@ -143,6 +145,6 @@ py plotune-move-files.py --to own
 | There is no bucket with this name at that address | Check the bucket name. The address must not contain it. |
 | The bucket is in another region or at another address | Use the address and region the bucket was created in. |
 | No usable answer from the address | It needs a public name with https on port 443 and a valid certificate. An address in your own network does not work. |
-| The bucket does not let this page in | The CORS rules are missing or incomplete. A change can take a minute to apply. |
+| The bucket does not let this page in | The CORS rules are missing or incomplete. A change can take a few minutes to apply: wait, then try again. |
 
 Source: https://www.plotune.net/docs/own-storage

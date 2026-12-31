@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Moves the files of a Plotune workspace between Plotune's storage and the workspace's own bucket.
 
-    PLOTUNE_TOKEN=pwt_... python3 plotune-move-files.py --to own        # to your bucket
-    PLOTUNE_TOKEN=pwt_... python3 plotune-move-files.py --to plotune    # back to Plotune
+    PLOTUNE_TOKEN=pwt_... python3 plotune-move-files.py --workspace <workspace id> --to own        # to your bucket
+    PLOTUNE_TOKEN=pwt_... python3 plotune-move-files.py --workspace <workspace id> --to plotune    # back to Plotune
 
+The workspace id is in the address of the workspace: www.plotune.net/workspaces/<workspace id>.
 The token is a workspace API token with Workspace: Read, Files: Upload and edit, and Files: Delete, for all projects (or those you
 want to move). The files go through this computer, not through Plotune's servers. Each file opens from the old place until its
 copy is complete and checked; only then is the old copy deleted. Stop it at any time and start it again: it goes on with what is left.
@@ -18,6 +19,7 @@ import os
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 API = os.environ.get("PLOTUNE_API", "https://api.plotune.net")
@@ -157,6 +159,7 @@ def main():
     sys.stdout.reconfigure(errors="replace")
     sys.stderr.reconfigure(errors="replace")
     options = argparse.ArgumentParser(description="Moves a workspace's files between Plotune's storage and its own bucket.")
+    options.add_argument("--workspace", required=True, help="the workspace id, from its address: www.plotune.net/workspaces/<workspace id>")
     options.add_argument("--to", choices=("own", "plotune"), required=True, help="own: to your bucket; plotune: back to Plotune")
     options.add_argument("--project", help="only the project with this id")
     chosen = options.parse_args()
@@ -164,8 +167,7 @@ def main():
     if not token:
         sys.exit("Set PLOTUNE_TOKEN to a workspace API token.")
     try:
-        workspace = call("GET", f"{API}/v1/workspaces", token)["items"][0]["id"]
-        projects = [p for p in call("GET", f"{API}/v1/workspaces/{workspace}", token)["projects"] if chosen.project in (None, p["id"])]
+        projects = [p for p in call("GET", f"{API}/v1/workspaces/{urllib.parse.quote(chosen.workspace, safe='')}", token)["projects"] if chosen.project in (None, p["id"])]
         if not projects:
             sys.exit("No such project in this workspace.")
         left = 0
