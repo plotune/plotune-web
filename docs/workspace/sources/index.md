@@ -90,7 +90,7 @@ Opening a file does not add its signals to any panel. Choose them in the Variabl
 | candump log | .log | SocketCAN candump -l format. Decode with a DBC. |
 | MCAP | .mcap | JSON, ROS 1 and ROS 2 messages. |
 | MDF 4 | .mf4, .mdf | Measurement data files. |
-| PLTX | .pltx | Plotune recordings. A file with CAN frames and no signals opens as a CAN log. |
+| PLTX | .pltx | Plotune recordings. CAN frames open as a CAN log. A file with signals and CAN frames opens as two sources, such as run and run CAN, on the same time line. |
 | Video | .mp4, .m4v, .webm, .mov, .mkv | For the Video panel. The browser must be able to play the codec. |
 
  
@@ -137,7 +137,7 @@ The right-click menu has more items when they apply:
  
 - Save as PLTX , on an open CSV, MF4, MCAP or PLTX file, writes a new PLTX file with every signal over the full length and all of the file's notes. The file you opened does not change. Text and other data that PLTX cannot hold is listed under  Not saved  first. So are rows of a large CSV or an MF4 file whose time is far outside the file's, such as 0 from a clock that was not set.
  
-- Save as PLTX , on an open BLF, ASC or candump log, writes every CAN and CAN FD data frame with its time, channel, identifier, direction, flags and bytes, and the file's notes. It needs no DBC. PLTX has no place for remote frames, error frames and other log entries:  Not saved  counts them first. The new file opens as a CAN log, with its date and time to better than a microsecond. For the decoded signals, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
+- Save as PLTX , on an open BLF, ASC or candump log, writes every CAN and CAN FD data frame with its time, channel, identifier, direction, flags and bytes, and the file's notes. It needs no DBC. PLTX has no place for remote frames, error frames and other log entries:  Not saved  counts them first. The new file opens as a CAN log, with its date and time to better than a microsecond. The CAN source of a PLTX file has the same item, which saves its frames. For the decoded signals, use  Save view as PLTX  in the [Oscilloscope](https://www.plotune.net/docs/workspace/oscilloscope).
  
 - Remove from set  and  Close , on a file of a log set.
 
