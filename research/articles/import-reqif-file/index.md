@@ -145,7 +145,7 @@ Each object in a ReqIF file has an identifier that stays the same in later expor
 
  
 
-- Daily limit.  In the Plotune cloud, a workspace can import 1,000 requirements and links a day, over all its projects. New and changed ones count, unchanged ones do not. The day ends at 00:00 UTC. For a larger file, split it by chapters over several days and import the complete file last, so that links between the parts are added.
+- Daily limit.  In the Plotune cloud, a workspace can import 1,000 requirements and links a day, over all its projects. New and changed ones count, unchanged ones do not. The day ends at 00:00 UTC. A larger file is imported up to the limit, and the page shows how many changes are left. Apply the same file again the next day until nothing is left.
  
 - Size.  A project holds up to 5,000 requirements. A file can be up to 256 MB.
  
