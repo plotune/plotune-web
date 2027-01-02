@@ -141,10 +141,10 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 | --- | --- |
 | Home | A map of your Edges, their devices and what runs on them, and what needs a look. |
 | Lab | What people and agents ask each other about the bench, and when it is held. |
-| Sessions | Running and ended sessions, named by their start time. |
+| Sessions | Running and ended sessions, newest first, named by their start time, with who started each. |
 | Edges | Each Edge with its interfaces, statistics and configuration. |
 | Containers | What runs now, with its CPU, memory and log. |
-| More, Images | The container images of the project. |
+| More, Images | The container images of the project, with who added each. |
 | More, Watches | The conditions your Edges watch for, and each time one was met. |
 
 ### Add an Edge
@@ -155,9 +155,11 @@ Nexus Home: a map that links each Edge to its devices, the running session and i
 
 - The Edge is  Connecting  in the list until it answers.
 
-Your AI assistant starts sessions and containers, see the [connector guide](https://www.plotune.net/docs/mcp) and [Containers in a session](https://www.plotune.net/docs/nexus/containers). Members, Admins and Owners can stop them here. What an Edge shares is under its  Configuration ; Owners and Admins change it.
+Your AI assistant starts sessions and containers, see the [connector guide](https://www.plotune.net/docs/mcp) and [Containers in a session](https://www.plotune.net/docs/nexus/containers). Members, Admins and Owners can stop them here. A session shows the person who started it, and the app when an AI assistant did, such as “Claude, for ayse”. Its  Purpose  is what the assistant wrote about it. Sessions from before this was kept show neither. What an Edge shares is under its  Configuration ; Owners and Admins change it.
 
 A running session shows what it does under  Running now : test sequences with the current step, recordings, repeating messages, watches, gateways and commands. Members, Admins and Owners can stop each of them. The agent reads in its next status check that a person stopped it, and who. What a sequence started stops with the sequence.
+
+To add a container image, open  Images , choose  Add image , then a running session, the file in its `/workspace` and a name. Members, Admins and Owners do this.
 
 ### Watches
 
