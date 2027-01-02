@@ -2751,6 +2751,8 @@ A watch reads one device of an Edge and records each time a condition is met, su
 
 - Not received yet  counts the occurrences that the Edge still has to send.
 
+- Go to time  above a long history shows the newest occurrence up to the minute you choose, with the ones around it.
+
 - A watch and its history are kept for 30 days after its end.
 
 ### Lab
