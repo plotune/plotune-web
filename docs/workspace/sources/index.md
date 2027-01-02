@@ -159,7 +159,7 @@ Select a source and press `Enter`, or choose  Configure… . Changes apply at on
 
  
 
-The configuration window of [2] demo-drive on the Channels and decoders tab. CAN1 has the decoder demo-drive.dbc with 4 messages; below are the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
+The configuration window of [2] demo-drive on the Channels and decoders tab. CAN1 has the DBC button 1 demo-drive.dbc; below are one Add button for DBC files, the channel's list with demo-drive.dbc and its 4 messages, and the Messages filter All, Only and Except.
 
  
 
@@ -167,9 +167,9 @@ The configuration window of [2] demo-drive on the Channels and decoders tab. CAN
  
 - Tabs.  `Ctrl+1` to `Ctrl+9` switch tabs.
  
-- Decoders of the channel , in priority order.
+- DBC of each channel.  The button opens a searchable list of the DBCs on this page; picking one adds it to the channel, or removes it when the channel has it. A long name is cut in the middle; hover it for the whole name. Below the table are the selected channel's DBCs in priority order.
  
-- Add…  picks a DBC file.  Use existing  reuses a DBC that is already in the workspace. On a log's channel with no DBC,  Draft DBC  [works one out from the frames](https://www.plotune.net/docs/workspace/dbc-editor).
+- Add…  picks DBC files, as many as you like at once; you can also drop them here. Each file gets a number. If you have no DBC, [draft one from the frames](https://www.plotune.net/docs/workspace/dbc-editor).
  
 - Messages  filter:  All ,  Only  the chosen messages, or all  Except  the chosen ones.
  
@@ -183,7 +183,7 @@ The tabs depend on the kind of source:
 
 | Source | Tabs |
 | --- | --- |
-| CAN log file | General, Channels & decoders, Info |
+| CAN log file | General, Channels & decoders, Auto assign, Info |
 | CSV, MCAP or MDF file | General, Columns, Info |
 | Bridge CAN device, cloud device, CAN interface | General, Channels, Decoders, Diagnostics, XCP, Info |
 | Nexus Edge device | General, Channels, Decoders, Info |
@@ -209,7 +209,7 @@ A CAN source shows raw frames until a DBC decodes them.
 
  
 
-- Add a DBC on the channel in  Channels & decoders  (files) or  Decoders  (devices).
+- Add a DBC in  Channels & decoders  (files) or  Decoders  (devices).
  
 - You can also drop a `.dbc` file anywhere on the page. The Sources drawer opens, and you drop the file on the channel row.
  
@@ -218,6 +218,28 @@ A CAN source shows raw frames until a DBC decodes them.
 - Decoded signals appear in the Variables drawer, grouped by message.
  
 - To read or change the DBC file itself, open it in the [DBC Editor](https://www.plotune.net/docs/workspace/dbc-editor).
+
+ 
+
+### Auto assign
+
+ 
+
+With many DBC files and no list of which one belongs to which channel, open  Auto assign  in the configuration window of a log or a log set.
+
+ 
+
+- Choose  Add…  or drop all your DBC files on the page. Each one is compared with the recording;  Stop  ends this early and keeps what was found.
+ 
+- Every channel without a DBC shows its best file under  Best DBC .  Match  says how well the file fits: the share of the channel's message IDs that the DBC knows, times the share of its signals whose values are inside the DBC's minimum and maximum. Hover it for both counts.
+ 
+- To take another file, click the button and choose from the list; the best matches come first.
+ 
+- Assign  puts the files on the channels. Before that nothing changes, and a channel that already has a DBC keeps it unless you choose another.
+
+ 
+
+A file below 50% is not suggested, because it is often the wrong one; it stays in the list. The files are read on your computer and never uploaded.
 
  
 

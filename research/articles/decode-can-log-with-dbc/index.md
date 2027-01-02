@@ -90,11 +90,11 @@ CAN FD frames in ASC and BLF are read too. Large logs are read in parts as the p
 
  
 
-Open  Sources  (the top icon on the rail), select the log and choose  Configure . On  Channels & decoders , press  Add…  next to the channel and pick the `.dbc` file. Instead of the window, you can also drop the `.dbc` file onto the channel row in the Sources drawer.
+Open  Sources  (the top icon on the rail), select the log and choose  Configure . On  Channels & decoders , press  Add…  and pick the `.dbc` file, then choose it on the channel's button. Instead of the window, you can also drop the `.dbc` file onto the channel row in the Sources drawer.
 
  
 
-The configuration window of source [1] plotune-demo-drive on Channels and decoders: channel CAN1 with 6,900 frames and the decoder plotune-demo-drive.dbc with 4 messages, the DBC buttons Add and Use existing, and the Messages filter All, Only and Except.
+The configuration window of source [1] plotune-demo-drive on Channels and decoders: channel CAN1 with 6,900 frames and the decoder plotune-demo-drive.dbc with 4 messages, the Add button for DBC files, and the Messages filter All, Only and Except.
 
  
 

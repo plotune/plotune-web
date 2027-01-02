@@ -48,7 +48,7 @@ The editor works on its own copy of the file. A DBC that decodes a source ([Sour
 
  
 
-When a CAN log has no DBC,  Draft DBC  works one out from its frames. The button is on the channel's  No decoder  row in the Sources drawer, and in the source's configuration window beside  Add…  and  Use existing . Everything is computed on your computer.
+When a CAN log has no DBC,  Draft DBC  works one out from its frames. The button is on the channel's  No decoder  row in the Sources drawer. Everything is computed on your computer.
 
  
 
