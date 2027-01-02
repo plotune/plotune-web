@@ -123,7 +123,7 @@ Stream Home: the events of the last 24 hours as bars, and the last events, devic
 | Devices | When each device last sent something. Check finds out why one is quiet. |
 | Webhooks | Send chosen events to another address, and see the last deliveries. Owners and Admins can send a test: it counts as 75 events, with 20 tests a day per project. Viewers do not see this page. |
 | More, Catalog | Descriptions of events and properties, actions and path rules. |
-| More, Settings | The first characters of the capture key, to tell which key a device has, and the events used today and this month. |
+| More, Settings | The first characters of the capture key, to tell which key a device has, how long events are kept, and the events used today and this month. |
 
 ### Send events
 
